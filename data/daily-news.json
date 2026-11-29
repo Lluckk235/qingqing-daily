@@ -1,9 +1,28 @@
 {
   "date": "2026-11-29",
-  "generated": "2026-11-29T00:37:30.287755+08:00",
-  "total": 8,
+  "generated": "2026-11-29T13:36:21.122852+08:00",
+  "total": 7,
   "defaultDisplay": 6,
   "news": [
+    {
+      "id": "e4d613bdad90",
+      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+      "category": "ai-tech",
+      "categoryLabel": "AI 技术",
+      "badge": "AI NEWS",
+      "source": "TechCrunch",
+      "sourceDomain": "techcrunch.com",
+      "sourceUrl": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "published": "2026-11-28T17:46:47+00:00",
+      "summary": [
+        "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own."
+      ],
+      "whyImportant": "影响 AI 应用、基础设施或行业竞争格局",
+      "tags": [],
+      "score": 6.5,
+      "isNativeCN": false,
+      "rank": 1
+    },
     {
       "id": "d3778604bcc7",
       "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
@@ -19,60 +38,43 @@
       ],
       "whyImportant": "影响 AI 应用、基础设施或行业竞争格局",
       "tags": [],
-      "score": 7,
-      "isNativeCN": false,
-      "rank": 1
-    },
-    {
-      "id": "885ae036a531",
-      "title": "Indian police reportedly turn water cannons on protesters outside Meta offices",
-      "category": "ai-tech",
-      "categoryLabel": "AI 技术",
-      "badge": "AI NEWS",
-      "source": "The Verge",
-      "sourceDomain": "theverge.com",
-      "sourceUrl": "https://www.theverge.com/tech/1045256/indian-police-reportedly-turn-water-cannons-on-protesters-outside-meta-offices",
-      "published": "2026-11-28T16:04:47+00:00",
-      "summary": [
-        "Police in the Indian state of Haryana turned water cannons on protesters from the opposition Congress party outside Meta's offices, according to Reuters. The protests are just the latest from the party's youth wing, which has accused Meta of bowing to pressure from Prime Minister Narendra &#8203;Modi's Bharatiya Janata Party (BJP) and censoring Congress party [&#8230;]"
-      ],
-      "whyImportant": "影响 AI 应用、基础设施或行业竞争格局",
-      "tags": [],
-      "score": 4,
+      "score": 6,
       "isNativeCN": false,
       "rank": 2
     },
     {
-      "id": "bb3f88b0f4ba",
-      "title": "The Download: Innovators Under 35 nominations are open, and a bionic window into the mind",
+      "id": "57e731944484",
+      "title": "A tech girlie’s Black Friday guide to fabulous nails",
       "category": "finance",
       "categoryLabel": "金融/市场",
       "badge": "ANALYSIS",
-      "source": "MIT Tech Review",
-      "sourceDomain": "technologyreview.com",
-      "sourceUrl": "https://www.technologyreview.com/2026/11/27/1149960/the-download-the-download-innovators-under-35-nominations-bionic-hand/",
-      "published": "2026-11-27T13:00:00+00:00",
+      "source": "The Verge",
+      "sourceDomain": "theverge.com",
+      "sourceUrl": "https://www.theverge.com/gadgets/1045324/tech-girlies-press-on-nail-sets-accessories-black-friday",
+      "published": "2026-11-28T20:15:00+00:00",
       "summary": [
-        "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Our 2027 Innovators Under 35 competition is now open Every year, MIT Technology Review honors 35 of the world&#8217;s brightest young scientists, entrepreneurs, and inventors in our Innovators Under 35 list.&#8230;"
+        "You may have noticed some chic press-on nails in The Verge’s product photography over the last few years. I say this because some of you have commented on posts asking where I get these nails. The answer: I buy them in bulk on various shopping holidays like Black Friday, Cyber Monday, and Amazon’s various Prime [&#8230;]"
       ],
       "whyImportant": "影响风险偏好、资产定价或投资情绪",
       "tags": [],
-      "score": 5.5,
+      "score": 4.5,
       "isNativeCN": false,
       "rank": 3
     },
     {
-      "id": "437b7ac8fee5",
-      "title": "刚刚，8192张昇腾训出285B大模型！权重开源，32页训练手册全公开",
+      "id": "00c7fd46d83c",
+      "title": "谷歌改版，取消标志性搜索按钮；马斯克：特斯拉FSD 将推出「点到即走」；《GTA 6》首周收入 47亿美元",
       "category": "ai-tech",
       "categoryLabel": "AI 技术",
       "badge": "AI NEWS",
-      "source": "量子位",
-      "sourceDomain": "qbitai.com",
-      "sourceUrl": "https://www.qbitai.com/2026/11/513535.html",
-      "published": "2026-11-28T14:12:50+00:00",
+      "source": "极客公园",
+      "sourceDomain": "geekpark.net",
+      "sourceUrl": "http://www.geekpark.net/news/374627",
+      "published": "2026-11-29T01:19:43+00:00",
       "summary": [
-        "国产芯片训千亿大模型，终于有人把施工图纸摊开了"
+        "消息称苹果 iPhone Duo 销量突破 40 万台，国行定价 15,999 元起 11 月 28 日消息，长期关注国内手机市场份额的数码博主 @RD 观测 发文，曝光了苹果 iPhone Duo 折叠屏手机的最新销量数据，截至 2026 年第 46 周（11 月 9 日-11 月 15 日）约 43.57 万台",
+        "作为参考，苹果在 2026 年秋季发布会上发布了旗下首款折叠屏手机 iPhone Duo，10 月 23 日正式发售，国行定价 15,999 元起",
+        "该机型首销期（首销日 + 后三天）销量接近 20 万台"
       ],
       "whyImportant": "影响 AI 应用、基础设施或行业竞争格局",
       "tags": [],
@@ -81,86 +83,65 @@
       "rank": 4
     },
     {
-      "id": "9a7f14e561ce",
-      "title": "消息称宝马 ALPINA 中文名为“阿尔宾纳”，首款车型 2027 年可体验",
-      "category": "business",
-      "categoryLabel": "商业",
-      "badge": "INSIGHT",
-      "source": "IT之家",
-      "sourceDomain": "ithome.com",
-      "sourceUrl": "https://www.ithome.com/1/034/025.htm",
-      "published": "2026-11-28T15:17:00+00:00",
-      "summary": [
-        "IT之家 11 月 28 日消息，据博主 @汽车志 今日分享消息，BMW ALPINA 官方中文名为宝马阿尔宾纳，未来将由宝马集团工厂直接生产",
-        "据其透露，宝马阿尔宾纳 2027 年起将能够体验到首款车型，具体上市时间及产品规划近期公布",
-        "品牌定位方面，该系列区别于 BMW M 追求赛道极限与操控，ALPINA 更注重高速巡航、长途舒适性与豪华体验"
-      ],
-      "whyImportant": "影响公司经营、市场预期或商业模式",
-      "tags": [],
-      "score": 5,
-      "isNativeCN": true,
-      "rank": 5
-    },
-    {
-      "id": "8820f1f88a49",
-      "title": "雷军回应初代小米用户催更 18 标准版：非常感动，仿佛回到了 15 年前小米手机刚刚发布",
+      "id": "59608ca33823",
+      "title": "玩家自制免费《寂静岭 3：决定版》问世：光追、DLSS、FSR、帧生成统统支持",
       "category": "product",
       "categoryLabel": "产品",
       "badge": "PRODUCT",
       "source": "IT之家",
       "sourceDomain": "ithome.com",
-      "sourceUrl": "https://www.ithome.com/1/034/017.htm",
-      "published": "2026-11-28T14:14:30+00:00",
+      "sourceUrl": "https://www.ithome.com/1/034/087.htm",
+      "published": "2026-11-29T04:42:43+00:00",
       "summary": [
-        "IT之家 11 月 28 日消息，小米创始人、董事长兼 CEO 雷军昨日发文，披露了其 11 月 26 日前往微博公司参观学习的行程",
-        "据微博数码消息，雷军到访新浪微博总部时，遇到了小米 1 老用户现场催更小米 18",
-        "IT之家注意到，雷军今日发文，回应了此次“催更”事件：前几天，我到微博公司参观，有位微博员工拿出他的小米手机 1，还带着蒙德里安艺术家后盖，请我签字"
+        "IT之家 11 月 29 日消息，据外媒 Wccftech 今天（29 日）凌晨报道，初代《寂静岭》刚推出支持光线追踪等现代渲染技术的原生 PC 移植版没几天，科乐美旗下经典生存恐怖系列的另一部作品《寂静岭 3》也迎来了玩家社区制作的大规模升级项目",
+        "这项粉丝自制重制项目名叫《寂静岭 3：决定版》，针对 2003 年推出的 PC 版进行了全面现代化改造",
+        "项目采用静态重编译技术，搭配原生 64 位 DirectX 12 运行环境，并加入了多项现代图形技术"
       ],
       "whyImportant": "反映用户需求、产品趋势或增长方向",
       "tags": [],
       "score": 7,
       "isNativeCN": true,
-      "rank": 6
+      "rank": 5
     },
     {
-      "id": "70b6c574ae3f",
-      "title": "美国航空公司两架客机发生擦碰事故，其中一架客机的翼梢小翼撞断",
+      "id": "7b6eb9ba8050",
+      "title": "宝马重申不支持苹果 CarPlay Ultra：希望用户数据留在自家系统内保障安全",
       "category": "product",
       "categoryLabel": "产品",
       "badge": "PRODUCT",
       "source": "IT之家",
       "sourceDomain": "ithome.com",
-      "sourceUrl": "https://www.ithome.com/1/034/022.htm",
-      "published": "2026-11-28T14:55:30+00:00",
+      "sourceUrl": "https://www.ithome.com/1/034/084.htm",
+      "published": "2026-11-29T04:30:03+00:00",
       "summary": [
-        "IT之家 11 月 28 日消息，据央视新闻今日报道，美国航空公司两架客机 27 日在罗纳德 · 里根华盛顿国家机场发生机翼擦碰事故，其中一架客机的翼梢小翼撞断，所幸没有人员伤亡",
-        "报道提到，这两架客机机型均为波音 737，航班号分别是 638 和 2152，一架目的地为达拉斯，另一架计划飞往芝加哥",
-        "事故发生在客机滑行前往跑道期间"
+        "IT之家 11 月 29 日消息，宝马去年就明确表态，没有计划支持苹果的 CarPlay Ultra 平台，评价该平台“没有那么吸引人”",
+        "本周在一次新采访中，这家车企重申该决定，称背后核心考量是将用户数据留在企业内部，以此实现更高的安全性",
+        "2025 年 9 月的一场媒体活动上，宝马用户界面与用户体验开发高级副总裁斯特凡 · 杜拉赫（Stephan Durach）被问及 CarPlay Ultra 时说道：“就我目前看到的情况而言，它并没有那么亮眼"
       ],
       "whyImportant": "反映用户需求、产品趋势或增长方向",
       "tags": [],
       "score": 5,
       "isNativeCN": true,
-      "rank": 7
+      "rank": 6
     },
     {
-      "id": "b1830e621f9f",
-      "title": "Almost every great Black Friday deal is still happening this weekend",
+      "id": "fe0929ed6a70",
+      "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
       "category": "product",
       "categoryLabel": "产品",
       "badge": "PRODUCT",
       "source": "The Verge",
       "sourceDomain": "theverge.com",
-      "sourceUrl": "https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas",
-      "published": "2026-11-28T15:17:57+00:00",
+      "sourceUrl": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+      "published": "2026-11-28T18:54:58+00:00",
       "summary": [
-        "Black Friday has passed, but that doesn’t mean you missed out. Far from it. Almost all of the same deals from yesterday are still available, but some retailers plan to end theirs once the clock turns to early Sunday morning. True, expired deals you had your eye on are likely to return for Cyber Monday, [&#8230;]"
+        "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and builds on the existing Move tool. Users would be able to toggle between Move [&#8230;]"
       ],
       "whyImportant": "反映用户需求、产品趋势或增长方向",
       "tags": [],
-      "score": 5,
+      "score": 6.5,
       "isNativeCN": false,
-      "rank": 8
+      "rank": 7
     }
   ]
 }
