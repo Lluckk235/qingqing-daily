@@ -1,105 +1,187 @@
 {
   "date": "2026-11-30",
-  "generated": "2026-11-30T00:42:53.451161+08:00",
-  "total": 9,
+  "generated": "2026-11-30T14:09:02.747745+08:00",
+  "total": 11,
   "defaultDisplay": 6,
   "news": [
     {
-      "id": "6e44f5e62bf0",
-      "title": "The best gadgets to gift the readers in your life this holiday season",
-      "category": "finance",
-      "categoryLabel": "金融/市场",
-      "badge": "ANALYSIS",
-      "source": "TechCrunch",
-      "sourceDomain": "techcrunch.com",
-      "sourceUrl": "https://techcrunch.com/2026/11/29/the-6-best-gifts-for-book-lovers-this-holiday-season/",
-      "published": "2026-11-29T15:04:15+00:00",
-      "summary": [
-        "When it comes to gift shopping for the reader in your life, you can never go wrong with a book from their wish list. But if you want to think outside the pages, there are plenty of other gifts worth considering."
-      ],
-      "whyImportant": "影响风险偏好、资产定价或投资情绪",
-      "tags": [],
-      "score": 5,
-      "isNativeCN": false,
-      "rank": 1
-    },
-    {
-      "id": "1dddd9816d81",
-      "title": "The Shokz OpenRun Pro 2 are nearly $60 off ahead of Cyber Monday",
+      "id": "36ef7cd8486e",
+      "title": "Jensen Huang scheduled to testify before Congress this week",
       "category": "finance",
       "categoryLabel": "金融/市场",
       "badge": "ANALYSIS",
       "source": "The Verge",
       "sourceDomain": "theverge.com",
-      "sourceUrl": "https://www.theverge.com/gadgets/1045395/shokz-openrun-pro-2-earbuds-cyber-monday-2026-deal-sale",
-      "published": "2026-11-29T16:30:00+00:00",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+      "published": "2026-11-29T21:43:48+00:00",
       "summary": [
-        "Whenever runners ask me what non-earbud headphones they should buy, I always recommend the Shokz OpenRun Pro 2. And good news. They’re down to $124.95 ($55 off) at Amazon, Best Buy, and Walmart for Black Friday / Cyber Monday, which matches their lowest price to date. You can read more of my thoughts here, but [&#8230;]"
+        "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a closed-door session on Wednesday. On Tuesday, members of three different House committees, including the intelligence and foreign affairs committees, will sit Huang down [&#8230;]"
       ],
       "whyImportant": "影响风险偏好、资产定价或投资情绪",
       "tags": [],
-      "score": 5,
+      "score": 4.5,
+      "isNativeCN": false,
+      "rank": 1
+    },
+    {
+      "id": "5b08caee4316",
+      "title": "My Frame TV died on Black Friday, so I bought a Hisense instead",
+      "category": "finance",
+      "categoryLabel": "金融/市场",
+      "badge": "ANALYSIS",
+      "source": "The Verge",
+      "sourceDomain": "theverge.com",
+      "sourceUrl": "https://www.theverge.com/gadgets/1045877/why-i-bought-a-hisense-canvastv-over-a-samsung-frame-art-tv-black-friday-cyber-monday",
+      "published": "2026-11-29T20:30:00+00:00",
+      "summary": [
+        "It was 4PM on Black Friday. I’d just prepped two towering plates of Thanksgiving leftovers for me and my husband, Brian, and was about to sit down on the couch to watch Florida and Florida State battle it out at the start of college football rivalry weekend. Only the TV wouldn’t turn on. This isn&#8217;t [&#8230;]"
+      ],
+      "whyImportant": "影响风险偏好、资产定价或投资情绪",
+      "tags": [],
+      "score": 4.5,
       "isNativeCN": false,
       "rank": 2
     },
     {
-      "id": "e4d613bdad90",
-      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+      "id": "865ce5501845",
+      "title": "Whatever you do with AI, don’t use it to secretly record your dates",
       "category": "ai-tech",
       "categoryLabel": "AI 技术",
       "badge": "AI NEWS",
       "source": "TechCrunch",
       "sourceDomain": "techcrunch.com",
-      "sourceUrl": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
-      "published": "2026-11-28T17:46:47+00:00",
+      "sourceUrl": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+      "published": "2026-11-29T21:29:31+00:00",
       "summary": [
-        "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own."
+        "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates."
       ],
       "whyImportant": "影响 AI 应用、基础设施或行业竞争格局",
       "tags": [],
-      "score": 6,
+      "score": 4.5,
       "isNativeCN": false,
       "rank": 3
     },
     {
-      "id": "d3778604bcc7",
-      "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+      "id": "ad01a40ad357",
+      "title": "Is the newsletter business slowing down?",
       "category": "ai-tech",
       "categoryLabel": "AI 技术",
       "badge": "AI NEWS",
       "source": "TechCrunch",
       "sourceDomain": "techcrunch.com",
-      "sourceUrl": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
-      "published": "2026-11-28T14:00:00+00:00",
+      "sourceUrl": "https://techcrunch.com/2026/11/29/is-the-newsletter-business-slowing-down/",
+      "published": "2026-11-29T20:20:12+00:00",
       "summary": [
-        "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models."
+        "Platforms like Substack and Beehiiv are navigating crowded inboxes, a maturing business, and AI."
       ],
       "whyImportant": "影响 AI 应用、基础设施或行业竞争格局",
       "tags": [],
-      "score": 5.5,
+      "score": 4.5,
       "isNativeCN": false,
       "rank": 4
     },
     {
-      "id": "13e2ccb107fb",
-      "title": "《GTA6》各大主机画质详情曝光：PS5 Pro 独占两项光追，XSS NPC 密度最低",
+      "id": "5a89934dbbb4",
+      "title": "范式智能开源Phai-A1/Phai-M1：权重上线Hugging Face与ModelScope",
       "category": "ai-tech",
       "categoryLabel": "AI 技术",
       "badge": "AI NEWS",
-      "source": "IT之家",
-      "sourceDomain": "ithome.com",
-      "sourceUrl": "https://www.ithome.com/1/034/242.htm",
-      "published": "2026-11-29T14:54:28+00:00",
+      "source": "量子位",
+      "sourceDomain": "qbitai.com",
+      "sourceUrl": "https://www.qbitai.com/2026/11/513820.html",
+      "published": "2026-11-30T03:41:09+00:00",
       "summary": [
-        "IT之家 11 月 29 日消息，据科技媒体 ComputerBase 今天报道，数据挖掘者 Tex2 近日从《GTA6》的配置文件中提取出信息，揭示 Rockstar 如何为 PS5、PS5 Pro、XSX、XSS 四台主机调整游戏画面设置，以及 PS5 Pro 额外的图形性能究竟用在哪些地方",
-        "据报道，PS5 Pro 版《GTA6》的纹理、植被和水体模拟画质等级，均与普通版 PS5 和 Xbox Series X 版相同",
-        "R 星主要将 PS5 Pro 多出来的 GPU 性能用于光线追踪"
+        "11 月 25 日，范式智能（前第四范式）宣布首批自研基础模型 Phai-A1、Phai-M1 正式开源"
       ],
       "whyImportant": "影响 AI 应用、基础设施或行业竞争格局",
       "tags": [],
       "score": 7,
       "isNativeCN": true,
       "rank": 5
+    },
+    {
+      "id": "ab644e1a614f",
+      "title": "剑指 SpaceX：印度初创公司 Astrobase 融资 7500 万美元，押注可重复使用火箭",
+      "category": "business",
+      "categoryLabel": "商业",
+      "badge": "INSIGHT",
+      "source": "IT之家",
+      "sourceDomain": "ithome.com",
+      "sourceUrl": "https://www.ithome.com/1/034/404.htm",
+      "published": "2026-11-30T05:53:22+00:00",
+      "summary": [
+        "IT之家 11 月 30 日消息，当地时间 29 日，据外媒 TechCrunch 报道，印度航天初创公司 Astrobase 获得 7,500 万美元（IT之家注：现汇率约合 5 亿元人民币）新一轮融资，计划开发采用 SpaceX 同款先进发动机架构的可重复使用火箭",
+        "成本轮融资后，成立仅两年的 Astrobase 累计股权融资额达到 8,400 万美元（现汇率约合 5.6 亿元人民币）",
+        "Astrobase 没有公布公司估值"
+      ],
+      "whyImportant": "影响公司经营、市场预期或商业模式",
+      "tags": [],
+      "score": 7,
+      "isNativeCN": true,
+      "rank": 6
+    },
+    {
+      "id": "3ca6d1f93736",
+      "title": "消息称小米要自己建 5C 充电桩，工厂实物图同步曝光",
+      "category": "business",
+      "categoryLabel": "商业",
+      "badge": "INSIGHT",
+      "source": "IT之家",
+      "sourceDomain": "ithome.com",
+      "sourceUrl": "https://www.ithome.com/1/034/403.htm",
+      "published": "2026-11-30T05:51:38+00:00",
+      "summary": [
+        "IT之家 11 月 30 日消息，博主 @神店通缉令 昨晚发文透露，小米要自己建 5C 充电桩",
+        "博主还曝光了小米 5C 充电桩的工厂实物图",
+        "从曝光的图片来看，小米 5C 充电桩采用白色机身 + 柱体设计，正面印有小米的品牌标识，同时标注了“5C”和“800A”字样"
+      ],
+      "whyImportant": "影响公司经营、市场预期或商业模式",
+      "tags": [],
+      "score": 5,
+      "isNativeCN": true,
+      "rank": 7
+    },
+    {
+      "id": "f9d4f6984217",
+      "title": "卡普空《怪物猎人：荒野》任天堂 Switch 2 版本开启预载，游戏 12 月 4 日发售",
+      "category": "product",
+      "categoryLabel": "产品",
+      "badge": "PRODUCT",
+      "source": "IT之家",
+      "sourceDomain": "ithome.com",
+      "sourceUrl": "https://www.ithome.com/1/034/401.htm",
+      "published": "2026-11-30T05:38:06+00:00",
+      "summary": [
+        "IT之家 11 月 30 日消息，卡普空宣布旗下任天堂 Switch 2 版《怪物猎人：荒野（Monster Hunter Wilds）》目前已经开启预载，本作将于 2026 年 12 月 4 日发售，根据任天堂商店页面信息显示，游戏大小约 39GB",
+        "价格方面，以 eShop 港服为例，其中标准版定价 298 港币，首发价 223 港币，豪华版定价 598 港币",
+        "官方同步上线了游戏试玩“序章体验版”，玩家可游玩从角色创建开始，体验揭开故事序幕的序章，以及 Chapter1-3「前往森林」的内容"
+      ],
+      "whyImportant": "反映用户需求、产品趋势或增长方向",
+      "tags": [],
+      "score": 7,
+      "isNativeCN": true,
+      "rank": 8
+    },
+    {
+      "id": "8b8bf78653e9",
+      "title": "技嘉推出 Radeon RX 9060 GAMING OC 8G 显卡，三风扇散热",
+      "category": "product",
+      "categoryLabel": "产品",
+      "badge": "PRODUCT",
+      "source": "IT之家",
+      "sourceDomain": "ithome.com",
+      "sourceUrl": "https://www.ithome.com/1/034/399.htm",
+      "published": "2026-11-30T05:28:12+00:00",
+      "summary": [
+        "IT之家 11 月 30 日消息，技嘉 (GIGABYTE) 现已在其官网上线 Radeon RX 9060 GAMING OC 8G 显卡",
+        "这一款式代号 GV-R9060GAMING OC-8GD，搭载 3 颗 Hawk 油封轴承散热风扇",
+        "Radeon RX 9060 GAMING OC 8G 三维 281×118×40 (mm)；需求 1 组 PCIe 8-Pin 供电，推荐系统电源 450W；具备 2 个 DisplayPort 2.1a、1 个 HDMI 2.1b 视频信号输出"
+      ],
+      "whyImportant": "反映用户需求、产品趋势或增长方向",
+      "tags": [],
+      "score": 5,
+      "isNativeCN": true,
+      "rank": 9
     },
     {
       "id": "fbd59acf27cc",
@@ -116,66 +198,28 @@
       ],
       "whyImportant": "影响公司经营、市场预期或商业模式",
       "tags": [],
-      "score": 5,
-      "isNativeCN": false,
-      "rank": 6
-    },
-    {
-      "id": "3987c4544cdf",
-      "title": "This new sports app is designed specifically for women’s sports",
-      "category": "product",
-      "categoryLabel": "产品",
-      "badge": "PRODUCT",
-      "source": "TechCrunch",
-      "sourceDomain": "techcrunch.com",
-      "sourceUrl": "https://techcrunch.com/2026/11/28/this-new-sports-app-is-designed-specifically-for-womens-sports/",
-      "published": "2026-11-28T16:43:39+00:00",
-      "summary": [
-        "A new sports app is looking to change the way fans engage with women’s sports — without real-money gambling."
-      ],
-      "whyImportant": "反映用户需求、产品趋势或增长方向",
-      "tags": [],
-      "score": 5,
-      "isNativeCN": false,
-      "rank": 7
-    },
-    {
-      "id": "6ff4983a85a1",
-      "title": "Iran reportedly used Starlink in military operations against U.S.",
-      "category": "product",
-      "categoryLabel": "产品",
-      "badge": "PRODUCT",
-      "source": "TechCrunch",
-      "sourceDomain": "techcrunch.com",
-      "sourceUrl": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
-      "published": "2026-11-28T22:28:01+00:00",
-      "summary": [
-        "Sounds like SpaceX CEO Elon Musk was not happy when he found out."
-      ],
-      "whyImportant": "反映用户需求、产品趋势或增长方向",
-      "tags": [],
       "score": 4,
       "isNativeCN": false,
-      "rank": 8
+      "rank": 10
     },
     {
-      "id": "b76a71255eea",
-      "title": "The AO3 outage that threw the fanfic world into chaos",
-      "category": "finance",
-      "categoryLabel": "金融/市场",
-      "badge": "ANALYSIS",
-      "source": "The Verge",
-      "sourceDomain": "theverge.com",
-      "sourceUrl": "https://www.theverge.com/column/1042107/ao3-outage-fanfic",
-      "published": "2026-11-29T13:00:00+00:00",
+      "id": "84c409f3f85d",
+      "title": "India’s Astrobase raises $75M to build SpaceX-style reusable rockets",
+      "category": "product",
+      "categoryLabel": "产品",
+      "badge": "PRODUCT",
+      "source": "TechCrunch",
+      "sourceDomain": "techcrunch.com",
+      "sourceUrl": "https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/",
+      "published": "2026-11-30T00:00:00+00:00",
       "summary": [
-        "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on internet culture, follow Stevie Bonifield. The Stepback arrives in our subscribers' inboxes at 8AM ET. Opt in for The Stepback here. How it started Everything seems to be breaking lately - Microsoft Outlook, iCloud, the nation's [&#8230;]"
+        "The Bengaluru-based startup is targeting its first orbital launch in 2029 with a rocket powered by an engine using the same combustion cycle as SpaceX's Raptor."
       ],
-      "whyImportant": "影响风险偏好、资产定价或投资情绪",
+      "whyImportant": "反映用户需求、产品趋势或增长方向",
       "tags": [],
-      "score": 5,
+      "score": 4.5,
       "isNativeCN": false,
-      "rank": 9
+      "rank": 11
     }
   ]
 }
