@@ -1,99 +1,99 @@
 {
-  "date": "2026-12-01",
-  "generated": "2026-12-01T22:15:45.264353+08:00",
-  "total": 10,
+  "date": "2026-12-03",
+  "generated": "2026-12-03T04:03:22.316902+08:00",
+  "total": 9,
   "defaultDisplay": 6,
   "news": [
     {
-      "id": "3b564a1fc6b6",
-      "title": "The Download: AI’s impacts on cryptography and medicine",
-      "category": "finance",
-      "categoryLabel": "金融/市场",
-      "badge": "ANALYSIS",
-      "source": "MIT Tech Review",
-      "sourceDomain": "technologyreview.com",
-      "sourceUrl": "https://www.technologyreview.com/2026/12/01/1150269/the-download-anthropic-cryptography-ai-medicine/",
-      "published": "2026-12-01T13:10:00+00:00",
+      "id": "1e9107a3d265",
+      "title": "Instagram cracks down on undisclosed realistic AI-generated content",
+      "category": "ai-tech",
+      "categoryLabel": "AI 技术",
+      "badge": "AI NEWS",
+      "source": "TechCrunch",
+      "sourceDomain": "techcrunch.com",
+      "sourceUrl": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
+      "published": "2026-12-02T16:00:00+00:00",
       "summary": [
-        "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Anthropic’s bombshell cryptography breakthrough is kind of fine, actually After days of wild rumors, Anthropic has published new findings in cryptography with potential implications for algorithms that secure data against quantum&#8230;"
+        "AI-generated content that could be mistaken for an authentic photo needs to have an AI disclosure, the company says."
       ],
-      "whyImportant": "影响风险偏好、资产定价或投资情绪",
+      "whyImportant": "影响 AI 应用、基础设施或行业竞争格局",
       "tags": [],
-      "score": 6,
+      "score": 7,
       "isNativeCN": false,
       "rank": 1
     },
     {
-      "id": "52e24ed9ae8b",
-      "title": "Amazon is shutting down its Kindle e-book store in India",
-      "category": "finance",
-      "categoryLabel": "金融/市场",
-      "badge": "ANALYSIS",
+      "id": "935076eec52d",
+      "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
+      "category": "ai-tech",
+      "categoryLabel": "AI 技术",
+      "badge": "AI NEWS",
       "source": "TechCrunch",
       "sourceDomain": "techcrunch.com",
-      "sourceUrl": "https://techcrunch.com/2026/12/01/amazon-is-shutting-down-its-kindle-e-book-store-in-india/",
-      "published": "2026-12-01T13:04:43+00:00",
+      "sourceUrl": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+      "published": "2026-12-02T14:35:00+00:00",
       "summary": [
-        "Amazon is also discontinuing its e-book subscriptions, and dropping support for local payment methods."
+        "OpenAI is also updating ChatGPT mobile app's design with a tab for dots"
       ],
-      "whyImportant": "影响风险偏好、资产定价或投资情绪",
+      "whyImportant": "影响 AI 应用、基础设施或行业竞争格局",
       "tags": [],
-      "score": 6,
+      "score": 7,
       "isNativeCN": false,
       "rank": 2
     },
     {
-      "id": "a2ed34448d00",
-      "title": "Securing the enterprise with AI detection and response",
-      "category": "ai-tech",
-      "categoryLabel": "AI 技术",
-      "badge": "AI NEWS",
-      "source": "MIT Tech Review",
-      "sourceDomain": "technologyreview.com",
-      "sourceUrl": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
-      "published": "2026-12-01T13:00:00+00:00",
+      "id": "af0f2720622b",
+      "title": "Twitch’s CEO is stepping down",
+      "category": "finance",
+      "categoryLabel": "金融/市场",
+      "badge": "ANALYSIS",
+      "source": "The Verge",
+      "sourceDomain": "theverge.com",
+      "sourceUrl": "https://www.theverge.com/tech/1048855/twitch-ceo-dan-clancy-stepping-down",
+      "published": "2026-12-02T17:47:21+00:00",
       "summary": [
-        "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results. The results look credible, but no one can explain which files, identities, applications, or permissions the agent used, or whether it crossed&#8230;"
+        "Twitch CEO Dan Clancy is stepping down after four years in the role, he announced today in a blog post. The post doesn't name a successor, but Clancy says he'll remain CEO until a new one takes over and will also stick around to support them during the transition. \"You may be asking why I [&#8230;]"
       ],
-      "whyImportant": "影响 AI 应用、基础设施或行业竞争格局",
+      "whyImportant": "影响风险偏好、资产定价或投资情绪",
       "tags": [],
       "score": 7,
       "isNativeCN": false,
       "rank": 3
     },
     {
-      "id": "1dc831bda624",
-      "title": "Raising the stakes for enterprise networks with AI modernization",
-      "category": "ai-tech",
-      "categoryLabel": "AI 技术",
-      "badge": "AI NEWS",
-      "source": "MIT Tech Review",
-      "sourceDomain": "technologyreview.com",
-      "sourceUrl": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
-      "published": "2026-12-01T12:00:00+00:00",
+      "id": "39e4f05de0d9",
+      "title": "Twitch CEO Dan Clancy is stepping down after nearly four years at the helm",
+      "category": "finance",
+      "categoryLabel": "金融/市场",
+      "badge": "ANALYSIS",
+      "source": "TechCrunch",
+      "sourceDomain": "techcrunch.com",
+      "sourceUrl": "https://techcrunch.com/2026/12/02/twitch-ceo-dan-clancy-is-stepping-down-after-nearly-four-years-at-the-helm/",
+      "published": "2026-12-02T18:35:45+00:00",
       "summary": [
-        "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. Now, agentic AI is adding to the load. Tasks conducted by AI agents generate an estimated 450% more network traffic than the same tasks done by human workers. As&#8230;"
+        "Clancy joined the platform in 2019 and became CEO in 2023, succeeding Twitch co-founder Emmett Shear."
       ],
-      "whyImportant": "影响 AI 应用、基础设施或行业竞争格局",
+      "whyImportant": "影响风险偏好、资产定价或投资情绪",
       "tags": [],
-      "score": 7,
+      "score": 6,
       "isNativeCN": false,
       "rank": 4
     },
     {
-      "id": "e36d5d047312",
-      "title": "华为 HarmonyOS 7 系统 AI 快捷栏折叠屏、平板适配效果抢先看，默认位于桌面底部区域右侧",
+      "id": "76fff7277e13",
+      "title": "谷歌发布 Gemini 4 Live / Translate 模型：延迟大降，新增 2000+ 预设语音",
       "category": "ai-tech",
       "categoryLabel": "AI 技术",
       "badge": "AI NEWS",
       "source": "IT之家",
       "sourceDomain": "ithome.com",
-      "sourceUrl": "https://www.ithome.com/1/035/336.htm",
-      "published": "2026-12-01T13:51:12+00:00",
+      "sourceUrl": "https://www.ithome.com/1/036/051.htm",
+      "published": "2026-12-02T17:16:49+00:00",
       "summary": [
-        "IT之家 12 月 1 日消息，华为今年 9 月预告的 AI 快捷栏功能将于本月开启大规模推送",
-        "根据规划，8GB 内存手机、折叠屏、平板均在支持范围内",
-        "目前，华为 Mate 90 系列手机、Pura X View、Pura 90 Plus 已率先开启鸿蒙 HarmonyOS 7.0.0.115 版本升级，实装了这一功能，具体桌面效果如上"
+        "IT之家 12 月 3 日消息，谷歌正式推出 Gemini 4 Live 与 Gemini 4 Live Translate，两款模型基于前代产品迭代，大幅压低实时交互延迟，同时提升语音对话与实时翻译的自然度",
+        "Gemini 4 Live 对比前代 Gemini 3.8 Live，首音频输出速度提升 3 倍以上，初始延迟从上一代的 1 秒以上压缩至 0.39 秒",
+        "开发者可灵活调节思考等级：简单对话保持高速响应，复杂多步任务自动提升推理强度"
       ],
       "whyImportant": "影响 AI 应用、基础设施或行业竞争格局",
       "tags": [],
@@ -102,103 +102,84 @@
       "rank": 5
     },
     {
-      "id": "ad6a6338b76f",
-      "title": "英伟达发布 Game Ready 621.47 驱动：支持《流放之路 2》，修复《仁王 3》色彩异常",
-      "category": "product",
-      "categoryLabel": "产品",
-      "badge": "PRODUCT",
-      "source": "IT之家",
-      "sourceDomain": "ithome.com",
-      "sourceUrl": "https://www.ithome.com/1/035/328.htm",
-      "published": "2026-12-01T13:18:45+00:00",
-      "summary": [
-        "IT之家 12 月 1 日消息，NVIDIA（英伟达）今日发布 GeForce &amp; RTX Spark Game Ready 621.47 版显卡驱动",
-        "官方表示，该驱动为近期多款支持 DLSS 与 RTX 技术的新游戏提供优化，旨在提供更佳的游戏体验",
-        "新游戏支持与性能优化针对《流放之路 2》《雷曼：传奇再叙》《神力科莎 EVO》等近期新作或更新提供 Game Ready 优化，相关作品支持 DLSS 与 RTX 技术"
-      ],
-      "whyImportant": "反映用户需求、产品趋势或增长方向",
-      "tags": [],
-      "score": 7,
-      "isNativeCN": true,
-      "rank": 6
-    },
-    {
-      "id": "e85cff2cabcf",
-      "title": "三十而立前夜, 广汽在广州车展交了一份怎样的答卷?",
+      "id": "3fea3a416a75",
+      "title": "鸿蒙的「梅特卡夫时刻」：设备破亿，鸿蒙有了更多同行者",
       "category": "product",
       "categoryLabel": "产品",
       "badge": "PRODUCT",
       "source": "极客公园",
       "sourceDomain": "geekpark.net",
-      "sourceUrl": "http://www.geekpark.net/news/374676",
-      "published": "2026-11-30T07:28:06+00:00",
+      "sourceUrl": "http://www.geekpark.net/news/374815",
+      "published": "2026-12-02T13:17:19+00:00",
       "summary": [
-        "主场作战的广汽, 这次没有只拿一款爆款车说事",
-        "它端出了六个品牌、73 辆展车, 还有一套叫「双 V 模型」的产品开发方法论",
-        "11 月 27 日, 第二十四届广州国际汽车展览会开幕"
+        "作者｜陈方圆 编辑｜靖宇 破亿之后的新变化",
+        "提起鸿蒙，很多人会先想到华为的技术攻坚",
+        "随着鸿蒙操作系统的发展，越来越多的开发者、企业和用户也开始参与进来"
       ],
       "whyImportant": "反映用户需求、产品趋势或增长方向",
       "tags": [],
-      "score": 5.5,
+      "score": 6.5,
+      "isNativeCN": true,
+      "rank": 6
+    },
+    {
+      "id": "220fd36e5bac",
+      "title": "鸿蒙出海加速：华为海外官宣 HarmonyOS 终端设备数突破 1 亿",
+      "category": "product",
+      "categoryLabel": "产品",
+      "badge": "PRODUCT",
+      "source": "IT之家",
+      "sourceDomain": "ithome.com",
+      "sourceUrl": "https://www.ithome.com/1/036/049.htm",
+      "published": "2026-12-02T16:15:43+00:00",
+      "summary": [
+        "IT之家 12 月 3 日消息，华为官方在海外发布了一条题为《A Road Built Together》的发布会混剪视频",
+        "在视频简介和片尾，华为面向海外正式官宣 HarmonyOS 终端设备数突破 1 亿",
+        "据IT之家早些时候报道，华为常务董事、产品投资评审委员会主任、终端 BG 董事长余承东在“鸿蒙生态集体大功连表彰大会”上发表讲话"
+      ],
+      "whyImportant": "反映用户需求、产品趋势或增长方向",
+      "tags": [],
+      "score": 6,
       "isNativeCN": true,
       "rank": 7
     },
     {
-      "id": "9e95cbc0d1b2",
-      "title": "Africa’s Loftyinc Capital closes $60M fund to back early-stage startups",
-      "category": "business",
-      "categoryLabel": "商业",
-      "badge": "INSIGHT",
-      "source": "TechCrunch",
-      "sourceDomain": "techcrunch.com",
-      "sourceUrl": "https://techcrunch.com/2026/11/30/africas-loftyinc-capital-announces-60m-fund-to-back-companies-across-the-continent/",
-      "published": "2026-12-01T06:00:00+00:00",
-      "summary": [
-        "Loftyinc Capital announced Tuesday the close of a $60 million fund called “Alpha.”"
-      ],
-      "whyImportant": "影响公司经营、市场预期或商业模式",
-      "tags": [],
-      "score": 4.5,
-      "isNativeCN": false,
-      "rank": 8
-    },
-    {
-      "id": "f8eefe69f882",
-      "title": "Automattic’s troubles continue with more layoffs, sources say",
-      "category": "business",
-      "categoryLabel": "商业",
-      "badge": "INSIGHT",
-      "source": "TechCrunch",
-      "sourceDomain": "techcrunch.com",
-      "sourceUrl": "https://techcrunch.com/2026/11/30/automattics-troubles-continue-with-more-layoffs-sources-say/",
-      "published": "2026-11-30T19:14:57+00:00",
-      "summary": [
-        "Sources tell TechCrunch that Automattic let go of north of 30 employees in November, following an earlier round of cuts in October."
-      ],
-      "whyImportant": "影响公司经营、市场预期或商业模式",
-      "tags": [],
-      "score": 4,
-      "isNativeCN": false,
-      "rank": 9
-    },
-    {
-      "id": "a3fe93373baa",
-      "title": "Ikea’s new Bluetooth speaker looks like a curvy sculpture wrapped in shiny chrome",
+      "id": "5a93799df50c",
+      "title": "Mastodon redesigns its app, putting custom feeds in the spotlight",
       "category": "product",
       "categoryLabel": "产品",
       "badge": "PRODUCT",
-      "source": "The Verge",
-      "sourceDomain": "theverge.com",
-      "sourceUrl": "https://www.theverge.com/tech/1046778/ikea-kulturell-bluetooth-speaker-billy-kallax-shelf",
-      "published": "2026-12-01T10:00:00+00:00",
+      "source": "TechCrunch",
+      "sourceDomain": "techcrunch.com",
+      "sourceUrl": "https://techcrunch.com/2026/12/02/mastodon-redesigns-its-app-putting-custom-feeds-in-the-spotlight/",
+      "published": "2026-12-02T19:10:51+00:00",
       "summary": [
-        "Ikea's new Kulturell joins an ever growing collection of Bluetooth speakers from the flatpack furniture maker with unorthodox designs. Over the past few years, Ikea has launched speakers integrated into lamps, wrapped in stylish fabrics, and even one shaped like a little mouse. The curvy Kulturell speaker can look like an inverted question mark or [&#8230;]"
+        "With its latest update and redesign, the decentralized social network is making it easier for users to curate what they see and take control of their social media experience."
       ],
       "whyImportant": "反映用户需求、产品趋势或增长方向",
       "tags": [],
       "score": 7,
       "isNativeCN": false,
-      "rank": 10
+      "rank": 8
+    },
+    {
+      "id": "a5d97c83d325",
+      "title": "Xbox is cracking down on achievement stacking",
+      "category": "finance",
+      "categoryLabel": "金融/市场",
+      "badge": "ANALYSIS",
+      "source": "The Verge",
+      "sourceDomain": "theverge.com",
+      "sourceUrl": "https://www.theverge.com/games/1048934/xbox-achievement-stacking-playtest-review",
+      "published": "2026-12-02T19:00:00+00:00",
+      "summary": [
+        "Xbox is announcing several changes today that are largely geared toward developers, with one update intended to tamp down on giving players a way to get duplicate achievements from different versions of the same game. \"Achievements are a record of what players have accomplished, and that record should mean something,\" Xbox CTO Scott Van Vliet [&#8230;]"
+      ],
+      "whyImportant": "影响风险偏好、资产定价或投资情绪",
+      "tags": [],
+      "score": 6,
+      "isNativeCN": false,
+      "rank": 9
     }
   ]
 }
