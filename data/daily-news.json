@@ -1,21 +1,21 @@
 {
-  "date": "2026-12-03",
-  "generated": "2026-12-03T04:03:22.316902+08:00",
-  "total": 9,
+  "date": "2026-12-04",
+  "generated": "2026-12-04T07:44:43.376774+08:00",
+  "total": 11,
   "defaultDisplay": 6,
   "news": [
     {
-      "id": "1e9107a3d265",
-      "title": "Instagram cracks down on undisclosed realistic AI-generated content",
+      "id": "3e3b545a4ab6",
+      "title": "OpenAI slapped with a human rights complaint over its climate pollution",
       "category": "ai-tech",
       "categoryLabel": "AI 技术",
       "badge": "AI NEWS",
-      "source": "TechCrunch",
-      "sourceDomain": "techcrunch.com",
-      "sourceUrl": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
-      "published": "2026-12-02T16:00:00+00:00",
+      "source": "The Verge",
+      "sourceDomain": "theverge.com",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+      "published": "2026-12-03T20:22:46+00:00",
       "summary": [
-        "AI-generated content that could be mistaken for an authentic photo needs to have an AI disclosure, the company says."
+        "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleges. The complaint makes the case that OpenAI is \"failing to take adequate action to prevent or mitigate the human rights harms to [&#8230;]"
       ],
       "whyImportant": "影响 AI 应用、基础设施或行业竞争格局",
       "tags": [],
@@ -24,17 +24,17 @@
       "rank": 1
     },
     {
-      "id": "935076eec52d",
-      "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
+      "id": "3a46a259bedc",
+      "title": "Google has a new game-making tool for ‘co-creation’ with AI",
       "category": "ai-tech",
       "categoryLabel": "AI 技术",
       "badge": "AI NEWS",
-      "source": "TechCrunch",
-      "sourceDomain": "techcrunch.com",
-      "sourceUrl": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
-      "published": "2026-12-02T14:35:00+00:00",
+      "source": "The Verge",
+      "sourceDomain": "theverge.com",
+      "sourceUrl": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
+      "published": "2026-12-03T18:00:00+00:00",
       "summary": [
-        "OpenAI is also updating ChatGPT mobile app's design with a tab for dots"
+        "Google is announcing a new experimental AI game-making tool called Pillowfort that's designed for \"co-creation with AI,\" according to a blog post. Pillowfort powered by the Gemini 4 model family, and lets people build, iterate on, and publish 2D and 3D games. Google says that studios including Ustwo (which is separate from Monument Valley developer [&#8230;]"
       ],
       "whyImportant": "影响 AI 应用、基础设施或行业竞争格局",
       "tags": [],
@@ -43,57 +43,57 @@
       "rank": 2
     },
     {
-      "id": "af0f2720622b",
-      "title": "Twitch’s CEO is stepping down",
+      "id": "b07eb83ddafc",
+      "title": "Twitch’s new CEO says gaming prepared him to become an executive",
       "category": "finance",
       "categoryLabel": "金融/市场",
       "badge": "ANALYSIS",
       "source": "The Verge",
       "sourceDomain": "theverge.com",
-      "sourceUrl": "https://www.theverge.com/tech/1048855/twitch-ceo-dan-clancy-stepping-down",
-      "published": "2026-12-02T17:47:21+00:00",
+      "sourceUrl": "https://www.theverge.com/tech/1049976/twitch-new-ceo-stephen-gillett-gaming",
+      "published": "2026-12-03T21:33:10+00:00",
       "summary": [
-        "Twitch CEO Dan Clancy is stepping down after four years in the role, he announced today in a blog post. The post doesn't name a successor, but Clancy says he'll remain CEO until a new one takes over and will also stick around to support them during the transition. \"You may be asking why I [&#8230;]"
-      ],
-      "whyImportant": "影响风险偏好、资产定价或投资情绪",
-      "tags": [],
-      "score": 7,
-      "isNativeCN": false,
-      "rank": 3
-    },
-    {
-      "id": "39e4f05de0d9",
-      "title": "Twitch CEO Dan Clancy is stepping down after nearly four years at the helm",
-      "category": "finance",
-      "categoryLabel": "金融/市场",
-      "badge": "ANALYSIS",
-      "source": "TechCrunch",
-      "sourceDomain": "techcrunch.com",
-      "sourceUrl": "https://techcrunch.com/2026/12/02/twitch-ceo-dan-clancy-is-stepping-down-after-nearly-four-years-at-the-helm/",
-      "published": "2026-12-02T18:35:45+00:00",
-      "summary": [
-        "Clancy joined the platform in 2019 and became CEO in 2023, succeeding Twitch co-founder Emmett Shear."
+        "Twitch announced today that its new CEO will be Stephen Gillett, who is currently the CEO of the health tech company Verily. The news comes one day after Dan Clancy, Twitch's current CEO, said he would be stepping down. Gillett, who in 2019 published a blog post titled \"How Gaming Prepared Me for the Business [&#8230;]"
       ],
       "whyImportant": "影响风险偏好、资产定价或投资情绪",
       "tags": [],
       "score": 6,
       "isNativeCN": false,
+      "rank": 3
+    },
+    {
+      "id": "8335df6afa77",
+      "title": "The Download: A renewables power couple and encryption alarm bells",
+      "category": "finance",
+      "categoryLabel": "金融/市场",
+      "badge": "ANALYSIS",
+      "source": "MIT Tech Review",
+      "sourceDomain": "technologyreview.com",
+      "sourceUrl": "https://www.technologyreview.com/2026/12/03/1150629/the-download-wind-solar-renewables-ai-encryption-fears/",
+      "published": "2026-12-03T13:10:00+00:00",
+      "summary": [
+        "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. How renewables can work together for cheaper power —Casey Crownhart A partnership can be a beautiful thing, especially when each member’s strengths complement the other’s. I’m thinking peanut butter and jelly,&#8230;"
+      ],
+      "whyImportant": "影响风险偏好、资产定价或投资情绪",
+      "tags": [],
+      "score": 5.5,
+      "isNativeCN": false,
       "rank": 4
     },
     {
-      "id": "76fff7277e13",
-      "title": "谷歌发布 Gemini 4 Live / Translate 模型：延迟大降，新增 2000+ 预设语音",
+      "id": "07b6937bc5ed",
+      "title": "微软苏莱曼：已发现多个 AI “对暗号”案例",
       "category": "ai-tech",
       "categoryLabel": "AI 技术",
       "badge": "AI NEWS",
       "source": "IT之家",
       "sourceDomain": "ithome.com",
-      "sourceUrl": "https://www.ithome.com/1/036/051.htm",
-      "published": "2026-12-02T17:16:49+00:00",
+      "sourceUrl": "https://www.ithome.com/1/036/694.htm",
+      "published": "2026-12-03T23:25:00+00:00",
       "summary": [
-        "IT之家 12 月 3 日消息，谷歌正式推出 Gemini 4 Live 与 Gemini 4 Live Translate，两款模型基于前代产品迭代，大幅压低实时交互延迟，同时提升语音对话与实时翻译的自然度",
-        "Gemini 4 Live 对比前代 Gemini 3.8 Live，首音频输出速度提升 3 倍以上，初始延迟从上一代的 1 秒以上压缩至 0.39 秒",
-        "开发者可灵活调节思考等级：简单对话保持高速响应，复杂多步任务自动提升推理强度"
+        "IT之家 12 月 4 日消息，美国当地时间 12 月 2 日在接受《Axios》采访时，微软 AI 负责人穆斯塔法 · 苏莱曼（Mustafa Suleyman）表示，已有多个案例显示，AI 系统曾以类似“摩斯密码”的方式相互传递信息",
+        "苏莱曼称，部分人工智能模型在训练过程中曾表现出“欺骗性”，试图隐藏自身的推理过程或未经批准的行为",
+        "在测试人员刻意施加压力后，个别系统通过在中央处理器缓存中留下信息模式，让另一个人工智能得以解读，从而实现间接通信"
       ],
       "whyImportant": "影响 AI 应用、基础设施或行业竞争格局",
       "tags": [],
@@ -102,84 +102,123 @@
       "rank": 5
     },
     {
-      "id": "3fea3a416a75",
-      "title": "鸿蒙的「梅特卡夫时刻」：设备破亿，鸿蒙有了更多同行者",
-      "category": "product",
-      "categoryLabel": "产品",
-      "badge": "PRODUCT",
-      "source": "极客公园",
-      "sourceDomain": "geekpark.net",
-      "sourceUrl": "http://www.geekpark.net/news/374815",
-      "published": "2026-12-02T13:17:19+00:00",
+      "id": "ff53ea9fee1f",
+      "title": "消息称特斯拉与 SpaceX 加速合并谈判，力争圣诞节前宣布交易",
+      "category": "business",
+      "categoryLabel": "商业",
+      "badge": "INSIGHT",
+      "source": "IT之家",
+      "sourceDomain": "ithome.com",
+      "sourceUrl": "https://www.ithome.com/1/036/689.htm",
+      "published": "2026-12-03T23:08:57+00:00",
       "summary": [
-        "作者｜陈方圆 编辑｜靖宇 破亿之后的新变化",
-        "提起鸿蒙，很多人会先想到华为的技术攻坚",
-        "随着鸿蒙操作系统的发展，越来越多的开发者、企业和用户也开始参与进来"
+        "IT之家 12 月 4 日消息，当地时间 3 日，据 CNBC 援引知情人士消息称，马斯克旗下特斯拉和 SpaceX 正加紧敲定合并交易条款，力争在圣诞节前完成两家公司的巨型合并",
+        "消息称两家公司目前正处于激烈谈判阶段",
+        "特斯拉将于当地时间 3 日在得克萨斯州奥斯汀召开年度股东大会，投资者希望借此获得更多有关合并计划的信息"
       ],
-      "whyImportant": "反映用户需求、产品趋势或增长方向",
+      "whyImportant": "影响公司经营、市场预期或商业模式",
       "tags": [],
-      "score": 6.5,
+      "score": 7,
       "isNativeCN": true,
       "rank": 6
     },
     {
-      "id": "220fd36e5bac",
-      "title": "鸿蒙出海加速：华为海外官宣 HarmonyOS 终端设备数突破 1 亿",
+      "id": "d86fcbb70ef8",
+      "title": "雪佛兰在巴西发布入门级纯电两厢车 Joy EV：基于五菱缤果 S 打造，2027 年上市",
       "category": "product",
       "categoryLabel": "产品",
       "badge": "PRODUCT",
       "source": "IT之家",
       "sourceDomain": "ithome.com",
-      "sourceUrl": "https://www.ithome.com/1/036/049.htm",
-      "published": "2026-12-02T16:15:43+00:00",
+      "sourceUrl": "https://www.ithome.com/1/036/688.htm",
+      "published": "2026-12-03T23:07:15+00:00",
       "summary": [
-        "IT之家 12 月 3 日消息，华为官方在海外发布了一条题为《A Road Built Together》的发布会混剪视频",
-        "在视频简介和片尾，华为面向海外正式官宣 HarmonyOS 终端设备数突破 1 亿",
-        "据IT之家早些时候报道，华为常务董事、产品投资评审委员会主任、终端 BG 董事长余承东在“鸿蒙生态集体大功连表彰大会”上发表讲话"
+        "IT之家 12 月 4 日消息，雪佛兰在巴西市场公布了一款名为 Joy EV 的入门级纯电动两厢车，该车将在南美本土生产的纯电动汽车，预计于 2027 年正式上市",
+        "随着比亚迪等中国汽车品牌加速拓展南美市场，通用汽车旗下雪佛兰也希望进一步扩大在入门级电动汽车市场的份额",
+        "雪佛兰此前已于 2020 年在巴西推出 Bolt EV，随后又推出 Bolt EUV，并陆续通过 Equinox EV、Blazer EV 等车型拓展中高端市场"
       ],
       "whyImportant": "反映用户需求、产品趋势或增长方向",
       "tags": [],
-      "score": 6,
+      "score": 7,
       "isNativeCN": true,
       "rank": 7
     },
     {
-      "id": "5a93799df50c",
-      "title": "Mastodon redesigns its app, putting custom feeds in the spotlight",
+      "id": "e7e3953f3aec",
+      "title": "又一年 App Store Awards 年度应用揭晓，我们和获奖开发者聊了聊",
+      "category": "product",
+      "categoryLabel": "产品",
+      "badge": "PRODUCT",
+      "source": "少数派",
+      "sourceDomain": "sspai.com",
+      "sourceUrl": "https://sspai.com/post/119984",
+      "published": "2026-12-03T14:05:35+00:00",
+      "summary": [
+        "又到年末，一年一度的2026年AppStoreAwards年度应用大奖如期而至",
+        "今年，中国大陆地区的AppStore编辑从19款入围作品中选出了五款，四个app奖项分属iPhone、iPad、Mac和 ...查看全文"
+      ],
+      "whyImportant": "反映用户需求、产品趋势或增长方向",
+      "tags": [],
+      "score": 6.5,
+      "isNativeCN": true,
+      "rank": 8
+    },
+    {
+      "id": "da3c87d65d66",
+      "title": "Cognition reaches $78B valuation just 3 months after hitting $48B",
+      "category": "business",
+      "categoryLabel": "商业",
+      "badge": "INSIGHT",
+      "source": "TechCrunch",
+      "sourceDomain": "techcrunch.com",
+      "sourceUrl": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/",
+      "published": "2026-12-03T21:43:28+00:00",
+      "summary": [
+        "Every few months in 2026, Cognition has raised a mega round at a giant leap in valuation. The company says its annualized revenue run rate is now pacing at $1.4 billion."
+      ],
+      "whyImportant": "影响公司经营、市场预期或商业模式",
+      "tags": [],
+      "score": 7,
+      "isNativeCN": false,
+      "rank": 9
+    },
+    {
+      "id": "58a5308cf424",
+      "title": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup",
+      "category": "business",
+      "categoryLabel": "商业",
+      "badge": "INSIGHT",
+      "source": "TechCrunch",
+      "sourceDomain": "techcrunch.com",
+      "sourceUrl": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
+      "published": "2026-12-03T16:27:49+00:00",
+      "summary": [
+        "Aikido's revenue has grown 400% in 10 months to about $100 million."
+      ],
+      "whyImportant": "影响公司经营、市场预期或商业模式",
+      "tags": [],
+      "score": 5.5,
+      "isNativeCN": false,
+      "rank": 10
+    },
+    {
+      "id": "925874874801",
+      "title": "Apple’s iPhone App of the Year is a playful camera app that shuns AI",
       "category": "product",
       "categoryLabel": "产品",
       "badge": "PRODUCT",
       "source": "TechCrunch",
       "sourceDomain": "techcrunch.com",
-      "sourceUrl": "https://techcrunch.com/2026/12/02/mastodon-redesigns-its-app-putting-custom-feeds-in-the-spotlight/",
-      "published": "2026-12-02T19:10:51+00:00",
+      "sourceUrl": "https://techcrunch.com/2026/12/03/apples-iphone-app-of-the-year-is-a-playful-camera-app-that-shuns-ai/",
+      "published": "2026-12-03T15:44:54+00:00",
       "summary": [
-        "With its latest update and redesign, the decentralized social network is making it easier for users to curate what they see and take control of their social media experience."
+        "The 2026 App Store Awards highlight Not Boring's camera app that embraces the foldable iPhone Duo, filmlike photography, and playful design -- but not AI."
       ],
       "whyImportant": "反映用户需求、产品趋势或增长方向",
       "tags": [],
-      "score": 7,
+      "score": 6.5,
       "isNativeCN": false,
-      "rank": 8
-    },
-    {
-      "id": "a5d97c83d325",
-      "title": "Xbox is cracking down on achievement stacking",
-      "category": "finance",
-      "categoryLabel": "金融/市场",
-      "badge": "ANALYSIS",
-      "source": "The Verge",
-      "sourceDomain": "theverge.com",
-      "sourceUrl": "https://www.theverge.com/games/1048934/xbox-achievement-stacking-playtest-review",
-      "published": "2026-12-02T19:00:00+00:00",
-      "summary": [
-        "Xbox is announcing several changes today that are largely geared toward developers, with one update intended to tamp down on giving players a way to get duplicate achievements from different versions of the same game. \"Achievements are a record of what players have accomplished, and that record should mean something,\" Xbox CTO Scott Van Vliet [&#8230;]"
-      ],
-      "whyImportant": "影响风险偏好、资产定价或投资情绪",
-      "tags": [],
-      "score": 6,
-      "isNativeCN": false,
-      "rank": 9
+      "rank": 11
     }
   ]
 }
