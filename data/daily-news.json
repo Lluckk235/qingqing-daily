@@ -1,9 +1,47 @@
 {
-  "date": "2026-12-05",
-  "generated": "2026-12-05T13:59:31.757587+08:00",
-  "total": 11,
+  "date": "2026-12-06",
+  "generated": "2026-12-06T00:48:57.223668+08:00",
+  "total": 10,
   "defaultDisplay": 6,
   "news": [
+    {
+      "id": "5546d25f278a",
+      "title": "Pebble’s $75 ring puts AI agents at your fingertips",
+      "category": "ai-tech",
+      "categoryLabel": "AI 技术",
+      "badge": "AI NEWS",
+      "source": "TechCrunch",
+      "sourceDomain": "techcrunch.com",
+      "sourceUrl": "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/",
+      "published": "2026-12-05T16:15:00+00:00",
+      "summary": [
+        "Pebble's Index 01 can take good notes and reminders, even if you don't use AI."
+      ],
+      "whyImportant": "影响 AI 应用、基础设施或行业竞争格局",
+      "tags": [],
+      "score": 7,
+      "isNativeCN": false,
+      "rank": 1
+    },
+    {
+      "id": "57757eed8005",
+      "title": "Hallmark’s PlayStation ornament is a great console replica for just $20",
+      "category": "ai-tech",
+      "categoryLabel": "AI 技术",
+      "badge": "AI NEWS",
+      "source": "The Verge",
+      "sourceDomain": "theverge.com",
+      "sourceUrl": "https://www.theverge.com/gadgets/1050844/hallmark-keepsake-sony-playstation-console-ornament-deal-sale",
+      "published": "2026-12-05T15:58:00+00:00",
+      "summary": [
+        "As a child of the ’90s, I admittedly have a soft spot for Sony’s original PlayStation console, which hit store shelves in the halcyon days of &#8217;95. That’s probably why Hallmark’s new-ish Keepsake ornament hits me as hard as it does, even if the MSRP of $28.99 has often discouraged me from picking it up. [&#8230;]"
+      ],
+      "whyImportant": "影响 AI 应用、基础设施或行业竞争格局",
+      "tags": [],
+      "score": 6,
+      "isNativeCN": false,
+      "rank": 2
+    },
     {
       "id": "5bd2716a4332",
       "title": "The Download: Air-breathing satellites and AI’s drug industry takeover",
@@ -19,9 +57,9 @@
       ],
       "whyImportant": "影响风险偏好、资产定价或投资情绪",
       "tags": [],
-      "score": 5,
+      "score": 4.5,
       "isNativeCN": false,
-      "rank": 1
+      "rank": 3
     },
     {
       "id": "1ba4725931ac",
@@ -38,89 +76,30 @@
       ],
       "whyImportant": "影响风险偏好、资产定价或投资情绪",
       "tags": [],
-      "score": 4.5,
-      "isNativeCN": false,
-      "rank": 2
-    },
-    {
-      "id": "2b8705319b4a",
-      "title": "The biggest obstacle to runaway AI is paying for compute",
-      "category": "ai-tech",
-      "categoryLabel": "AI 技术",
-      "badge": "AI NEWS",
-      "source": "TechCrunch",
-      "sourceDomain": "techcrunch.com",
-      "sourceUrl": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
-      "published": "2026-12-04T13:00:00+00:00",
-      "summary": [
-        "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive."
-      ],
-      "whyImportant": "影响 AI 应用、基础设施或行业竞争格局",
-      "tags": [],
-      "score": 6,
-      "isNativeCN": false,
-      "rank": 3
-    },
-    {
-      "id": "f46bdc2e5157",
-      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
-      "category": "ai-tech",
-      "categoryLabel": "AI 技术",
-      "badge": "AI NEWS",
-      "source": "TechCrunch",
-      "sourceDomain": "techcrunch.com",
-      "sourceUrl": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
-      "published": "2026-12-04T21:02:42+00:00",
-      "summary": [
-        "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints."
-      ],
-      "whyImportant": "影响 AI 应用、基础设施或行业竞争格局",
-      "tags": [],
-      "score": 5.5,
+      "score": 4,
       "isNativeCN": false,
       "rank": 4
     },
     {
-      "id": "d16f8734cd8e",
-      "title": "MiniMax  M4 旗舰模型发布；DeepSeek 发布开源 AI 风险管控文件； ChatGPT 周活用户超 12 亿｜极客早知道",
+      "id": "892e29ea5d34",
+      "title": "20 年后，发明了云的亚马逊云科技，要开始为 Agent 重新做云",
       "category": "ai-tech",
       "categoryLabel": "AI 技术",
       "badge": "AI NEWS",
       "source": "极客公园",
       "sourceDomain": "geekpark.net",
-      "sourceUrl": "http://www.geekpark.net/news/374873",
-      "published": "2026-12-04T00:48:00+00:00",
+      "sourceUrl": "http://www.geekpark.net/news/374937",
+      "published": "2026-12-05T08:44:58+00:00",
       "summary": [
-        "MiniMax 旗舰模型 M4 发布：长程编码性能明显提升，适配华为 950DT 及平头哥真武 M890 等国产芯片 12 月 3 日消息，MiniMax 今日正式发布其新一代原生多模态大模型 M4，并首发上线 MiniMax Code",
-        "MiniMax 承诺将在完成内部及第三方安全评测后继续开放模型权重",
-        "该模型总参数达 2.74 万亿，单 Token 激活 660 亿参数，支持百万 Token 上下文，是其迄今训练过的最智能模型"
+        "作者｜Cynthia 编辑｜郑玄 围绕 Agent 重构一切",
+        "20 年前，2006 年的春天",
+        "在那个还以自建机房为主流的年代里，亚马逊云科技推出了 Amazon S3，几个月后，Amazon EC2 也正式上线"
       ],
       "whyImportant": "影响 AI 应用、基础设施或行业竞争格局",
       "tags": [],
-      "score": 5.5,
+      "score": 6.5,
       "isNativeCN": true,
       "rank": 5
-    },
-    {
-      "id": "37248053305e",
-      "title": "253 页闭门问询笔录公开：英伟达黄仁勋说了 138 次“我不记得了”、122 次“我不知道”",
-      "category": "product",
-      "categoryLabel": "产品",
-      "badge": "PRODUCT",
-      "source": "IT之家",
-      "sourceDomain": "ithome.com",
-      "sourceUrl": "https://www.ithome.com/1/037/386.htm",
-      "published": "2026-12-05T05:34:06+00:00",
-      "summary": [
-        "IT之家 12 月 5 日消息，美国众议院外交委员会昨日（12 月 4 日）发布公告，公布了一份 253 页的笔录文字稿，表示在 2026 年 12 月 1 日举行的闭门听证会上，英伟达黄仁勋在作证期间说了 138 次“我不记得了”和 122 次“我不知道”",
-        "IT之家附上相关截图如下：在婚外情方面，黄仁勋宣誓否认“2023 年至今没有婚外情”这个说法，承认存在其它婚外情",
-        "彭博社昨日（12 月 4 日）报道，在昨日召开的公开听证会上，黄仁勋承认和 Megaspeed International 高管黄乐（Alice Huang）的恋情始于 2024 年下半年，大约一年后，即 2026 年初左右结束"
-      ],
-      "whyImportant": "反映用户需求、产品趋势或增长方向",
-      "tags": [],
-      "score": 5,
-      "isNativeCN": true,
-      "rank": 6
     },
     {
       "id": "17f3daa48d3c",
@@ -137,85 +116,85 @@
       ],
       "whyImportant": "影响公司经营、市场预期或商业模式",
       "tags": [],
-      "score": 7,
+      "score": 6,
+      "isNativeCN": false,
+      "rank": 6
+    },
+    {
+      "id": "eee967cf043d",
+      "title": "No, Amazon didn’t lay off Goodreads’ entire engineering team (just some of them)",
+      "category": "business",
+      "categoryLabel": "商业",
+      "badge": "INSIGHT",
+      "source": "TechCrunch",
+      "sourceDomain": "techcrunch.com",
+      "sourceUrl": "https://techcrunch.com/2026/12/04/no-amazon-didnt-lay-off-goodreads-entire-engineering-team-just-some-of-them/",
+      "published": "2026-12-04T14:29:53+00:00",
+      "summary": [
+        "The layoffs at the popular book-tracking app have reignited longtime fears that Amazon will eventually abandon Goodreads."
+      ],
+      "whyImportant": "影响公司经营、市场预期或商业模式",
+      "tags": [],
+      "score": 3.5,
       "isNativeCN": false,
       "rank": 7
     },
     {
-      "id": "da3c87d65d66",
-      "title": "Cognition reaches $78B valuation just 3 months after hitting $48B",
-      "category": "business",
-      "categoryLabel": "商业",
-      "badge": "INSIGHT",
+      "id": "094cd3616d48",
+      "title": "8 more iPhone Duo apps that put its foldable screen to good use",
+      "category": "product",
+      "categoryLabel": "产品",
+      "badge": "PRODUCT",
       "source": "TechCrunch",
       "sourceDomain": "techcrunch.com",
-      "sourceUrl": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/",
-      "published": "2026-12-03T21:43:28+00:00",
+      "sourceUrl": "https://techcrunch.com/2026/12/05/8-more-iphone-duo-apps-that-put-its-foldable-screen-to-good-use/",
+      "published": "2026-12-05T15:18:36+00:00",
       "summary": [
-        "Every few months in 2026, Cognition has raised a mega-round at a giant leap in valuation. The company says its annualized revenue run rate is now pacing at $1.4 billion."
+        "With 400,000 apps now optimized for the iPhone Duo, indie developers continue to surprise us with creative uses for Apple's foldable."
       ],
-      "whyImportant": "影响公司经营、市场预期或商业模式",
+      "whyImportant": "反映用户需求、产品趋势或增长方向",
       "tags": [],
-      "score": 5.5,
+      "score": 7,
       "isNativeCN": false,
       "rank": 8
     },
     {
-      "id": "3fe409611785",
-      "title": "Inference startup Baseten raises $3B at $30B valuation",
-      "category": "business",
-      "categoryLabel": "商业",
-      "badge": "INSIGHT",
-      "source": "TechCrunch",
-      "sourceDomain": "techcrunch.com",
-      "sourceUrl": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/",
-      "published": "2026-12-03T23:49:46+00:00",
+      "id": "eb4e75430371",
+      "title": "A great new app for saving almost anything",
+      "category": "product",
+      "categoryLabel": "产品",
+      "badge": "PRODUCT",
+      "source": "The Verge",
+      "sourceDomain": "theverge.com",
+      "sourceUrl": "https://www.theverge.com/tech/1050578/basicclips-bookmarking-ray-gunn-installer",
+      "published": "2026-12-05T13:00:00+00:00",
       "summary": [
-        "This latest raise comes just six months after its last mega-raise and represents more than double a bump in valuation."
+        "Hi, friends! Welcome to Installer No. 154, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, happy Wrapped Week, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about Warren Buffett and Sarah Guo and Aaron Rodgers and Blade [&#8230;]"
       ],
-      "whyImportant": "影响公司经营、市场预期或商业模式",
+      "whyImportant": "反映用户需求、产品趋势或增长方向",
       "tags": [],
-      "score": 4.5,
+      "score": 7,
       "isNativeCN": false,
       "rank": 9
     },
     {
-      "id": "992cec280edb",
-      "title": "Sonos adds iPhone home screen widgets to its iOS app",
+      "id": "f816f6c18f6a",
+      "title": "Telepathic Instruments co-founder Charl Laubscher feels ‘gross’ about how much he relies on Google",
       "category": "product",
       "categoryLabel": "产品",
       "badge": "PRODUCT",
       "source": "The Verge",
       "sourceDomain": "theverge.com",
-      "sourceUrl": "https://www.theverge.com/tech/1050352/sonos-ios-mobile-app-iphone-home-screen-widgets",
-      "published": "2026-12-04T16:00:12+00:00",
+      "sourceUrl": "https://www.theverge.com/tech/1050315/telepathic-instruments-charl-laubscher-interview",
+      "published": "2026-12-05T16:00:00+00:00",
       "summary": [
-        "After adding support for iOS' Live Activities in August, an update to the Sonos iPhone app earlier this week introduced three home screen widgets providing quick access to playback controls and favorites without having to completely open the app. The Recently Played widget starts playing music you've recently enjoyed with a single tap, while Sonos [&#8230;]"
+        "Charl Laubscher doesn't have the name recognition of Tame Impala's Kevin Parker. But without him, the viral sensation that is the Orchid synth would not exist. Fourteen years ago, Laubscher founded the design firm Love and Money, which eventually led him to become a cofounder of Telepathic Instruments, where he acts as CEO. Since launching [&#8230;]"
       ],
       "whyImportant": "反映用户需求、产品趋势或增长方向",
       "tags": [],
-      "score": 6,
+      "score": 5,
       "isNativeCN": false,
       "rank": 10
-    },
-    {
-      "id": "f5acf75712ec",
-      "title": "TSMC breaks ground on fifth Arizona chipmaking plant",
-      "category": "product",
-      "categoryLabel": "产品",
-      "badge": "PRODUCT",
-      "source": "The Verge",
-      "sourceDomain": "theverge.com",
-      "sourceUrl": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
-      "published": "2026-12-04T22:57:28+00:00",
-      "summary": [
-        "Taiwan Semiconductor Manufacturing Company (TSMC) broke ground on its fifth chipmaking facility in Arizona on Friday, CNBC and the Associated Press report. President Donald Trump joined major tech leaders, including former Apple CEO Tim Cook, AMD CEO Lisa Su, Broadcom CEO Hock Tan, and Qualcomm CEO Cristiano Amon, at the groundbreaking ceremony in Phoenix. The [&#8230;]"
-      ],
-      "whyImportant": "反映用户需求、产品趋势或增长方向",
-      "tags": [],
-      "score": 4.5,
-      "isNativeCN": false,
-      "rank": 11
     }
   ]
 }
