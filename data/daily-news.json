@@ -1,82 +1,82 @@
 {
-  "date": "2026-12-08",
-  "generated": "2026-12-08T17:48:46.030258+08:00",
-  "total": 11,
+  "date": "2026-12-09",
+  "generated": "2026-12-09T07:06:13.388805+08:00",
+  "total": 9,
   "defaultDisplay": 6,
   "news": [
     {
-      "id": "274005d509cd",
-      "title": "The plummeting price of bitcoin has put Trump Media in a difficult spot",
-      "category": "finance",
-      "categoryLabel": "金融/市场",
-      "badge": "ANALYSIS",
+      "id": "eb3ce7f47150",
+      "title": "Concept raises $18M to teach AI agents how to be good coworkers",
+      "category": "ai-tech",
+      "categoryLabel": "AI 技术",
+      "badge": "AI NEWS",
       "source": "TechCrunch",
       "sourceDomain": "techcrunch.com",
-      "sourceUrl": "https://techcrunch.com/2026/12/07/the-plummeting-price-of-bitcoin-has-put-trump-media-in-a-difficult-spot/",
-      "published": "2026-12-07T17:00:03+00:00",
+      "sourceUrl": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+      "published": "2026-12-08T20:32:13+00:00",
       "summary": [
-        "TMTG borrowed $450 million from Coinbase and Blockchain.com earlier this year, backed by the company's bitcoin stockpile. Now the price of bitcoin has fallen far enough to trigger a margin call — essentially forcing TMTG to pay up."
+        "“When you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role within the business,” Kong told TechCrunch. “And we think that's a huge missing link within agents today”"
       ],
-      "whyImportant": "影响风险偏好、资产定价或投资情绪",
+      "whyImportant": "影响 AI 应用、基础设施或行业竞争格局",
       "tags": [],
-      "score": 6,
+      "score": 7,
       "isNativeCN": false,
       "rank": 1
     },
     {
-      "id": "8a7120a840c2",
-      "title": "LG’s battery business resumes partial production after cyberattack",
+      "id": "da747770fa09",
+      "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+      "category": "ai-tech",
+      "categoryLabel": "AI 技术",
+      "badge": "AI NEWS",
+      "source": "The Verge",
+      "sourceDomain": "theverge.com",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+      "published": "2026-12-08T21:31:00+00:00",
+      "summary": [
+        "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in light of recent advancements that led its AI models to find weaknesses in cryptography. The safeguards will prevent users from using Claude to research [&#8230;]"
+      ],
+      "whyImportant": "影响 AI 应用、基础设施或行业竞争格局",
+      "tags": [],
+      "score": 7,
+      "isNativeCN": false,
+      "rank": 2
+    },
+    {
+      "id": "c0c873bd3c9d",
+      "title": "The Download: The retro tech revival and AI’s communication problem",
+      "category": "finance",
+      "categoryLabel": "金融/市场",
+      "badge": "ANALYSIS",
+      "source": "MIT Tech Review",
+      "sourceDomain": "technologyreview.com",
+      "sourceUrl": "https://www.technologyreview.com/2026/12/08/1151583/the-download-the-download-retro-tech-ai-cryptography-communication/",
+      "published": "2026-12-08T13:10:00+00:00",
+      "summary": [
+        "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Why nostalgia and retro tech went mainstream this year Engaging with throwback tech used to be a niche pursuit that would get you branded a Luddite, but over the past year,&#8230;"
+      ],
+      "whyImportant": "影响风险偏好、资产定价或投资情绪",
+      "tags": [],
+      "score": 5.5,
+      "isNativeCN": false,
+      "rank": 3
+    },
+    {
+      "id": "c263e72e940f",
+      "title": "Vevo is shutting down in 2027",
       "category": "finance",
       "categoryLabel": "金融/市场",
       "badge": "ANALYSIS",
       "source": "TechCrunch",
       "sourceDomain": "techcrunch.com",
-      "sourceUrl": "https://techcrunch.com/2026/12/07/lgs-battery-business-resumes-partial-production-after-cyberattack/",
-      "published": "2026-12-07T14:18:44+00:00",
+      "sourceUrl": "https://techcrunch.com/2026/12/08/vevo-is-shutting-down-in-2027/",
+      "published": "2026-12-08T21:26:35+00:00",
       "summary": [
-        "LG Energy Solution has restarted seven of its 15 manufacturing facilities, after a cyberattack forced a worldwide production shutdown."
+        "Artists’ music videos will continue to be accessible through their official YouTube channels."
       ],
       "whyImportant": "影响风险偏好、资产定价或投资情绪",
       "tags": [],
-      "score": 4,
-      "isNativeCN": false,
-      "rank": 2
-    },
-    {
-      "id": "ed33ec441b90",
-      "title": "The Download: OpenAI’s chief scientist has an AI slowdown plan",
-      "category": "ai-tech",
-      "categoryLabel": "AI 技术",
-      "badge": "AI NEWS",
-      "source": "MIT Tech Review",
-      "sourceDomain": "technologyreview.com",
-      "sourceUrl": "https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/",
-      "published": "2026-12-07T13:10:00+00:00",
-      "summary": [
-        "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. OpenAI’s chief scientist: “We must establish a stopping point” —Will Douglas Heaven Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he&#8230;"
-      ],
-      "whyImportant": "影响 AI 应用、基础设施或行业竞争格局",
-      "tags": [],
-      "score": 6,
-      "isNativeCN": false,
-      "rank": 3
-    },
-    {
-      "id": "df339cd043c3",
-      "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
-      "category": "ai-tech",
-      "categoryLabel": "AI 技术",
-      "badge": "AI NEWS",
-      "source": "MIT Tech Review",
-      "sourceDomain": "technologyreview.com",
-      "sourceUrl": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
-      "published": "2026-12-07T11:21:08+00:00",
-      "summary": [
-        "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday. “I’m worried that unchecked development could lead to systems that&#8230;"
-      ],
-      "whyImportant": "影响 AI 应用、基础设施或行业竞争格局",
-      "tags": [],
-      "score": 6,
+      "score": 5,
       "isNativeCN": false,
       "rank": 4
     },
@@ -97,123 +97,87 @@
       ],
       "whyImportant": "影响 AI 应用、基础设施或行业竞争格局",
       "tags": [],
-      "score": 6,
+      "score": 5.5,
       "isNativeCN": true,
       "rank": 5
     },
     {
-      "id": "e8a96d366924",
-      "title": "Tesla, SpaceX call off merger over disagreements on valuation",
-      "category": "business",
-      "categoryLabel": "商业",
-      "badge": "INSIGHT",
-      "source": "TechCrunch",
-      "sourceDomain": "techcrunch.com",
-      "sourceUrl": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
-      "published": "2026-12-07T14:09:15+00:00",
+      "id": "ed9b2d89ab5b",
+      "title": "新思科技 2026 财年全年归母净利润 7.9 亿美元，同比下降 40.88%",
+      "category": "finance",
+      "categoryLabel": "金融/市场",
+      "badge": "ANALYSIS",
+      "source": "IT之家",
+      "sourceDomain": "ithome.com",
+      "sourceUrl": "https://www.ithome.com/1/038/953.htm",
+      "published": "2026-12-08T22:48:43+00:00",
       "summary": [
-        "Tesla said it is also dissolving its special committee that was formed to handle the merger."
+        "IT之家 12 月 9 日消息，新思科技今日发布 2026 财年（2025 年 11 月 1 日～2026 年 10 月 31 日）全年及第四财季（2026 年 8 月 1 日～2026 年 10 月 31 日）报告：2026 财年全年营业总收入：97.74 亿美元（IT之家注：现汇率约合 652.87 亿元人民币），同比增长 38.56%毛利润：71.58 亿美元（现汇率约合 478.16 亿元人民币），同比增长 31.81%毛利率：73.24%，同比下降 3.74 个百分点归母净利润：7.9 亿美元（现汇率约合 52.76 亿元人民币），同比下降 40.88%经营现金流：32.94 亿美元（现汇率约合 220 亿元人民币）自由现金流：30.36 亿美元（现汇率约合 202.8 亿元人民币）基本每股收益：4.14 美元（现汇率约合 27.65 元人民币）稀释每股收益：4.11 美元（现汇率约合 27.45 元人民币）资产负债率：36.33%，同比下降 4.93 个百分点2026 财年第四财季营业总收入：26.12 亿美元（现汇率约合 174.5 亿元人民币），同比增长 15.85%毛利润：19.43 亿美元（现汇率约合 129.81 亿元人民币），同比增长 21.45%毛利率：74.39%，同比增长 3.42 个百分点归母净利润：1.62 亿美元（现汇率约合 10.82 亿元人民币），同比下降 63.89%基本每股收益：0.85 美元（现汇率约合 5.68 元人民币）稀释每股收益：0.84 美元（现汇率约合 5.61 元人民币）资产负债率：36.33%，同比下降 4.93 个百分点 AI 解读新思科技 2026 财年全年营收与 Non-GAAP 盈利表现超出市场预期，全年营收落在指引上限附近，Non-GAAP 每股收益显著高于分析师一致预期，创历史最佳财年表现",
+        "公司与财报亮点新思科技（Synopsys, Nasdaq: SNPS）是全球 EDA（电子设计自动化）与半导体 IP 龙头，业务覆盖从芯片设计、验证、IP 到系统级仿真分析的全流程，2025 年完成对 Ansys 的收购后形成「从硅到系统」的差异化产品组合",
+        "2026 财年全年：实现创纪录全年营收 97.74 亿美元（现汇率约合 652.87 亿元人民币），较 2025 财年的 70.54 亿美元（现汇率约合 471.2 亿元人民币） 同比增长约 39%，其中 Ansys 并表贡献营收 30.3 亿美元（现汇率约合 202.4 亿元人民币）；全年 GAAP 归母净利润 7.9 亿美元（现汇率约合 52.76 亿元人民币），对应基本每股收益 4.14 美元（现汇率约合 27.65 元人民币）、稀释每股收益 4.11 美元（现汇率约合 27.45 元人民币）；Non-GAAP 口径全年净利润 29.65 亿美元（现汇率约合 198.05 亿元人民币），稀释每股收益 15.43 美元（现汇率约合 103.07 元人民币）"
       ],
-      "whyImportant": "影响公司经营、市场预期或商业模式",
+      "whyImportant": "影响风险偏好、资产定价或投资情绪",
       "tags": [],
-      "score": 6,
-      "isNativeCN": false,
+      "score": 7,
+      "isNativeCN": true,
       "rank": 6
     },
     {
-      "id": "65a1f3ff5d73",
-      "title": "QIZ Security raises $19M Series A, promising better encryption in a time of cyber anxiety",
-      "category": "business",
-      "categoryLabel": "商业",
-      "badge": "INSIGHT",
-      "source": "TechCrunch",
-      "sourceDomain": "techcrunch.com",
-      "sourceUrl": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
-      "published": "2026-12-07T13:00:00+00:00",
+      "id": "b329c0119eca",
+      "title": "Apple’s robot HomeView may launch next year",
+      "category": "product",
+      "categoryLabel": "产品",
+      "badge": "PRODUCT",
+      "source": "The Verge",
+      "sourceDomain": "theverge.com",
+      "sourceUrl": "https://www.theverge.com/tech/1052352/apple-robot-homeview",
+      "published": "2026-12-08T21:25:51+00:00",
       "summary": [
-        "QIZ Security is honing in on an omnipresent but often overlooked part of online security: encryption."
+        "Apple launched its HomeView smart display earlier this year, and it's looking to release a robotic version in 2027, Bloomberg reports. The rumored robot version will share \"design elements\" with the currently-available HomeView, but it has a rectangular 9-inch screen attached to a moveable robot arm and the base of the gadget can rotate. The [&#8230;]"
       ],
-      "whyImportant": "影响公司经营、市场预期或商业模式",
+      "whyImportant": "反映用户需求、产品趋势或增长方向",
       "tags": [],
-      "score": 4,
+      "score": 7,
       "isNativeCN": false,
       "rank": 7
     },
     {
-      "id": "2a87ff3e7216",
-      "title": "Tesla and SpaceX end talks over merger",
-      "category": "business",
-      "categoryLabel": "商业",
-      "badge": "INSIGHT",
-      "source": "Hacker News",
-      "sourceDomain": "ft.com",
-      "sourceUrl": "https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2",
-      "published": "2026-12-07T12:12:10+00:00",
-      "summary": [
-        "Comments"
-      ],
-      "whyImportant": "影响公司经营、市场预期或商业模式",
-      "tags": [],
-      "score": 3,
-      "isNativeCN": false,
-      "rank": 8
-    },
-    {
-      "id": "3f085927fba9",
-      "title": "The Fitbit Edge will now automatically turn off its screen when you’re asleep",
+      "id": "d1b1a7ff9ff2",
+      "title": "TeamViewer urges immediate software update after new bug allows hackers to take control of users’ devices",
       "category": "product",
       "categoryLabel": "产品",
       "badge": "PRODUCT",
-      "source": "The Verge",
-      "sourceDomain": "theverge.com",
-      "sourceUrl": "https://www.theverge.com/gadgets/1051572/fitbit-edge-auto-bedtime-mode-update",
-      "published": "2026-12-07T21:06:34+00:00",
+      "source": "TechCrunch",
+      "sourceDomain": "techcrunch.com",
+      "sourceUrl": "https://techcrunch.com/2026/12/08/teamviewer-urges-immediate-software-update-after-new-bug-allows-hackers-to-take-control-of-users-devices/",
+      "published": "2026-12-08T14:56:14+00:00",
       "summary": [
-        "The Fitbit Edge will now turn off its display when it detects you're asleep, disabling calls, notifications, and its tilt-to-wake feature automatically. \"Auto bedtime mode\" first appeared with the Pixel Watch 3 and will allow you to doze off without creating a dedicated sleep schedule or adjusting any settings. This feature is rolling out as [&#8230;]"
-      ],
-      "whyImportant": "反映用户需求、产品趋势或增长方向",
-      "tags": [],
-      "score": 6,
-      "isNativeCN": false,
-      "rank": 9
-    },
-    {
-      "id": "55d91bb6e4fb",
-      "title": "Here are the first photos from NASA’s new Roman Space Telescope",
-      "category": "product",
-      "categoryLabel": "产品",
-      "badge": "PRODUCT",
-      "source": "The Verge",
-      "sourceDomain": "theverge.com",
-      "sourceUrl": "https://www.theverge.com/science/1051726/nasa-roman-space-telescope-photos",
-      "published": "2026-12-07T23:46:01+00:00",
-      "summary": [
-        "NASA released the first seven images from the Nancy Grace Roman Space Telescope that launched in August to study exoplanets, dark matter, and dark energy. They include a 10-gigapixel image of the center of the Milky Way, a \"billion-pixel image\" of the Carina Nebula Complex, and the \"first-ever high-resolution, panoramic view\" of the Fornax A [&#8230;]"
+        "The remote access software maker said it has implemented server-side changes but is asking users to still update their software to prevent intrusions."
       ],
       "whyImportant": "反映用户需求、产品趋势或增长方向",
       "tags": [],
       "score": 5.5,
       "isNativeCN": false,
-      "rank": 10
+      "rank": 8
     },
     {
-      "id": "3260117fa13f",
-      "title": "Cohere updates its open source transcription model, launches a nano version",
+      "id": "a8521b89eb4c",
+      "title": "Why nostalgia and retro tech went mainstream this year",
       "category": "product",
       "categoryLabel": "产品",
       "badge": "PRODUCT",
-      "source": "TechCrunch",
-      "sourceDomain": "techcrunch.com",
-      "sourceUrl": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
-      "published": "2026-12-07T14:00:00+00:00",
+      "source": "MIT Tech Review",
+      "sourceDomain": "technologyreview.com",
+      "sourceUrl": "https://www.technologyreview.com/2026/12/08/1150606/nostalgia-retro-tech-mainstream/",
+      "published": "2026-12-08T09:40:15+00:00",
       "summary": [
-        "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation."
+        "Kari Lawler isn’t your typical twentysomething. Talk of the latest smartphone is not her vibe. But mention the Commodore Amiga A500, a computer released in 1987, and her eyes light up. Lawler, a YouTuber, has amassed 100,000 followers by tinkering with old technology, from Game Boys to early-1980s speech synthesizers.&#160; As befits a streamer whose&#8230;"
       ],
       "whyImportant": "反映用户需求、产品趋势或增长方向",
       "tags": [],
-      "score": 5,
+      "score": 4,
       "isNativeCN": false,
-      "rank": 11
+      "rank": 9
     }
   ]
 }
