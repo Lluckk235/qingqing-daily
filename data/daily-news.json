@@ -1,9 +1,28 @@
 {
   "date": "2026-12-09",
-  "generated": "2026-12-09T07:06:13.388805+08:00",
-  "total": 9,
+  "generated": "2026-12-09T17:38:46.977542+08:00",
+  "total": 10,
   "defaultDisplay": 6,
   "news": [
+    {
+      "id": "7b2ca1b474ab",
+      "title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
+      "category": "ai-tech",
+      "categoryLabel": "AI 技术",
+      "badge": "AI NEWS",
+      "source": "TechCrunch",
+      "sourceDomain": "techcrunch.com",
+      "sourceUrl": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+      "published": "2026-12-08T23:06:51+00:00",
+      "summary": [
+        "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building dangerous models."
+      ],
+      "whyImportant": "影响 AI 应用、基础设施或行业竞争格局",
+      "tags": [],
+      "score": 6.5,
+      "isNativeCN": false,
+      "rank": 1
+    },
     {
       "id": "eb3ce7f47150",
       "title": "Concept raises $18M to teach AI agents how to be good coworkers",
@@ -19,26 +38,7 @@
       ],
       "whyImportant": "影响 AI 应用、基础设施或行业竞争格局",
       "tags": [],
-      "score": 7,
-      "isNativeCN": false,
-      "rank": 1
-    },
-    {
-      "id": "da747770fa09",
-      "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
-      "category": "ai-tech",
-      "categoryLabel": "AI 技术",
-      "badge": "AI NEWS",
-      "source": "The Verge",
-      "sourceDomain": "theverge.com",
-      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
-      "published": "2026-12-08T21:31:00+00:00",
-      "summary": [
-        "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in light of recent advancements that led its AI models to find weaknesses in cryptography. The safeguards will prevent users from using Claude to research [&#8230;]"
-      ],
-      "whyImportant": "影响 AI 应用、基础设施或行业竞争格局",
-      "tags": [],
-      "score": 7,
+      "score": 6,
       "isNativeCN": false,
       "rank": 2
     },
@@ -57,7 +57,7 @@
       ],
       "whyImportant": "影响风险偏好、资产定价或投资情绪",
       "tags": [],
-      "score": 5.5,
+      "score": 5,
       "isNativeCN": false,
       "rank": 3
     },
@@ -76,51 +76,89 @@
       ],
       "whyImportant": "影响风险偏好、资产定价或投资情绪",
       "tags": [],
-      "score": 5,
+      "score": 4,
       "isNativeCN": false,
       "rank": 4
     },
     {
-      "id": "42df5ca2ac10",
-      "title": "2.7T 参数，不被高性能 HBM 卡脖子，MiniMax M4 刷新开源模型新纪录了",
+      "id": "6e0e4df2cc5a",
+      "title": "姜昱辰：为什么 OPPO 要跳出手机，做一款只有 9.8 克的 AI 硬件？",
       "category": "ai-tech",
       "categoryLabel": "AI 技术",
       "badge": "AI NEWS",
       "source": "极客公园",
       "sourceDomain": "geekpark.net",
-      "sourceUrl": "http://www.geekpark.net/news/375030",
-      "published": "2026-12-07T17:43:52+00:00",
+      "sourceUrl": "http://www.geekpark.net/news/375094",
+      "published": "2026-12-09T02:26:51+00:00",
       "summary": [
-        "作者｜Cynthia 编辑｜郑玄 就在前不久，我们编辑部拿到了 MiniMax 一款内部代号 M78的模型测试名额",
-        "几轮实测下来，我们一致认为，至少在前端、视觉编程等方向，这款模型有很大概率冲击国模 SOTA，甚至和 GPT 6.2 Astra、Claude fable5.2 坐一桌",
-        "但对比到一半，大家突然发现，好像有一点点不对"
+        "作者｜Moonshot 编辑｜靖宇 过去两年，AI Agent 的发展很大程度上围绕着生产力展开",
+        "从编程、数据分析到内容创作，AI 正在进入原本由人类完成的工作流程",
+        "无论是衡量产品价值，还是计算商业回报，这类 Agent 都有一套相对清晰的逻辑：它能够替代多少劳动力，节省多少时间，又能带来多少效率提升"
       ],
       "whyImportant": "影响 AI 应用、基础设施或行业竞争格局",
       "tags": [],
-      "score": 5.5,
+      "score": 6.5,
       "isNativeCN": true,
       "rank": 5
     },
     {
-      "id": "ed9b2d89ab5b",
-      "title": "新思科技 2026 财年全年归母净利润 7.9 亿美元，同比下降 40.88%",
-      "category": "finance",
-      "categoryLabel": "金融/市场",
-      "badge": "ANALYSIS",
+      "id": "849798ef6bc9",
+      "title": "小米 REDMI 新机通过 3C 认证：支持 100W 快充",
+      "category": "product",
+      "categoryLabel": "产品",
+      "badge": "PRODUCT",
       "source": "IT之家",
       "sourceDomain": "ithome.com",
-      "sourceUrl": "https://www.ithome.com/1/038/953.htm",
-      "published": "2026-12-08T22:48:43+00:00",
+      "sourceUrl": "https://www.ithome.com/1/039/329.htm",
+      "published": "2026-12-09T09:19:07+00:00",
       "summary": [
-        "IT之家 12 月 9 日消息，新思科技今日发布 2026 财年（2025 年 11 月 1 日～2026 年 10 月 31 日）全年及第四财季（2026 年 8 月 1 日～2026 年 10 月 31 日）报告：2026 财年全年营业总收入：97.74 亿美元（IT之家注：现汇率约合 652.87 亿元人民币），同比增长 38.56%毛利润：71.58 亿美元（现汇率约合 478.16 亿元人民币），同比增长 31.81%毛利率：73.24%，同比下降 3.74 个百分点归母净利润：7.9 亿美元（现汇率约合 52.76 亿元人民币），同比下降 40.88%经营现金流：32.94 亿美元（现汇率约合 220 亿元人民币）自由现金流：30.36 亿美元（现汇率约合 202.8 亿元人民币）基本每股收益：4.14 美元（现汇率约合 27.65 元人民币）稀释每股收益：4.11 美元（现汇率约合 27.45 元人民币）资产负债率：36.33%，同比下降 4.93 个百分点2026 财年第四财季营业总收入：26.12 亿美元（现汇率约合 174.5 亿元人民币），同比增长 15.85%毛利润：19.43 亿美元（现汇率约合 129.81 亿元人民币），同比增长 21.45%毛利率：74.39%，同比增长 3.42 个百分点归母净利润：1.62 亿美元（现汇率约合 10.82 亿元人民币），同比下降 63.89%基本每股收益：0.85 美元（现汇率约合 5.68 元人民币）稀释每股收益：0.84 美元（现汇率约合 5.61 元人民币）资产负债率：36.33%，同比下降 4.93 个百分点 AI 解读新思科技 2026 财年全年营收与 Non-GAAP 盈利表现超出市场预期，全年营收落在指引上限附近，Non-GAAP 每股收益显著高于分析师一致预期，创历史最佳财年表现",
-        "公司与财报亮点新思科技（Synopsys, Nasdaq: SNPS）是全球 EDA（电子设计自动化）与半导体 IP 龙头，业务覆盖从芯片设计、验证、IP 到系统级仿真分析的全流程，2025 年完成对 Ansys 的收购后形成「从硅到系统」的差异化产品组合",
-        "2026 财年全年：实现创纪录全年营收 97.74 亿美元（现汇率约合 652.87 亿元人民币），较 2025 财年的 70.54 亿美元（现汇率约合 471.2 亿元人民币） 同比增长约 39%，其中 Ansys 并表贡献营收 30.3 亿美元（现汇率约合 202.4 亿元人民币）；全年 GAAP 归母净利润 7.9 亿美元（现汇率约合 52.76 亿元人民币），对应基本每股收益 4.14 美元（现汇率约合 27.65 元人民币）、稀释每股收益 4.11 美元（现汇率约合 27.45 元人民币）；Non-GAAP 口径全年净利润 29.65 亿美元（现汇率约合 198.05 亿元人民币），稀释每股收益 15.43 美元（现汇率约合 103.07 元人民币）"
+        "IT之家 12 月 9 日消息，昨日有一款型号为 M016EB 的小米 5G 新机通过国家 3C 认证，目前三证齐全只待发布，预计有望在今年年底或 2027 年初发布",
+        "IT之家后续将保持关注",
+        "认证信息显示，该机搭配 MDY-18-EW 充电器，最高输出功率 100W，确认支持 100W 有线快充"
       ],
-      "whyImportant": "影响风险偏好、资产定价或投资情绪",
+      "whyImportant": "反映用户需求、产品趋势或增长方向",
       "tags": [],
       "score": 7,
       "isNativeCN": true,
       "rank": 6
+    },
+    {
+      "id": "689db8998ac3",
+      "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
+      "category": "business",
+      "categoryLabel": "商业",
+      "badge": "INSIGHT",
+      "source": "TechCrunch",
+      "sourceDomain": "techcrunch.com",
+      "sourceUrl": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
+      "published": "2026-12-08T23:54:44+00:00",
+      "summary": [
+        "A whole list of reasons killed the merger. Even so, these companies will continue to get closer."
+      ],
+      "whyImportant": "影响公司经营、市场预期或商业模式",
+      "tags": [],
+      "score": 5.5,
+      "isNativeCN": false,
+      "rank": 7
+    },
+    {
+      "id": "95266be2dceb",
+      "title": "Spotify is cutting 5 percent of its global workforce",
+      "category": "business",
+      "categoryLabel": "商业",
+      "badge": "INSIGHT",
+      "source": "The Verge",
+      "sourceDomain": "theverge.com",
+      "sourceUrl": "https://www.theverge.com/entertainment/1052696/spotify-layoffs-5-percent-global-workforce",
+      "published": "2026-12-09T09:03:19+00:00",
+      "summary": [
+        "Spotify has announced that it's laying off roughly 400 employees, which it says make up around 5 percent of its global workforce. A further 250 employees could lose their jobs next year, with those cuts subject to workers council consultation. Spotify co-CEOs Alex Norstr&#246;m and Gustav S&#246;derstr&#246;m announced the layoffs in a blog post today, [&#8230;]"
+      ],
+      "whyImportant": "影响公司经营、市场预期或商业模式",
+      "tags": [],
+      "score": 5,
+      "isNativeCN": false,
+      "rank": 8
     },
     {
       "id": "b329c0119eca",
@@ -137,9 +175,9 @@
       ],
       "whyImportant": "反映用户需求、产品趋势或增长方向",
       "tags": [],
-      "score": 7,
+      "score": 6,
       "isNativeCN": false,
-      "rank": 7
+      "rank": 9
     },
     {
       "id": "d1b1a7ff9ff2",
@@ -156,28 +194,9 @@
       ],
       "whyImportant": "反映用户需求、产品趋势或增长方向",
       "tags": [],
-      "score": 5.5,
+      "score": 5,
       "isNativeCN": false,
-      "rank": 8
-    },
-    {
-      "id": "a8521b89eb4c",
-      "title": "Why nostalgia and retro tech went mainstream this year",
-      "category": "product",
-      "categoryLabel": "产品",
-      "badge": "PRODUCT",
-      "source": "MIT Tech Review",
-      "sourceDomain": "technologyreview.com",
-      "sourceUrl": "https://www.technologyreview.com/2026/12/08/1150606/nostalgia-retro-tech-mainstream/",
-      "published": "2026-12-08T09:40:15+00:00",
-      "summary": [
-        "Kari Lawler isn’t your typical twentysomething. Talk of the latest smartphone is not her vibe. But mention the Commodore Amiga A500, a computer released in 1987, and her eyes light up. Lawler, a YouTuber, has amassed 100,000 followers by tinkering with old technology, from Game Boys to early-1980s speech synthesizers.&#160; As befits a streamer whose&#8230;"
-      ],
-      "whyImportant": "反映用户需求、产品趋势或增长方向",
-      "tags": [],
-      "score": 4,
-      "isNativeCN": false,
-      "rank": 9
+      "rank": 10
     }
   ]
 }
