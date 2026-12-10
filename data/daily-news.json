@@ -1,200 +1,198 @@
 {
-  "date": "2026-12-09",
-  "generated": "2026-12-09T17:38:46.977542+08:00",
+  "date": "2026-12-10",
+  "generated": "2026-12-10T10:23:23.672421+08:00",
   "total": 10,
   "defaultDisplay": 6,
   "news": [
     {
-      "id": "7b2ca1b474ab",
-      "title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
-      "category": "ai-tech",
-      "categoryLabel": "AI 技术",
-      "badge": "AI NEWS",
-      "source": "TechCrunch",
-      "sourceDomain": "techcrunch.com",
-      "sourceUrl": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
-      "published": "2026-12-08T23:06:51+00:00",
+      "id": "87ccef82958f",
+      "title": "Matthew Prince’s security warning has turned X into crypto vs. Cloudflare",
+      "category": "finance",
+      "categoryLabel": "金融/市场",
+      "badge": "ANALYSIS",
+      "source": "The Verge",
+      "sourceDomain": "theverge.com",
+      "sourceUrl": "https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare",
+      "published": "2026-12-09T18:20:18+00:00",
       "summary": [
-        "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building dangerous models."
+        "Cloudflare CEO Matthew Prince has ignited a firestorm on X, turning the crypto community against him after vaguely alluding to security flaws in Bitcoin. On Tuesday, Prince quote-posted X user Sami Ferahi. Ferahi lashed out at Bitcoin holders, accusing them of being naive and failing to take the threat of quantum computing seriously. Prince chimed [&#8230;]"
       ],
-      "whyImportant": "影响 AI 应用、基础设施或行业竞争格局",
+      "whyImportant": "影响风险偏好、资产定价或投资情绪",
       "tags": [],
-      "score": 6.5,
+      "score": 5.5,
       "isNativeCN": false,
       "rank": 1
     },
     {
-      "id": "eb3ce7f47150",
-      "title": "Concept raises $18M to teach AI agents how to be good coworkers",
+      "id": "b33a14956ccd",
+      "title": "Anker’s 140W charger can power four gadgets at once, and it’s down to $60",
+      "category": "finance",
+      "categoryLabel": "金融/市场",
+      "badge": "ANALYSIS",
+      "source": "The Verge",
+      "sourceDomain": "theverge.com",
+      "sourceUrl": "https://www.theverge.com/gadgets/1053041/anker-charger-140w-4-port-pd-3-1-with-usb-c-cable-deal-sale",
+      "published": "2026-12-09T19:30:00+00:00",
+      "summary": [
+        "If you’re traveling for the holidays and want to pack light, Anker’s 140W four-port charger can save you from having to lug around multiple power adapters. And right now, you can pick it up at Amazon and directly from Anker (with code WS24GCIUE2) in one of two colors for $59.99 ($30 off) , which matches [&#8230;]"
+      ],
+      "whyImportant": "影响风险偏好、资产定价或投资情绪",
+      "tags": [],
+      "score": 4.5,
+      "isNativeCN": false,
+      "rank": 2
+    },
+    {
+      "id": "417ee2cd32e6",
+      "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
       "category": "ai-tech",
       "categoryLabel": "AI 技术",
       "badge": "AI NEWS",
       "source": "TechCrunch",
       "sourceDomain": "techcrunch.com",
-      "sourceUrl": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
-      "published": "2026-12-08T20:32:13+00:00",
+      "sourceUrl": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
+      "published": "2026-12-09T22:19:32+00:00",
       "summary": [
-        "“When you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role within the business,” Kong told TechCrunch. “And we think that's a huge missing link within agents today”"
+        "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion."
       ],
       "whyImportant": "影响 AI 应用、基础设施或行业竞争格局",
       "tags": [],
-      "score": 6,
-      "isNativeCN": false,
-      "rank": 2
-    },
-    {
-      "id": "c0c873bd3c9d",
-      "title": "The Download: The retro tech revival and AI’s communication problem",
-      "category": "finance",
-      "categoryLabel": "金融/市场",
-      "badge": "ANALYSIS",
-      "source": "MIT Tech Review",
-      "sourceDomain": "technologyreview.com",
-      "sourceUrl": "https://www.technologyreview.com/2026/12/08/1151583/the-download-the-download-retro-tech-ai-cryptography-communication/",
-      "published": "2026-12-08T13:10:00+00:00",
-      "summary": [
-        "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Why nostalgia and retro tech went mainstream this year Engaging with throwback tech used to be a niche pursuit that would get you branded a Luddite, but over the past year,&#8230;"
-      ],
-      "whyImportant": "影响风险偏好、资产定价或投资情绪",
-      "tags": [],
-      "score": 5,
+      "score": 7,
       "isNativeCN": false,
       "rank": 3
     },
     {
-      "id": "c263e72e940f",
-      "title": "Vevo is shutting down in 2027",
-      "category": "finance",
-      "categoryLabel": "金融/市场",
-      "badge": "ANALYSIS",
+      "id": "fb9402ac21b8",
+      "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+      "category": "ai-tech",
+      "categoryLabel": "AI 技术",
+      "badge": "AI NEWS",
       "source": "TechCrunch",
       "sourceDomain": "techcrunch.com",
-      "sourceUrl": "https://techcrunch.com/2026/12/08/vevo-is-shutting-down-in-2027/",
-      "published": "2026-12-08T21:26:35+00:00",
+      "sourceUrl": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
+      "published": "2026-12-09T21:17:22+00:00",
       "summary": [
-        "Artists’ music videos will continue to be accessible through their official YouTube channels."
+        "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world."
       ],
-      "whyImportant": "影响风险偏好、资产定价或投资情绪",
+      "whyImportant": "影响 AI 应用、基础设施或行业竞争格局",
       "tags": [],
-      "score": 4,
+      "score": 7,
       "isNativeCN": false,
       "rank": 4
     },
     {
-      "id": "6e0e4df2cc5a",
-      "title": "姜昱辰：为什么 OPPO 要跳出手机，做一款只有 9.8 克的 AI 硬件？",
+      "id": "fa6fa65603a7",
+      "title": "英伟达将 CEO 黄仁勋的年薪降至 1 美元；《流浪地球 3》首支片段发布：华为成独家手机合作伙伴；李飞飞出任 AMD 首席科学家｜极客早知道",
       "category": "ai-tech",
       "categoryLabel": "AI 技术",
       "badge": "AI NEWS",
       "source": "极客公园",
       "sourceDomain": "geekpark.net",
-      "sourceUrl": "http://www.geekpark.net/news/375094",
-      "published": "2026-12-09T02:26:51+00:00",
+      "sourceUrl": "http://www.geekpark.net/news/375151",
+      "published": "2026-12-10T00:16:35+00:00",
       "summary": [
-        "作者｜Moonshot 编辑｜靖宇 过去两年，AI Agent 的发展很大程度上围绕着生产力展开",
-        "从编程、数据分析到内容创作，AI 正在进入原本由人类完成的工作流程",
-        "无论是衡量产品价值，还是计算商业回报，这类 Agent 都有一套相对清晰的逻辑：它能够替代多少劳动力，节省多少时间，又能带来多少效率提升"
+        "英伟达将 CEO 黄仁勋的年薪降至 1 美元，2028 财年结束前无任何奖金 12 月 10 日，英伟达提交的一份文件中宣布，黄仁勋的年度基本工资将降至 1 美元，并且在 2028 财年结束前，不再领取任何额外的现金激励或股权奖励",
+        "在之前的三个财年里，黄仁勋每年的总薪酬都超过 3,400 万美元（现汇率约合 2.27 亿元人民币）",
+        "在周三的文件中，英伟达还透露，将向克雷斯发放 25 万美元（现汇率约合 167.1 万元人民币）的现金津贴，以及目标价值为 2,000 万美元（现汇率约合 1.34 亿元人民币）的限制性股票单位（分两年归属）"
       ],
       "whyImportant": "影响 AI 应用、基础设施或行业竞争格局",
       "tags": [],
-      "score": 6.5,
+      "score": 7,
       "isNativeCN": true,
       "rank": 5
     },
     {
-      "id": "849798ef6bc9",
-      "title": "小米 REDMI 新机通过 3C 认证：支持 100W 快充",
-      "category": "product",
-      "categoryLabel": "产品",
-      "badge": "PRODUCT",
-      "source": "IT之家",
-      "sourceDomain": "ithome.com",
-      "sourceUrl": "https://www.ithome.com/1/039/329.htm",
-      "published": "2026-12-09T09:19:07+00:00",
-      "summary": [
-        "IT之家 12 月 9 日消息，昨日有一款型号为 M016EB 的小米 5G 新机通过国家 3C 认证，目前三证齐全只待发布，预计有望在今年年底或 2027 年初发布",
-        "IT之家后续将保持关注",
-        "认证信息显示，该机搭配 MDY-18-EW 充电器，最高输出功率 100W，确认支持 100W 有线快充"
-      ],
-      "whyImportant": "反映用户需求、产品趋势或增长方向",
-      "tags": [],
-      "score": 7,
-      "isNativeCN": true,
-      "rank": 6
-    },
-    {
-      "id": "689db8998ac3",
-      "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
+      "id": "99d11a51581f",
+      "title": "Karta raises $50M Series B to help rich foreigners use American credit cards",
       "category": "business",
       "categoryLabel": "商业",
       "badge": "INSIGHT",
       "source": "TechCrunch",
       "sourceDomain": "techcrunch.com",
-      "sourceUrl": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
-      "published": "2026-12-08T23:54:44+00:00",
+      "sourceUrl": "https://techcrunch.com/2026/12/09/karta-raises-50m-series-b-to-help-rich-foreigners-use-american-credit-cards/",
+      "published": "2026-12-09T16:44:28+00:00",
       "summary": [
-        "A whole list of reasons killed the merger. Even so, these companies will continue to get closer."
+        "The funding round was led by Norwest, with participation from Galaxy Ventures, Illuminate, Canary, F-Prime, and VanEck."
       ],
       "whyImportant": "影响公司经营、市场预期或商业模式",
       "tags": [],
       "score": 5.5,
       "isNativeCN": false,
+      "rank": 6
+    },
+    {
+      "id": "8251801d415a",
+      "title": "Oura faces U.S. patent setback in smart ring battle with Ultrahuman",
+      "category": "product",
+      "categoryLabel": "产品",
+      "badge": "PRODUCT",
+      "source": "TechCrunch",
+      "sourceDomain": "techcrunch.com",
+      "sourceUrl": "https://techcrunch.com/2026/12/09/oura-faces-u-s-patent-setback-in-smart-ring-battle-with-ultrahuman/",
+      "published": "2026-12-09T21:43:58+00:00",
+      "summary": [
+        "A foundational U.S. patent office decision has gone against Oura, but it doesn't automatically cancel the U.S. import ban on Ultrahuman's Ring Air. Oura says it will appeal if necessary."
+      ],
+      "whyImportant": "反映用户需求、产品趋势或增长方向",
+      "tags": [],
+      "score": 5,
+      "isNativeCN": false,
       "rank": 7
     },
     {
-      "id": "95266be2dceb",
-      "title": "Spotify is cutting 5 percent of its global workforce",
-      "category": "business",
-      "categoryLabel": "商业",
-      "badge": "INSIGHT",
+      "id": "909c5d15a8a6",
+      "title": "Just how shady is Trump’s Nvidia stock?",
+      "category": "product",
+      "categoryLabel": "产品",
+      "badge": "PRODUCT",
       "source": "The Verge",
       "sourceDomain": "theverge.com",
-      "sourceUrl": "https://www.theverge.com/entertainment/1052696/spotify-layoffs-5-percent-global-workforce",
-      "published": "2026-12-09T09:03:19+00:00",
+      "sourceUrl": "https://www.theverge.com/report/1053267/trump-grift-huang-market-manipulation-nvidia",
+      "published": "2026-12-09T21:00:00+00:00",
       "summary": [
-        "Spotify has announced that it's laying off roughly 400 employees, which it says make up around 5 percent of its global workforce. A further 250 employees could lose their jobs next year, with those cuts subject to workers council consultation. Spotify co-CEOs Alex Norstr&#246;m and Gustav S&#246;derstr&#246;m announced the layoffs in a blog post today, [&#8230;]"
+        "In late November, the stock market rallied immediately after Jensen Huang was reappointed as CEO of Nvidia - and so, likely, did President Donald Trump's portfolio. Trump reportedly faced up to $104 million in losses from the volatility that followed Huang's departure. When he pushed the board into bringing Huang back, the move fit a [&#8230;]"
       ],
-      "whyImportant": "影响公司经营、市场预期或商业模式",
+      "whyImportant": "反映用户需求、产品趋势或增长方向",
       "tags": [],
       "score": 5,
       "isNativeCN": false,
       "rank": 8
     },
     {
-      "id": "b329c0119eca",
-      "title": "Apple’s robot HomeView may launch next year",
+      "id": "2f70dbfd2e03",
+      "title": "The Verge’s 2026 gift guide for dads",
       "category": "product",
       "categoryLabel": "产品",
       "badge": "PRODUCT",
       "source": "The Verge",
       "sourceDomain": "theverge.com",
-      "sourceUrl": "https://www.theverge.com/tech/1052352/apple-robot-homeview",
-      "published": "2026-12-08T21:25:51+00:00",
+      "sourceUrl": "https://www.theverge.com/gadgets/1024777/best-gifts-for-dad-2026",
+      "published": "2026-12-09T20:30:00+00:00",
       "summary": [
-        "Apple launched its HomeView smart display earlier this year, and it's looking to release a robotic version in 2027, Bloomberg reports. The rumored robot version will share \"design elements\" with the currently-available HomeView, but it has a rectangular 9-inch screen attached to a moveable robot arm and the base of the gadget can rotate. The [&#8230;]"
-      ],
-      "whyImportant": "反映用户需求、产品趋势或增长方向",
-      "tags": [],
-      "score": 6,
-      "isNativeCN": false,
-      "rank": 9
-    },
-    {
-      "id": "d1b1a7ff9ff2",
-      "title": "TeamViewer urges immediate software update after new bug allows hackers to take control of users’ devices",
-      "category": "product",
-      "categoryLabel": "产品",
-      "badge": "PRODUCT",
-      "source": "TechCrunch",
-      "sourceDomain": "techcrunch.com",
-      "sourceUrl": "https://techcrunch.com/2026/12/08/teamviewer-urges-immediate-software-update-after-new-bug-allows-hackers-to-take-control-of-users-devices/",
-      "published": "2026-12-08T14:56:14+00:00",
-      "summary": [
-        "The remote access software maker said it has implemented server-side changes but is asking users to still update their software to prevent intrusions."
+        "Gone are the days when you could just buy your father a random tie or some leather-clad alcohol vessel or a shaving kit. Dads want - nay, deserve - something memorable. Luckily for you, it's not that hard to find something special that he'll approve of, and we're here to guide you. We've curated this [&#8230;]"
       ],
       "whyImportant": "反映用户需求、产品趋势或增长方向",
       "tags": [],
       "score": 5,
+      "isNativeCN": false,
+      "rank": 9
+    },
+    {
+      "id": "efad02d0206a",
+      "title": "LibreOffice downloads and donations surge as Europe grows wary of US tech",
+      "category": "finance",
+      "categoryLabel": "金融/市场",
+      "badge": "ANALYSIS",
+      "source": "Hacker News",
+      "sourceDomain": "theregister.com",
+      "sourceUrl": "https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394",
+      "published": "2026-12-09T19:55:07+00:00",
+      "summary": [
+        "Comments"
+      ],
+      "whyImportant": "影响风险偏好、资产定价或投资情绪",
+      "tags": [],
+      "score": 3.5,
       "isNativeCN": false,
       "rank": 10
     }
