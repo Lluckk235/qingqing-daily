@@ -1,21 +1,21 @@
 {
   "date": "2026-12-11",
-  "generated": "2026-12-11T03:13:10.412854+08:00",
-  "total": 6,
+  "generated": "2026-12-11T21:40:19.840810+08:00",
+  "total": 8,
   "defaultDisplay": 6,
   "news": [
     {
-      "id": "46ba075175e6",
-      "title": "Gemini in Chrome can now automatically apply saved AI skills",
+      "id": "752b5aac0e8b",
+      "title": "AI is infiltrating IVF. We don’t know if it’s actually helping.",
       "category": "ai-tech",
       "categoryLabel": "AI 技术",
       "badge": "AI NEWS",
-      "source": "TechCrunch",
-      "sourceDomain": "techcrunch.com",
-      "sourceUrl": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
-      "published": "2026-12-10T18:49:39+00:00",
+      "source": "MIT Tech Review",
+      "sourceDomain": "technologyreview.com",
+      "sourceUrl": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/",
+      "published": "2026-12-11T10:00:00+00:00",
       "summary": [
-        "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions."
+        "Artificial intelligence is rapidly infiltrating medicine. AI tools are being used to transcribe doctor appointments, triage patients, and analyze scans. And they might even be able to help people have babies. That’s the hope of plenty of doctors and scientists exploring ways to improve IVF using AI and automation—whether to screen sperm, analyze eggs, aid&#8230;"
       ],
       "whyImportant": "影响 AI 应用、基础设施或行业竞争格局",
       "tags": [],
@@ -24,17 +24,17 @@
       "rank": 1
     },
     {
-      "id": "186609de096c",
-      "title": "Instinct brings its AI agent to Google Messages with RCS support",
+      "id": "e3da2b1cc78f",
+      "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
       "category": "ai-tech",
       "categoryLabel": "AI 技术",
       "badge": "AI NEWS",
       "source": "TechCrunch",
       "sourceDomain": "techcrunch.com",
-      "sourceUrl": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
-      "published": "2026-12-10T16:39:55+00:00",
+      "sourceUrl": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+      "published": "2026-12-11T07:41:20+00:00",
       "summary": [
-        "The AI assistant is expanding its reach through a Google partnership that lets users interact with it via RCS, with no new app to download."
+        "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too."
       ],
       "whyImportant": "影响 AI 应用、基础设施或行业竞争格局",
       "tags": [],
@@ -43,82 +43,122 @@
       "rank": 2
     },
     {
-      "id": "4630551147e3",
-      "title": "一只售价 1100 元的蝴蝶，让我们重新看了看硬件行业",
+      "id": "16fc08b60d33",
+      "title": "Ex-special forces founders raise $24.5M to bring military tactics to disasters",
+      "category": "finance",
+      "categoryLabel": "金融/市场",
+      "badge": "ANALYSIS",
+      "source": "TechCrunch",
+      "sourceDomain": "techcrunch.com",
+      "sourceUrl": "https://techcrunch.com/2026/12/10/ex-special-forces-founders-raise-24-5m-to-bring-military-tactics-to-disasters/",
+      "published": "2026-12-11T06:13:00+00:00",
+      "summary": [
+        "Prime Minute, a startup run partly by military veterans, wants to knock out wildfires while they're still small by dropping self-steering canisters of water or foam from high up."
+      ],
+      "whyImportant": "影响风险偏好、资产定价或投资情绪",
+      "tags": [],
+      "score": 4.5,
+      "isNativeCN": false,
+      "rank": 3
+    },
+    {
+      "id": "978741339daa",
+      "title": "杨慧：AI 的下一次提速，可能来自量子计算",
       "category": "ai-tech",
       "categoryLabel": "AI 技术",
       "badge": "AI NEWS",
       "source": "极客公园",
       "sourceDomain": "geekpark.net",
-      "sourceUrl": "http://www.geekpark.net/news/375230",
-      "published": "2026-12-10T11:07:24+00:00",
+      "sourceUrl": "http://www.geekpark.net/news/375287",
+      "published": "2026-12-11T11:44:46+00:00",
       "summary": [
-        "硬件越来越像机器人，做它的人却不像工程师了",
-        "作者｜Li Yuan编辑｜郑玄没有螺旋桨的嗡鸣，也没有任何绳索牵引，一只扑翼仿生蝴蝶就这样扇着轻薄的翅膀，晃晃悠悠飞进了会场半空",
-        "这是地瓜机器人 DDC 2026 首届黑客松的决赛现场——近 3000 人报名，筛出 124 位选手在会场里限时 48 小时把想法落到硬件真机上，最终只有 10 组能站上这个舞台"
+        "作者｜汤一涛 编辑｜靖宇 过去一年，大模型正在给机器人装上「大脑」",
+        "谷歌 DeepMind 今年 7 月发布的 Gemini Robotics 2，已经能控制人形机器人的五指灵巧手打结、封密封袋；Physical Intelligence 在 4 月发布的 &pi;0.7，能在没见过的环境里听懂指令、完成多步骤任务",
+        "机器人开始从只会重复单一任务，向应对陌生场景迈进"
       ],
       "whyImportant": "影响 AI 应用、基础设施或行业竞争格局",
       "tags": [],
-      "score": 6.5,
+      "score": 7,
       "isNativeCN": true,
-      "rank": 3
+      "rank": 4
     },
     {
-      "id": "c85e446eb065",
-      "title": "Apple’s new ‘managed financing’ will disable iPhone apps if you don’t pay on time",
+      "id": "426c78f75cc3",
+      "title": "vivo 声明：S70 系列新品发布会采用定向邀约制，未开放任何售票渠道",
+      "category": "product",
+      "categoryLabel": "产品",
+      "badge": "PRODUCT",
+      "source": "IT之家",
+      "sourceDomain": "ithome.com",
+      "sourceUrl": "https://www.ithome.com/1/040/759.htm",
+      "published": "2026-12-11T13:32:47+00:00",
+      "summary": [
+        "IT之家 12 月 11 日消息，vivo 今晚发布官方声明：vivo S70 系列新品发布会采用定向邀约制，未开放任何售票渠道，亦未授权任何第三方售卖入场资格",
+        "声明提到，针对目前网络上出现的各类声称可代购、转售发布会门票的虚假信息，vivo 在此郑重提醒广大消费者与粉丝，请大家切勿轻信，谨防受骗",
+        "vivo S70 系列手机定档 12 月 14 日 19:00 发布，新机由田曦薇担任 S70 系列美学大使，提供闪光人像专业套装（需单独购买），分为 vivo S70、S70 旗舰版两款机型"
+      ],
+      "whyImportant": "反映用户需求、产品趋势或增长方向",
+      "tags": [],
+      "score": 7,
+      "isNativeCN": true,
+      "rank": 5
+    },
+    {
+      "id": "638705bf05af",
+      "title": "Runlayer nabs $90M from Iconiq, Satya Nadella, and Mustafa Suleyman",
+      "category": "business",
+      "categoryLabel": "商业",
+      "badge": "INSIGHT",
+      "source": "TechCrunch",
+      "sourceDomain": "techcrunch.com",
+      "sourceUrl": "https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman/",
+      "published": "2026-12-10T22:26:15+00:00",
+      "summary": [
+        "This was a preemptive round that came together in under a week, according to Runlayer. It's the startup's third round in a year, bringing its total funding to $132 million."
+      ],
+      "whyImportant": "影响公司经营、市场预期或商业模式",
+      "tags": [],
+      "score": 4,
+      "isNativeCN": false,
+      "rank": 6
+    },
+    {
+      "id": "15acf790334b",
+      "title": "The HomeView&#8217;s first big update lets you chat with AI assistants like ChatGPT and Claude",
       "category": "product",
       "categoryLabel": "产品",
       "badge": "PRODUCT",
       "source": "The Verge",
       "sourceDomain": "theverge.com",
-      "sourceUrl": "https://www.theverge.com/tech/1053739/apple-iphone-managed-financing-disable-apps",
-      "published": "2026-12-10T16:50:15+00:00",
+      "sourceUrl": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+      "published": "2026-12-10T21:59:56+00:00",
       "summary": [
-        "iPhones purchased through Apple's new \"Managed Financing\" program may flip to a Restricted Mode that disables apps if a customer misses a payment, according to a support document on its website. If Restricted Mode is on, you'll still have access to several critical apps, including Phone, Messages, Settings, Clock, Passwords, and Wallet, but other apps [&#8230;]"
+        "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major software update for the recently-released smart display, as reported by 9to5Mac. As part of the update, \"Supported third-party voice-based conversation apps automatically appear on HomeView when connected [&#8230;]"
       ],
       "whyImportant": "反映用户需求、产品趋势或增长方向",
       "tags": [],
-      "score": 7,
+      "score": 6,
       "isNativeCN": false,
-      "rank": 4
+      "rank": 7
     },
     {
-      "id": "9c1c3e2e5c8f",
-      "title": "Uber launches EV charging features to get more drivers to go electric",
+      "id": "42bcafdcaa74",
+      "title": "The next BioShock is a new shooter called Memento Mori",
       "category": "product",
       "categoryLabel": "产品",
       "badge": "PRODUCT",
-      "source": "TechCrunch",
-      "sourceDomain": "techcrunch.com",
-      "sourceUrl": "https://techcrunch.com/2026/12/10/uber-launches-ev-charging-feature-to-get-more-drivers-to-go-electric/",
-      "published": "2026-12-10T13:00:00+00:00",
+      "source": "The Verge",
+      "sourceDomain": "theverge.com",
+      "sourceUrl": "https://www.theverge.com/games/1054313/bioshock-memento-mori-remake",
+      "published": "2026-12-11T01:29:29+00:00",
       "summary": [
-        "The Charge with Uber feature lets drivers find available chargers, compare prices, initiate charging sessions, and pay for them, all within the Uber Driver app."
-      ],
-      "whyImportant": "反映用户需求、产品趋势或增长方向",
-      "tags": [],
-      "score": 6.5,
-      "isNativeCN": false,
-      "rank": 5
-    },
-    {
-      "id": "958785fc21e4",
-      "title": "Google updates its shopping protocol to let users buy directly from YouTube ads",
-      "category": "product",
-      "categoryLabel": "产品",
-      "badge": "PRODUCT",
-      "source": "TechCrunch",
-      "sourceDomain": "techcrunch.com",
-      "sourceUrl": "https://techcrunch.com/2026/12/10/google-updates-its-shopping-protocol-to-let-users-buy-directly-from-youtube-ads/",
-      "published": "2026-12-10T17:00:00+00:00",
-      "summary": [
-        "Users will be able to check out from YouTube mobile and TV in the U.S. in a few steps."
+        "BioShock is back in a big way. At The Game Awards, 2K announced details about two upcoming BioShock titles: a new game called BioShock Memento Mori and a remake of the original that kicked off the franchise. Memento Mori doesn't have a release window, but the remake is set to launch in early 2028 on [&#8230;]"
       ],
       "whyImportant": "反映用户需求、产品趋势或增长方向",
       "tags": [],
       "score": 5,
       "isNativeCN": false,
-      "rank": 6
+      "rank": 8
     }
   ]
 }
