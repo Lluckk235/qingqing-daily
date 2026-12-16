@@ -1,101 +1,101 @@
 {
-  "date": "2026-12-16",
-  "generated": "2026-12-16T18:59:09.033815+08:00",
-  "total": 9,
+  "date": "2026-12-17",
+  "generated": "2026-12-17T04:46:19.445766+08:00",
+  "total": 10,
   "defaultDisplay": 6,
   "news": [
     {
-      "id": "de27f570f3e1",
-      "title": "Introducing AI @ Work",
+      "id": "a6fae3c33541",
+      "title": "UC Berkeley professor launches platform to help academics protect and publish their work in the AI age",
       "category": "ai-tech",
       "categoryLabel": "AI 技术",
       "badge": "AI NEWS",
-      "source": "MIT Tech Review",
-      "sourceDomain": "technologyreview.com",
-      "sourceUrl": "https://www.technologyreview.com/2026/12/16/1153290/introducing-ai-work/",
-      "published": "2026-12-16T10:00:00+00:00",
+      "source": "TechCrunch",
+      "sourceDomain": "techcrunch.com",
+      "sourceUrl": "https://techcrunch.com/2026/12/16/uc-berkeley-professor-launches-platform-to-help-academics-protect-and-publish-their-work-in-the-ai-age/",
+      "published": "2026-12-16T20:40:08+00:00",
       "summary": [
-        "For more than 125 years, we’ve been writing about the ways technology is changing the world. In recent years that has meant we have concentrated much of our attention on AI. Our journalism has dug into how the technology is being developed, who is building it, how it works, and what effects it is having&#8230;"
+        "Astronomy professor Josh Bloom has built an AI-friendly platform that allows academics to publish more papers faster -- without worrying that AI labs will snoop on their work."
       ],
       "whyImportant": "影响 AI 应用、基础设施或行业竞争格局",
       "tags": [],
-      "score": 6,
+      "score": 7,
       "isNativeCN": false,
       "rank": 1
     },
     {
-      "id": "fb02ff7a79d9",
-      "title": "The Download: Teaching robots to move and the AI clone economy",
+      "id": "20aa60753903",
+      "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
       "category": "ai-tech",
       "categoryLabel": "AI 技术",
       "badge": "AI NEWS",
-      "source": "MIT Tech Review",
-      "sourceDomain": "technologyreview.com",
-      "sourceUrl": "https://www.technologyreview.com/2026/12/15/1152991/the-download-robots-learn-to-move-ai-clones/",
-      "published": "2026-12-15T13:10:00+00:00",
+      "source": "TechCrunch",
+      "sourceDomain": "techcrunch.com",
+      "sourceUrl": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+      "published": "2026-12-16T17:39:53+00:00",
       "summary": [
-        "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. AI taught robots to think. Now they need to learn to move. —Pulkit Agrawal, director of the Improbable AI Lab at MIT CSAIL and cofounder of Eka Robotics Today’s robots are&#8230;"
+        "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search."
       ],
       "whyImportant": "影响 AI 应用、基础设施或行业竞争格局",
       "tags": [],
-      "score": 6,
+      "score": 7,
       "isNativeCN": false,
       "rank": 2
     },
     {
-      "id": "3d3d08916439",
-      "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+      "id": "a82216f2f3c1",
+      "title": "The Download: The internet’s bot takeover and introducing AI @ Work",
+      "category": "finance",
+      "categoryLabel": "金融/市场",
+      "badge": "ANALYSIS",
+      "source": "MIT Tech Review",
+      "sourceDomain": "technologyreview.com",
+      "sourceUrl": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/",
+      "published": "2026-12-16T14:10:00+00:00",
+      "summary": [
+        "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Bots have taken over the internet. The data confirms it.&#160; The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because&#8230;"
+      ],
+      "whyImportant": "影响风险偏好、资产定价或投资情绪",
+      "tags": [],
+      "score": 5.5,
+      "isNativeCN": false,
+      "rank": 3
+    },
+    {
+      "id": "fa7f540f7a8c",
+      "title": "North Korean hackers stole a record $7.4B in cryptocurrency in 2026",
       "category": "finance",
       "categoryLabel": "金融/市场",
       "badge": "ANALYSIS",
       "source": "TechCrunch",
       "sourceDomain": "techcrunch.com",
-      "sourceUrl": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
-      "published": "2026-12-15T21:34:10+00:00",
+      "sourceUrl": "https://techcrunch.com/2026/12/16/north-korean-hackers-stole-a-record-7-4-billion-in-cryptocurrency-in-2026/",
+      "published": "2026-12-16T16:03:47+00:00",
       "summary": [
-        "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model."
+        "That can fund a lot of nuclear weapons."
       ],
       "whyImportant": "影响风险偏好、资产定价或投资情绪",
       "tags": [],
-      "score": 4,
+      "score": 5,
       "isNativeCN": false,
-      "rank": 3
-    },
-    {
-      "id": "b428016ae6bb",
-      "title": "用好 AI 的第一步：折腾提示词之前，先搞懂数据安全",
-      "category": "ai-tech",
-      "categoryLabel": "AI 技术",
-      "badge": "AI NEWS",
-      "source": "少数派",
-      "sourceDomain": "sspai.com",
-      "sourceUrl": "https://sspai.com/post/118379",
-      "published": "2026-12-16T03:08:23+00:00",
-      "summary": [
-        "用任何 AI 工具之前，先弄清自己的数据从哪来、到哪去，我认为比先学什么技巧都更有长期价值"
-      ],
-      "whyImportant": "影响 AI 应用、基础设施或行业竞争格局",
-      "tags": [],
-      "score": 6.5,
-      "isNativeCN": true,
       "rank": 4
     },
     {
-      "id": "f738178d1682",
-      "title": "移动端全覆盖：QQ 音乐简洁版登陆华为鸿蒙 HarmonyOS 系统，绿钻权益互通",
-      "category": "product",
-      "categoryLabel": "产品",
-      "badge": "PRODUCT",
+      "id": "ad3ee1d27968",
+      "title": "谷歌发布 Gemini Titanium 前沿网络安全模型：Chrome 漏洞发现量达竞品 5 倍，实行定向审查准入",
+      "category": "ai-tech",
+      "categoryLabel": "AI 技术",
+      "badge": "AI NEWS",
       "source": "IT之家",
       "sourceDomain": "ithome.com",
-      "sourceUrl": "https://www.ithome.com/1/043/066.htm",
-      "published": "2026-12-16T10:35:19+00:00",
+      "sourceUrl": "https://www.ithome.com/1/043/183.htm",
+      "published": "2026-12-16T16:16:02+00:00",
       "summary": [
-        "IT之家 12 月 16 日消息，继登陆安卓、iOS 平台后，“复活”归来的 QQ 音乐简洁版成功完成移动端三大主流系统全适配，并于今日正式上线鸿蒙 HarmonyOS 系统，用户可以直接在华为应用市场 App Gallery 搜索下载",
-        "参考IT之家此前报道，去年 8 月，QQ 音乐简洁版官宣回归，并通过「波点音乐」 App 提供服务",
-        "今年 11 月，QQ 音乐简洁版脱离波点音乐重新独立上线，更新日志显示为“迈出了小小的一步”"
+        "IT之家 12 月 17 日消息，谷歌今日推出前沿网络安全模型 Gemini Titanium，该模型专为网络防御打造，在多项安全基准测试中达到业界领先水平",
+        "随着 AI 辅助网络攻击激增，传统防御手段已难以应对自动化攻击代理，Titanium 旨在提供超越通用模型的端到端安全性能",
+        "模型定价：输入：每百万 Tokens 6 美元（IT之家注：现汇率约合 40.3 元人民币）输出：每百万 Tokens 30 美元（现汇率约合 201.3 元人民币）Titanium 将通过全新的 Fairwind Beacon 层级提供给获批合作伙伴，该层级是 Fairwind 网络防御项目中治理最严格、安全管控最强的层级，需经过额外审查"
       ],
-      "whyImportant": "反映用户需求、产品趋势或增长方向",
+      "whyImportant": "影响 AI 应用、基础设施或行业竞争格局",
       "tags": [],
       "score": 7,
       "isNativeCN": true,
@@ -116,9 +116,28 @@
       ],
       "whyImportant": "反映用户需求、产品趋势或增长方向",
       "tags": [],
-      "score": 6.5,
+      "score": 6,
       "isNativeCN": true,
       "rank": 6
+    },
+    {
+      "id": "63e7626a4728",
+      "title": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
+      "category": "business",
+      "categoryLabel": "商业",
+      "badge": "INSIGHT",
+      "source": "TechCrunch",
+      "sourceDomain": "techcrunch.com",
+      "sourceUrl": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
+      "published": "2026-12-16T15:54:58+00:00",
+      "summary": [
+        "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools."
+      ],
+      "whyImportant": "影响公司经营、市场预期或商业模式",
+      "tags": [],
+      "score": 6,
+      "isNativeCN": false,
+      "rank": 7
     },
     {
       "id": "c5fe06598676",
@@ -135,47 +154,47 @@
       ],
       "whyImportant": "影响公司经营、市场预期或商业模式",
       "tags": [],
-      "score": 5,
-      "isNativeCN": false,
-      "rank": 7
-    },
-    {
-      "id": "fca184628dcb",
-      "title": "As Stripe shows no signs of an IPO, Sequoia raises massive new Stripe-only fund",
-      "category": "business",
-      "categoryLabel": "商业",
-      "badge": "INSIGHT",
-      "source": "TechCrunch",
-      "sourceDomain": "techcrunch.com",
-      "sourceUrl": "https://techcrunch.com/2026/12/15/as-stripe-shows-no-signs-of-an-ipo-sequoia-raises-massive-new-stripe-only-fund/",
-      "published": "2026-12-15T18:44:04+00:00",
-      "summary": [
-        "The fund will value Stripe at $159 billion."
-      ],
-      "whyImportant": "影响公司经营、市场预期或商业模式",
-      "tags": [],
       "score": 4,
       "isNativeCN": false,
       "rank": 8
     },
     {
-      "id": "dde77097629d",
-      "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+      "id": "86c94a7ca59f",
+      "title": "Apple Vision Pro availability has reportedly dried up at most of Apple’s stores",
       "category": "product",
       "categoryLabel": "产品",
       "badge": "PRODUCT",
-      "source": "TechCrunch",
-      "sourceDomain": "techcrunch.com",
-      "sourceUrl": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
-      "published": "2026-12-16T03:42:00+00:00",
+      "source": "The Verge",
+      "sourceDomain": "theverge.com",
+      "sourceUrl": "https://www.theverge.com/tech/1057759/apple-vision-pro-low-supply",
+      "published": "2026-12-16T20:21:56+00:00",
       "summary": [
-        "Muse app will be available only on iOS in India at launch"
+        "The Vision Pro is no longer available for pickup at nearly all of Apple's US stores, Bloomberg reports, signaling Apple may be \"scaling back\" and turning its attention to smart glasses instead. Apple was rumored to have a less expensive version of its $3,499 headset in the works, but that likely isn't launching any time [&#8230;]"
       ],
       "whyImportant": "反映用户需求、产品趋势或增长方向",
       "tags": [],
-      "score": 6.5,
+      "score": 7,
       "isNativeCN": false,
       "rank": 9
+    },
+    {
+      "id": "bbf74ac3bdb2",
+      "title": "Alexa is coming to the Amazon Photos app",
+      "category": "product",
+      "categoryLabel": "产品",
+      "badge": "PRODUCT",
+      "source": "The Verge",
+      "sourceDomain": "theverge.com",
+      "sourceUrl": "https://www.theverge.com/tech/1057600/amazon-alexa-smart-assistant-photos-mobile-app-search",
+      "published": "2026-12-16T20:06:29+00:00",
+      "summary": [
+        "One of the most useful features of Amazon's recently-launched Alexa Photo Frame is coming to the Amazon Photos mobile app. Alexa is being added to the app so instead of having to manually hunt and sort through potentially thousands of image you can ask the smart assistant to find specific photos in your library that [&#8230;]"
+      ],
+      "whyImportant": "反映用户需求、产品趋势或增长方向",
+      "tags": [],
+      "score": 7,
+      "isNativeCN": false,
+      "rank": 10
     }
   ]
 }
