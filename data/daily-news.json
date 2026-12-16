@@ -1,9 +1,28 @@
 {
   "date": "2026-12-16",
-  "generated": "2026-12-16T02:18:00.631435+08:00",
-  "total": 8,
+  "generated": "2026-12-16T18:59:09.033815+08:00",
+  "total": 9,
   "defaultDisplay": 6,
   "news": [
+    {
+      "id": "de27f570f3e1",
+      "title": "Introducing AI @ Work",
+      "category": "ai-tech",
+      "categoryLabel": "AI 技术",
+      "badge": "AI NEWS",
+      "source": "MIT Tech Review",
+      "sourceDomain": "technologyreview.com",
+      "sourceUrl": "https://www.technologyreview.com/2026/12/16/1153290/introducing-ai-work/",
+      "published": "2026-12-16T10:00:00+00:00",
+      "summary": [
+        "For more than 125 years, we’ve been writing about the ways technology is changing the world. In recent years that has meant we have concentrated much of our attention on AI. Our journalism has dug into how the technology is being developed, who is building it, how it works, and what effects it is having&#8230;"
+      ],
+      "whyImportant": "影响 AI 应用、基础设施或行业竞争格局",
+      "tags": [],
+      "score": 6,
+      "isNativeCN": false,
+      "rank": 1
+    },
     {
       "id": "fb02ff7a79d9",
       "title": "The Download: Teaching robots to move and the AI clone economy",
@@ -19,41 +38,22 @@
       ],
       "whyImportant": "影响 AI 应用、基础设施或行业竞争格局",
       "tags": [],
-      "score": 7,
-      "isNativeCN": false,
-      "rank": 1
-    },
-    {
-      "id": "999a324f9d3c",
-      "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
-      "category": "ai-tech",
-      "categoryLabel": "AI 技术",
-      "badge": "AI NEWS",
-      "source": "TechCrunch",
-      "sourceDomain": "techcrunch.com",
-      "sourceUrl": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
-      "published": "2026-12-15T12:41:58+00:00",
-      "summary": [
-        "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues."
-      ],
-      "whyImportant": "影响 AI 应用、基础设施或行业竞争格局",
-      "tags": [],
-      "score": 7,
+      "score": 6,
       "isNativeCN": false,
       "rank": 2
     },
     {
-      "id": "cbf615bf5641",
-      "title": "Oracle said it immediately sold Microsoft’s abandoned GPUs",
+      "id": "3d3d08916439",
+      "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
       "category": "finance",
       "categoryLabel": "金融/市场",
       "badge": "ANALYSIS",
       "source": "TechCrunch",
       "sourceDomain": "techcrunch.com",
-      "sourceUrl": "https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus/",
-      "published": "2026-12-15T01:06:42+00:00",
+      "sourceUrl": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+      "published": "2026-12-15T21:34:10+00:00",
       "summary": [
-        "Oracle confirmed on Monday that Microsoft wound down a large contract to use Oracle's cloud. But the database giant says it had the last, profitable laugh."
+        "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model."
       ],
       "whyImportant": "影响风险偏好、资产定价或投资情绪",
       "tags": [],
@@ -62,77 +62,76 @@
       "rank": 3
     },
     {
-      "id": "dbee63e34cba",
-      "title": "漫威电影《复仇者联盟 5》今日上映：预售破 3 亿，口碑两极分化",
+      "id": "b428016ae6bb",
+      "title": "用好 AI 的第一步：折腾提示词之前，先搞懂数据安全",
       "category": "ai-tech",
       "categoryLabel": "AI 技术",
       "badge": "AI NEWS",
-      "source": "IT之家",
-      "sourceDomain": "ithome.com",
-      "sourceUrl": "https://www.ithome.com/1/042/514.htm",
-      "published": "2026-12-15T16:00:00+00:00",
+      "source": "少数派",
+      "sourceDomain": "sspai.com",
+      "sourceUrl": "https://sspai.com/post/118379",
+      "published": "2026-12-16T03:08:23+00:00",
       "summary": [
-        "IT之家 12 月 16 日消息，漫威新片《复仇者联盟 5：毁灭之日》今日在中国内地正式上映，比北美提前两天",
-        "据灯塔专业版实时数据，截至 12 月 15 日 21 时 14 分，该片预售总票房突破 3 亿元",
-        "城市票房方面，上海、北京、广州、成都、深圳、杭州位居前列"
+        "用任何 AI 工具之前，先弄清自己的数据从哪来、到哪去，我认为比先学什么技巧都更有长期价值"
       ],
       "whyImportant": "影响 AI 应用、基础设施或行业竞争格局",
       "tags": [],
-      "score": 7,
+      "score": 6.5,
       "isNativeCN": true,
       "rank": 4
     },
     {
-      "id": "46b546e9a155",
-      "title": "具透 | 国行 Apple 智能、iPhone Duo 面部解锁…… iOS 27.3 值得关注的新特性",
+      "id": "f738178d1682",
+      "title": "移动端全覆盖：QQ 音乐简洁版登陆华为鸿蒙 HarmonyOS 系统，绿钻权益互通",
+      "category": "product",
+      "categoryLabel": "产品",
+      "badge": "PRODUCT",
+      "source": "IT之家",
+      "sourceDomain": "ithome.com",
+      "sourceUrl": "https://www.ithome.com/1/043/066.htm",
+      "published": "2026-12-16T10:35:19+00:00",
+      "summary": [
+        "IT之家 12 月 16 日消息，继登陆安卓、iOS 平台后，“复活”归来的 QQ 音乐简洁版成功完成移动端三大主流系统全适配，并于今日正式上线鸿蒙 HarmonyOS 系统，用户可以直接在华为应用市场 App Gallery 搜索下载",
+        "参考IT之家此前报道，去年 8 月，QQ 音乐简洁版官宣回归，并通过「波点音乐」 App 提供服务",
+        "今年 11 月，QQ 音乐简洁版脱离波点音乐重新独立上线，更新日志显示为“迈出了小小的一步”"
+      ],
+      "whyImportant": "反映用户需求、产品趋势或增长方向",
+      "tags": [],
+      "score": 7,
+      "isNativeCN": true,
+      "rank": 5
+    },
+    {
+      "id": "ac4f8e3a95d0",
+      "title": "派早报：问界新 M7 上市、DeepSeek V4.1 Flash-1214 发布等",
       "category": "product",
       "categoryLabel": "产品",
       "badge": "PRODUCT",
       "source": "少数派",
       "sourceDomain": "sspai.com",
-      "sourceUrl": "https://sspai.com/post/120587",
-      "published": "2026-12-15T07:37:45+00:00",
+      "sourceUrl": "https://sspai.com/post/120800",
+      "published": "2026-12-16T01:30:35+00:00",
       "summary": [
-        "如果你一直在等国行Apple智能上线，那么今天凌晨推送的iOS27.3，可能是今年下半年最值得你关注的一次系统更新",
-        "除了国行Apple智能终于落地，在iOS27.2测试期间短暂露面又被撤回的新版健康A ...查看全文"
+        "Google 发布 Lyria 4 音乐模型，iPhone 国行上线地震预警通知等"
       ],
       "whyImportant": "反映用户需求、产品趋势或增长方向",
       "tags": [],
       "score": 6.5,
       "isNativeCN": true,
-      "rank": 5
-    },
-    {
-      "id": "24a738199903",
-      "title": "国行 Apple 智能正式发布：这些功能已经准备好",
-      "category": "product",
-      "categoryLabel": "产品",
-      "badge": "PRODUCT",
-      "source": "少数派",
-      "sourceDomain": "sspai.com",
-      "sourceUrl": "https://sspai.com/post/118404",
-      "published": "2026-12-15T02:45:02+00:00",
-      "summary": [
-        "iOS 27.3 Beta 带来了姗姗来迟的国行版 Apple 智能，这些细节你值得了解"
-      ],
-      "whyImportant": "反映用户需求、产品趋势或增长方向",
-      "tags": [],
-      "score": 6,
-      "isNativeCN": true,
       "rank": 6
     },
     {
-      "id": "2f9753639cb4",
-      "title": "ClickHouse raises $500M at $25B valuation from Goldman Sachs",
+      "id": "c5fe06598676",
+      "title": "Vanta lays off 16% of staff, CEO says company got more sluggish as it grew",
       "category": "business",
       "categoryLabel": "商业",
       "badge": "INSIGHT",
       "source": "TechCrunch",
       "sourceDomain": "techcrunch.com",
-      "sourceUrl": "https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs/",
-      "published": "2026-12-14T19:20:57+00:00",
+      "sourceUrl": "https://techcrunch.com/2026/12/15/vanta-lays-off-%16-of-staff-ceo-says-company-got-more-sluggish-as-it-grew/",
+      "published": "2026-12-16T06:45:18+00:00",
       "summary": [
-        "With this latest raise, ClickHouse, a database-for-agents startup, has seen its valuation leap from $15 billion to $25 billion in about a year."
+        "Vanta said that as the company doubled headcount, it didn't see the revenue growth it expected."
       ],
       "whyImportant": "影响公司经营、市场预期或商业模式",
       "tags": [],
@@ -141,23 +140,42 @@
       "rank": 7
     },
     {
-      "id": "6406bb60e538",
-      "title": "Apple expands the App Store’s business model by letting devs offer group subscriptions",
+      "id": "fca184628dcb",
+      "title": "As Stripe shows no signs of an IPO, Sequoia raises massive new Stripe-only fund",
+      "category": "business",
+      "categoryLabel": "商业",
+      "badge": "INSIGHT",
+      "source": "TechCrunch",
+      "sourceDomain": "techcrunch.com",
+      "sourceUrl": "https://techcrunch.com/2026/12/15/as-stripe-shows-no-signs-of-an-ipo-sequoia-raises-massive-new-stripe-only-fund/",
+      "published": "2026-12-15T18:44:04+00:00",
+      "summary": [
+        "The fund will value Stripe at $159 billion."
+      ],
+      "whyImportant": "影响公司经营、市场预期或商业模式",
+      "tags": [],
+      "score": 4,
+      "isNativeCN": false,
+      "rank": 8
+    },
+    {
+      "id": "dde77097629d",
+      "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
       "category": "product",
       "categoryLabel": "产品",
       "badge": "PRODUCT",
       "source": "TechCrunch",
       "sourceDomain": "techcrunch.com",
-      "sourceUrl": "https://techcrunch.com/2026/12/15/apple-expands-the-app-stores-business-model-by-letting-devs-offer-group-subscriptions/",
-      "published": "2026-12-15T16:07:47+00:00",
+      "sourceUrl": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+      "published": "2026-12-16T03:42:00+00:00",
       "summary": [
-        "Apple's new Group Purchases could help the company accelerate App Store revenue growth by expanding its reach beyond individual consumers."
+        "Muse app will be available only on iOS in India at launch"
       ],
       "whyImportant": "反映用户需求、产品趋势或增长方向",
       "tags": [],
-      "score": 7,
+      "score": 6.5,
       "isNativeCN": false,
-      "rank": 8
+      "rank": 9
     }
   ]
 }
