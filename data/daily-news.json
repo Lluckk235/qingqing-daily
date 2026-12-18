@@ -1,46 +1,84 @@
 {
-  "date": "2026-12-18",
-  "generated": "2026-12-18T18:19:33.429702+08:00",
-  "total": 9,
+  "date": "2026-12-19",
+  "generated": "2026-12-19T01:22:41.633553+08:00",
+  "total": 10,
   "defaultDisplay": 6,
   "news": [
     {
-      "id": "e6e7798541f4",
-      "title": "The shocking methane math of the data center development boom",
+      "id": "036af853acab",
+      "title": "OpenAI adds live video chat to ChatGPT",
       "category": "ai-tech",
       "categoryLabel": "AI 技术",
       "badge": "AI NEWS",
-      "source": "MIT Tech Review",
-      "sourceDomain": "technologyreview.com",
-      "sourceUrl": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/",
-      "published": "2026-12-18T10:00:00+00:00",
+      "source": "TechCrunch",
+      "sourceDomain": "techcrunch.com",
+      "sourceUrl": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+      "published": "2026-12-18T16:00:00+00:00",
       "summary": [
-        "In the race to secure AI computing power, some of the biggest tech companies are counting on a type of engine that could substantially boost emissions of methane, a powerful greenhouse gas. Developers of large data centers that are or were set to provide computing resources to Anthropic, Google, Meta, and OpenAI plan to power&#8230;"
+        "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing."
       ],
       "whyImportant": "影响 AI 应用、基础设施或行业竞争格局",
       "tags": [],
-      "score": 6,
+      "score": 7,
       "isNativeCN": false,
       "rank": 1
     },
     {
-      "id": "97218ef6a88b",
-      "title": "The Download: AI’s year in 10 charts and China’s grip on rare earths",
+      "id": "a76f35cf4431",
+      "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
       "category": "ai-tech",
       "categoryLabel": "AI 技术",
       "badge": "AI NEWS",
-      "source": "MIT Tech Review",
-      "sourceDomain": "technologyreview.com",
-      "sourceUrl": "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/",
-      "published": "2026-12-17T13:10:00+00:00",
+      "source": "The Verge",
+      "sourceDomain": "theverge.com",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+      "published": "2026-12-18T13:00:03+00:00",
       "summary": [
-        "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. These 10 charts show what changed in AI in 2026 It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some&#8230;"
+        "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offering up to $100 million in grants to encourage them to do so. In a blog post published Thursday, the AI [&#8230;]"
       ],
       "whyImportant": "影响 AI 应用、基础设施或行业竞争格局",
       "tags": [],
-      "score": 6,
+      "score": 7,
       "isNativeCN": false,
       "rank": 2
+    },
+    {
+      "id": "746b6662d6b8",
+      "title": "The Download: Changing Hollywood’s longevity narrative",
+      "category": "finance",
+      "categoryLabel": "金融/市场",
+      "badge": "ANALYSIS",
+      "source": "MIT Tech Review",
+      "sourceDomain": "technologyreview.com",
+      "sourceUrl": "https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology/",
+      "published": "2026-12-18T13:10:00+00:00",
+      "summary": [
+        "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Longevity seekers are usually the bad guys. One couple wants to flip the script. Poor Demi Moore. Or, rather, her middle-aged character in The Substance, who went to desperate, gruesome lengths&#8230;"
+      ],
+      "whyImportant": "影响风险偏好、资产定价或投资情绪",
+      "tags": [],
+      "score": 6,
+      "isNativeCN": false,
+      "rank": 3
+    },
+    {
+      "id": "04c51625fc4a",
+      "title": "007 First Light is getting a sequel",
+      "category": "finance",
+      "categoryLabel": "金融/市场",
+      "badge": "ANALYSIS",
+      "source": "The Verge",
+      "sourceDomain": "theverge.com",
+      "sourceUrl": "https://www.theverge.com/entertainment/1059072/007-first-light-sequel",
+      "published": "2026-12-18T15:18:04+00:00",
+      "summary": [
+        "Hitman developer IO Interactive crafted a big hit with its take on James Bond, and now the game is getting a sequel. There aren't many details available yet, but the studio says it's making a follow-up to 007 First Light, and that development is currently underway. While we don't know anything about the story or [&#8230;]"
+      ],
+      "whyImportant": "影响风险偏好、资产定价或投资情绪",
+      "tags": [],
+      "score": 5,
+      "isNativeCN": false,
+      "rank": 4
     },
     {
       "id": "e375a3ffb7ef",
@@ -58,30 +96,9 @@
       ],
       "whyImportant": "影响 AI 应用、基础设施或行业竞争格局",
       "tags": [],
-      "score": 6,
+      "score": 5.5,
       "isNativeCN": true,
-      "rank": 3
-    },
-    {
-      "id": "c95e893a9c31",
-      "title": "Counterpoint 预测：三星电子 2026 年重夺 DRAM 市占王座，长鑫份额逼近一成",
-      "category": "finance",
-      "categoryLabel": "金融/市场",
-      "badge": "ANALYSIS",
-      "source": "IT之家",
-      "sourceDomain": "ithome.com",
-      "sourceUrl": "https://www.ithome.com/1/044/249.htm",
-      "published": "2026-12-18T10:12:03+00:00",
-      "summary": [
-        "IT之家 12 月 18 日消息，Counterpoint Research 韩国当地时间今日发布预测：三星电子有望在 2026 年赢回按收入计的 DRAM 内存市占第一位置，而长鑫存储的全年整体市占将达到 9%",
-        "SK 海力士 2025 年凭借 HBM 业务的强势表现，以 35% 压过三星电子的 24% 首度拿下 DRAM 榜首；而三星电子今年由于 HBM 业务的回暖和更大的产能实现反超并确立 10% 的优势",
-        "其它两强方面，美光市占份额从 24% 下跌至 22%，长鑫则从 6% 上升至 9%"
-      ],
-      "whyImportant": "影响风险偏好、资产定价或投资情绪",
-      "tags": [],
-      "score": 7,
-      "isNativeCN": true,
-      "rank": 4
+      "rank": 5
     },
     {
       "id": "e47876c7012f",
@@ -98,9 +115,9 @@
       ],
       "whyImportant": "反映用户需求、产品趋势或增长方向",
       "tags": [],
-      "score": 5.5,
+      "score": 5,
       "isNativeCN": true,
-      "rank": 5
+      "rank": 6
     },
     {
       "id": "fdd464995a7d",
@@ -114,25 +131,6 @@
       "published": "2026-12-17T17:00:00+00:00",
       "summary": [
         "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue."
-      ],
-      "whyImportant": "影响公司经营、市场预期或商业模式",
-      "tags": [],
-      "score": 5,
-      "isNativeCN": false,
-      "rank": 6
-    },
-    {
-      "id": "707e7a953675",
-      "title": "NYC passes Delivery Protection Act that would limit Amazon’s third-party deliveries",
-      "category": "business",
-      "categoryLabel": "商业",
-      "badge": "INSIGHT",
-      "source": "The Verge",
-      "sourceDomain": "theverge.com",
-      "sourceUrl": "https://www.theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon",
-      "published": "2026-12-17T23:52:44+00:00",
-      "summary": [
-        "The New York City Council approved the Delivery Protection Act on Thursday, which the New York Times says makes it the first city in the US to regulate \"last mile deliveries\" by Amazon and other companies. Amazon has been opposing the bill for weeks, with shipping labels, website banners, and push notifications claiming it will [&#8230;]"
       ],
       "whyImportant": "影响公司经营、市场预期或商业模式",
       "tags": [],
@@ -160,23 +158,42 @@
       "rank": 8
     },
     {
-      "id": "69d78b9d71b3",
-      "title": "Googlebooks are getting a new Apps Lab for running Linux apps",
+      "id": "1e87c934c1f3",
+      "title": "Leaked specs reveal a better processor and battery life for the Google Pixel 11a",
       "category": "product",
       "categoryLabel": "产品",
       "badge": "PRODUCT",
       "source": "The Verge",
       "sourceDomain": "theverge.com",
-      "sourceUrl": "https://www.theverge.com/tech/1058677/googlebooks-linux-apps-lab",
-      "published": "2026-12-17T22:00:03+00:00",
+      "sourceUrl": "https://www.theverge.com/tech/1059042/google-pixel-11a-tensor-g6-processor-battery-life-leak",
+      "published": "2026-12-18T14:18:28+00:00",
       "summary": [
-        "Googlebooks just got an early preview of a new Apps Lab feature that lets you run Linux apps in their own windows alongside native Android apps, rather than going through the Terminal app. When we tested several Googlebooks earlier this year, I found running Linux apps in the Terminal app awkward and laggy. Apps Lab [&#8230;]"
+        "An Australian electronics retailer appears to have leaked details about Google's next midrange Pixel phone. A Redditor snapped a photo of a display at a JB Hi-Fi store detailing the improvements coming to the Pixel 11A before Google has officially announced it, as spotted by Android Authority. The most notable upgrade is that the 11A [&#8230;]"
       ],
       "whyImportant": "反映用户需求、产品趋势或增长方向",
       "tags": [],
       "score": 6,
       "isNativeCN": false,
       "rank": 9
+    },
+    {
+      "id": "9a4f7d419fdb",
+      "title": "The irony behind Anna's Archive shutdown",
+      "category": "finance",
+      "categoryLabel": "金融/市场",
+      "badge": "ANALYSIS",
+      "source": "Hacker News",
+      "sourceDomain": "carette.xyz",
+      "sourceUrl": "https://carette.xyz/posts/money_vs_justice/",
+      "published": "2026-12-18T12:27:33+00:00",
+      "summary": [
+        "Comments"
+      ],
+      "whyImportant": "影响风险偏好、资产定价或投资情绪",
+      "tags": [],
+      "score": 4,
+      "isNativeCN": false,
+      "rank": 10
     }
   ]
 }
