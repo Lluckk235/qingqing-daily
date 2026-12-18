@@ -1,25 +1,25 @@
 {
   "date": "2026-12-18",
-  "generated": "2026-12-18T11:55:29.944216+08:00",
-  "total": 8,
+  "generated": "2026-12-18T18:19:33.429702+08:00",
+  "total": 9,
   "defaultDisplay": 6,
   "news": [
     {
-      "id": "bf4e9cd2fa84",
-      "title": "Mistral takes aim at China’s open AI dominance with two new models",
+      "id": "e6e7798541f4",
+      "title": "The shocking methane math of the data center development boom",
       "category": "ai-tech",
       "categoryLabel": "AI 技术",
       "badge": "AI NEWS",
-      "source": "TechCrunch",
-      "sourceDomain": "techcrunch.com",
-      "sourceUrl": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
-      "published": "2026-12-17T18:29:37+00:00",
+      "source": "MIT Tech Review",
+      "sourceDomain": "technologyreview.com",
+      "sourceUrl": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/",
+      "published": "2026-12-18T10:00:00+00:00",
       "summary": [
-        "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier."
+        "In the race to secure AI computing power, some of the biggest tech companies are counting on a type of engine that could substantially boost emissions of methane, a powerful greenhouse gas. Developers of large data centers that are or were set to provide computing resources to Anthropic, Google, Meta, and OpenAI plan to power&#8230;"
       ],
       "whyImportant": "影响 AI 应用、基础设施或行业竞争格局",
       "tags": [],
-      "score": 6.5,
+      "score": 6,
       "isNativeCN": false,
       "rank": 1
     },
@@ -43,25 +43,45 @@
       "rank": 2
     },
     {
-      "id": "5bf7996b5977",
-      "title": "地平线余凯发布征程 7P 智驾芯片：迈向 L4 级自动驾驶的超级计算平台，2027 年推向市场",
+      "id": "e375a3ffb7ef",
+      "title": "具透 Plus：近期你可能感兴趣的小众硬件和外设",
       "category": "ai-tech",
       "categoryLabel": "AI 技术",
       "badge": "AI NEWS",
-      "source": "IT之家",
-      "sourceDomain": "ithome.com",
-      "sourceUrl": "https://www.ithome.com/1/043/934.htm",
-      "published": "2026-12-18T03:36:27+00:00",
+      "source": "少数派",
+      "sourceDomain": "sspai.com",
+      "sourceUrl": "https://sspai.com/prime/story/inside-release-notes-261218",
+      "published": "2026-12-18T08:08:34+00:00",
       "summary": [
-        "IT之家 12 月 18 日消息，2026 地平线技术生态大会于今日（12 月 18 日）举行，地平线创始人兼 CEO 余凯正式发布征程 7P 智驾芯片",
-        "面效比提升 3 倍感知信息量提升 16 倍典型模型性能提升 5 倍系统总线带宽提升 4 倍BPU 可用带宽提升 4 倍视觉链路延时降至 1/50征程 7P 号称是迈向 L4 级自动驾驶的超级计算平台，搭载原生 BPU 黎曼计算架构、原生 CV ISP 两大原生超级 IP，软硬协同深度优化，核心模块全面原生，关键性能大幅跃迁，将于 2027 年推向市场",
-        "余凯表示，BPU 黎曼是国内首个物理 AI 原生智能计算架构，将首搭载于征程 7P 上"
+        "iPhone13mini，现（拟）以Android提供考验小屏手机党诚意的时刻（又）到了",
+        "2022年，因为找不到合适的屏幕供应商，Pebble创始人EricMigicovsky提出的SmallAndr ...查看全文本文为会员文章，出自《单篇文章》，订阅后可阅读全文"
       ],
       "whyImportant": "影响 AI 应用、基础设施或行业竞争格局",
       "tags": [],
-      "score": 7,
+      "score": 6,
       "isNativeCN": true,
       "rank": 3
+    },
+    {
+      "id": "c95e893a9c31",
+      "title": "Counterpoint 预测：三星电子 2026 年重夺 DRAM 市占王座，长鑫份额逼近一成",
+      "category": "finance",
+      "categoryLabel": "金融/市场",
+      "badge": "ANALYSIS",
+      "source": "IT之家",
+      "sourceDomain": "ithome.com",
+      "sourceUrl": "https://www.ithome.com/1/044/249.htm",
+      "published": "2026-12-18T10:12:03+00:00",
+      "summary": [
+        "IT之家 12 月 18 日消息，Counterpoint Research 韩国当地时间今日发布预测：三星电子有望在 2026 年赢回按收入计的 DRAM 内存市占第一位置，而长鑫存储的全年整体市占将达到 9%",
+        "SK 海力士 2025 年凭借 HBM 业务的强势表现，以 35% 压过三星电子的 24% 首度拿下 DRAM 榜首；而三星电子今年由于 HBM 业务的回暖和更大的产能实现反超并确立 10% 的优势",
+        "其它两强方面，美光市占份额从 24% 下跌至 22%，长鑫则从 6% 上升至 9%"
+      ],
+      "whyImportant": "影响风险偏好、资产定价或投资情绪",
+      "tags": [],
+      "score": 7,
+      "isNativeCN": true,
+      "rank": 4
     },
     {
       "id": "e47876c7012f",
@@ -78,13 +98,13 @@
       ],
       "whyImportant": "反映用户需求、产品趋势或增长方向",
       "tags": [],
-      "score": 6,
+      "score": 5.5,
       "isNativeCN": true,
-      "rank": 4
+      "rank": 5
     },
     {
       "id": "fdd464995a7d",
-      "title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
+      "title": "Pocket says it has sold 600K devices as it preps to launch an agent for work automation",
       "category": "business",
       "categoryLabel": "商业",
       "badge": "INSIGHT",
@@ -97,9 +117,9 @@
       ],
       "whyImportant": "影响公司经营、市场预期或商业模式",
       "tags": [],
-      "score": 5.5,
+      "score": 5,
       "isNativeCN": false,
-      "rank": 5
+      "rank": 6
     },
     {
       "id": "707e7a953675",
@@ -116,26 +136,7 @@
       ],
       "whyImportant": "影响公司经营、市场预期或商业模式",
       "tags": [],
-      "score": 5,
-      "isNativeCN": false,
-      "rank": 6
-    },
-    {
-      "id": "69d78b9d71b3",
-      "title": "Googlebooks are getting a new Apps Lab for running Linux apps",
-      "category": "product",
-      "categoryLabel": "产品",
-      "badge": "PRODUCT",
-      "source": "The Verge",
-      "sourceDomain": "theverge.com",
-      "sourceUrl": "https://www.theverge.com/tech/1058677/googlebooks-linux-apps-lab",
-      "published": "2026-12-17T22:00:03+00:00",
-      "summary": [
-        "Googlebooks just got an early preview of a new Apps Lab feature that lets you run Linux apps in their own windows alongside native Android apps, rather than going through the Terminal app. When we tested several Googlebooks earlier this year, I found running Linux apps in the Terminal app awkward and laggy. Apps Lab [&#8230;]"
-      ],
-      "whyImportant": "反映用户需求、产品趋势或增长方向",
-      "tags": [],
-      "score": 7,
+      "score": 4.5,
       "isNativeCN": false,
       "rank": 7
     },
@@ -154,9 +155,28 @@
       ],
       "whyImportant": "反映用户需求、产品趋势或增长方向",
       "tags": [],
-      "score": 6.5,
+      "score": 6,
       "isNativeCN": false,
       "rank": 8
+    },
+    {
+      "id": "69d78b9d71b3",
+      "title": "Googlebooks are getting a new Apps Lab for running Linux apps",
+      "category": "product",
+      "categoryLabel": "产品",
+      "badge": "PRODUCT",
+      "source": "The Verge",
+      "sourceDomain": "theverge.com",
+      "sourceUrl": "https://www.theverge.com/tech/1058677/googlebooks-linux-apps-lab",
+      "published": "2026-12-17T22:00:03+00:00",
+      "summary": [
+        "Googlebooks just got an early preview of a new Apps Lab feature that lets you run Linux apps in their own windows alongside native Android apps, rather than going through the Terminal app. When we tested several Googlebooks earlier this year, I found running Linux apps in the Terminal app awkward and laggy. Apps Lab [&#8230;]"
+      ],
+      "whyImportant": "反映用户需求、产品趋势或增长方向",
+      "tags": [],
+      "score": 6,
+      "isNativeCN": false,
+      "rank": 9
     }
   ]
 }
