@@ -1,7 +1,7 @@
 {
   "date": "2026-12-19",
-  "generated": "2026-12-19T11:51:24.876939+08:00",
-  "total": 9,
+  "generated": "2026-12-19T17:51:49.643077+08:00",
+  "total": 8,
   "defaultDisplay": 6,
   "news": [
     {
@@ -57,7 +57,7 @@
       ],
       "whyImportant": "影响 AI 应用、基础设施或行业竞争格局",
       "tags": [],
-      "score": 7,
+      "score": 6.5,
       "isNativeCN": false,
       "rank": 3
     },
@@ -76,46 +76,47 @@
       ],
       "whyImportant": "影响 AI 应用、基础设施或行业竞争格局",
       "tags": [],
-      "score": 7,
+      "score": 6.5,
       "isNativeCN": false,
       "rank": 4
     },
     {
-      "id": "e375a3ffb7ef",
-      "title": "具透 Plus：近期你可能感兴趣的小众硬件和外设",
+      "id": "e9664d5ebe3c",
+      "title": "装了啥：少数派编辑部的年度应用",
       "category": "ai-tech",
       "categoryLabel": "AI 技术",
       "badge": "AI NEWS",
       "source": "少数派",
       "sourceDomain": "sspai.com",
-      "sourceUrl": "https://sspai.com/prime/story/inside-release-notes-261218",
-      "published": "2026-12-18T08:08:34+00:00",
+      "sourceUrl": "https://sspai.com/prime/story/zhuanglesha-261219",
+      "published": "2026-12-19T07:59:23+00:00",
       "summary": [
-        "iPhone13mini，现（拟）以Android提供考验小屏手机党诚意的时刻（又）到了",
-        "2022年，因为找不到合适的屏幕供应商，Pebble创始人EricMigicovsky提出的SmallAndr ...查看全文本文为会员文章，出自《单篇文章》，订阅后可阅读全文"
+        "按：2026年即将结束，各家应用商店的年度应用也已公布",
+        "和「官方」的榜单相比，少数派编辑部成员在过去的一年里的「年度最佳应用」有什么不同",
+        "我们在编辑部里做了一番征集，以下是我们收到的答案，希望也能给你 ...查看全文本文为会员文章，出自《单篇文章》，订阅后可阅读全文"
       ],
       "whyImportant": "影响 AI 应用、基础设施或行业竞争格局",
       "tags": [],
-      "score": 5,
+      "score": 6,
       "isNativeCN": true,
       "rank": 5
     },
     {
-      "id": "7104154f8ce7",
-      "title": "启境汽车第 10000 台新车交付，短道速滑世界冠军韩天宇成为 GX7 车主",
-      "category": "business",
-      "categoryLabel": "商业",
-      "badge": "INSIGHT",
+      "id": "2cdc71db152c",
+      "title": "399 → 289 元：酷态科 15 号超级电能站直降，140W 快充 + 双无线充电",
+      "category": "product",
+      "categoryLabel": "产品",
+      "badge": "PRODUCT",
       "source": "IT之家",
       "sourceDomain": "ithome.com",
-      "sourceUrl": "https://www.ithome.com/1/044/409.htm",
-      "published": "2026-12-19T03:27:29+00:00",
+      "sourceUrl": "https://www.ithome.com/1/044/542.htm",
+      "published": "2026-12-19T09:30:30+00:00",
       "summary": [
-        "IT之家 12 月 19 日消息，启境汽车今天（19 日）上午宣布，短道速滑世界冠军韩天宇正式成为启境第 10000 位车主，喜提一辆启境 GX7",
-        "据IT之家了解，启境汽车首款车型 —— 猎装轿跑 GT7 于今年 7 月 9 日开启全国交付，该车于 6 月 26 日正式上市，共推出 5 款车型，售价区间 20.99-32.99 万元",
-        "此次交付的 GX7，则是在 11 月 8 日开启集中交付"
+        "酷态科现已推出 15 号超级电能站 2025 年 10 月 20 日开售，支持小米 120W MAX 澎湃秒充、MacBook Pro 16 140W 快充，官方定价 449 元，首发价 399 元",
+        "今日京东自营按下方步骤下单仅需 289 元，有需求的小伙伴可以关注下：点击下方卡片后 → 加购物车 1 件加车后，回到京东 App 首页，点击“国家补贴 X 超级补贴”栏目，进入后大概率即可享平台补贴：京东酷态科 15 号超级电能站 6 合 1 桌面充电站加购物车 1 件领 40 元券自带约 0.7M 伸缩线，磁吸无线充电模块 → 手机 / 耳机随手一放充电",
+        "据介绍，这款充电基座整体造型简洁，匹配一块 1.83 英寸 TFT 彩色面板，支持显示充电功率信息"
       ],
-      "whyImportant": "影响公司经营、市场预期或商业模式",
+      "whyImportant": "反映用户需求、产品趋势或增长方向",
       "tags": [],
       "score": 6,
       "isNativeCN": true,
@@ -155,28 +156,9 @@
       ],
       "whyImportant": "反映用户需求、产品趋势或增长方向",
       "tags": [],
-      "score": 7,
+      "score": 6.5,
       "isNativeCN": false,
       "rank": 8
-    },
-    {
-      "id": "1e87c934c1f3",
-      "title": "Leaked specs reveal a better processor and battery life for the Google Pixel 11a",
-      "category": "product",
-      "categoryLabel": "产品",
-      "badge": "PRODUCT",
-      "source": "The Verge",
-      "sourceDomain": "theverge.com",
-      "sourceUrl": "https://www.theverge.com/tech/1059042/google-pixel-11a-tensor-g6-processor-battery-life-leak",
-      "published": "2026-12-18T14:18:28+00:00",
-      "summary": [
-        "An Australian electronics retailer appears to have leaked details about Google's next midrange Pixel phone. A Redditor snapped a photo of a display at a JB Hi-Fi store detailing the improvements coming to the Pixel 11A before Google has officially announced it, as spotted by Android Authority. The most notable upgrade is that the 11A [&#8230;]"
-      ],
-      "whyImportant": "反映用户需求、产品趋势或增长方向",
-      "tags": [],
-      "score": 5,
-      "isNativeCN": false,
-      "rank": 9
     }
   ]
 }
