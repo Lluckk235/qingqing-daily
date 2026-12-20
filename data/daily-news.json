@@ -1,46 +1,84 @@
 {
-  "date": "2026-12-20",
-  "generated": "2026-12-20T17:54:52.186200+08:00",
-  "total": 6,
+  "date": "2026-12-21",
+  "generated": "2026-12-21T00:49:17.212696+08:00",
+  "total": 9,
   "defaultDisplay": 6,
   "news": [
     {
-      "id": "7266f9ca1ce3",
-      "title": "The year AI got better, and the backlash got worse",
+      "id": "e3c49bf4f529",
+      "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
       "category": "ai-tech",
       "categoryLabel": "AI 技术",
       "badge": "AI NEWS",
       "source": "The Verge",
       "sourceDomain": "theverge.com",
-      "sourceUrl": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
-      "published": "2026-12-19T15:00:00+00:00",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+      "published": "2026-12-20T11:59:15+00:00",
       "summary": [
-        "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got [&#8230;]"
+        "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathematicians struggling to keep up. In a casually [&#8230;]"
       ],
       "whyImportant": "影响 AI 应用、基础设施或行业竞争格局",
       "tags": [],
-      "score": 6,
+      "score": 7,
       "isNativeCN": false,
       "rank": 1
     },
     {
-      "id": "f66a0a1a227e",
-      "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+      "id": "1ff1f6219ebb",
+      "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
       "category": "ai-tech",
       "categoryLabel": "AI 技术",
       "badge": "AI NEWS",
       "source": "TechCrunch",
       "sourceDomain": "techcrunch.com",
-      "sourceUrl": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
-      "published": "2026-12-18T23:43:27+00:00",
+      "sourceUrl": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+      "published": "2026-12-20T16:10:00+00:00",
       "summary": [
-        "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him."
+        "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home."
       ],
       "whyImportant": "影响 AI 应用、基础设施或行业竞争格局",
       "tags": [],
-      "score": 5.5,
+      "score": 6,
       "isNativeCN": false,
       "rank": 2
+    },
+    {
+      "id": "2c59e7e4778d",
+      "title": "The US is supercharging car dependency",
+      "category": "finance",
+      "categoryLabel": "金融/市场",
+      "badge": "ANALYSIS",
+      "source": "The Verge",
+      "sourceDomain": "theverge.com",
+      "sourceUrl": "https://www.theverge.com/column/1057494/car-dependency-trump-mass-transit",
+      "published": "2026-12-20T13:00:00+00:00",
+      "summary": [
+        "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on the costs of car ownership, follow Andrew J. Hawkins. The Stepback arrives in our subscribers' inboxes on Sunday at 8AM ET. Opt in for The Stepback here. The Stepback is taking next Sunday off for the [&#8230;]"
+      ],
+      "whyImportant": "影响风险偏好、资产定价或投资情绪",
+      "tags": [],
+      "score": 5,
+      "isNativeCN": false,
+      "rank": 3
+    },
+    {
+      "id": "b8fb0e722a44",
+      "title": "Show HN: A web browser for going down rabbit holes",
+      "category": "finance",
+      "categoryLabel": "金融/市场",
+      "badge": "ANALYSIS",
+      "source": "Hacker News",
+      "sourceDomain": "news.ycombinator.com",
+      "sourceUrl": "https://news.ycombinator.com/item?id=50975131",
+      "published": "2026-12-20T09:50:06+00:00",
+      "summary": [
+        "Comments"
+      ],
+      "whyImportant": "影响风险偏好、资产定价或投资情绪",
+      "tags": [],
+      "score": 3.5,
+      "isNativeCN": false,
+      "rank": 4
     },
     {
       "id": "e9664d5ebe3c",
@@ -61,47 +99,26 @@
       "tags": [],
       "score": 4.5,
       "isNativeCN": true,
-      "rank": 3
+      "rank": 5
     },
     {
-      "id": "b97e94010c6a",
-      "title": "水月雨 PILL 2 系列耳夹式耳机发布：升级自动佩戴检测，299 元起",
-      "category": "product",
-      "categoryLabel": "产品",
-      "badge": "PRODUCT",
-      "source": "IT之家",
-      "sourceDomain": "ithome.com",
-      "sourceUrl": "https://www.ithome.com/1/044/784.htm",
-      "published": "2026-12-20T09:44:23+00:00",
-      "summary": [
-        "IT之家 12 月 20 日消息，水月雨今日发布了 PILL 2 系列耳夹式耳机，包含 PILL 2 与 PILL 2 Pro 两款产品，将于明日 10:00 上架，PILL 2 售价 299 元，PILL 2 Pro 售价 399 元",
-        "两款产品均采用偶极指向传声技术，缓解开放式耳机漏音问题；支持蓝牙 6.0、抢断式双设备连接、开盖即连、一键配对，以及 55ms 低延迟游戏模式；采用升级 C 桥佩戴设计（形状记忆钛合金弹性支撑 + 圆滑耳廓触面）、全向优化 FPC 天线、自清洁弹片结构充电触点、自动佩戴检测（摘下自动暂停）以及 IPX4 级防水防泼溅",
-        "IT之家附两款产品主要区别如下：PILL 2PILL 2 定位全新升级高音质耳夹式耳机，采用翻盖式透明外壳充电仓，单耳重 5.6g（±0.1g），搭载 13mm 大尺寸单元，采用复合碳纤维振膜与特殊悬边材料；搭载新一代 SOC 芯片，低频下潜至 50Hz（-3dB），音乐续航 10 + 20 小时，待机 96 + 192 小时"
-      ],
-      "whyImportant": "反映用户需求、产品趋势或增长方向",
-      "tags": [],
-      "score": 6,
-      "isNativeCN": true,
-      "rank": 4
-    },
-    {
-      "id": "ec23629e0e27",
-      "title": "Linux app support fixes one of the Googlebooks’ biggest problems",
+      "id": "318e980b7c18",
+      "title": "Sonos’ original Ace headphones are a great buy at $120 off",
       "category": "product",
       "categoryLabel": "产品",
       "badge": "PRODUCT",
       "source": "The Verge",
       "sourceDomain": "theverge.com",
-      "sourceUrl": "https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab",
-      "published": "2026-12-18T23:47:42+00:00",
+      "sourceUrl": "https://www.theverge.com/gadgets/1059387/sonos-ace-noise-canceling-headphones-holiday-2026-deal-sale",
+      "published": "2026-12-20T14:00:00+00:00",
       "summary": [
-        "Googlebooks finally have something they should have launched with: a full desktop version of Chrome. When we tested the first handful of Googlebooks earlier this year, they were limited to mobile browsers. The version of Chrome for Android that they shipped with had support for extensions, but lacked other important desktop features, like the option [&#8230;]"
+        "The best Sonos headphones you can buy are the $449 Ace Ultra. They feature stellar sound and improved noise cancellation, but their standout feature is Wi-Fi audio streaming. Their ability to pull audio over Wi-Fi from most Sonos speakers is their biggest draw over the original Ace, which are limited to being an optional source [&#8230;]"
       ],
       "whyImportant": "反映用户需求、产品趋势或增长方向",
       "tags": [],
-      "score": 5.5,
+      "score": 6,
       "isNativeCN": false,
-      "rank": 5
+      "rank": 6
     },
     {
       "id": "5348290d7395",
@@ -120,7 +137,45 @@
       "tags": [],
       "score": 4,
       "isNativeCN": false,
-      "rank": 6
+      "rank": 7
+    },
+    {
+      "id": "4fd976b79b8f",
+      "title": "TypeScript's new Content Mapper API is a big deal",
+      "category": "product",
+      "categoryLabel": "产品",
+      "badge": "PRODUCT",
+      "source": "Hacker News",
+      "sourceDomain": "colinhacks.com",
+      "sourceUrl": "https://colinhacks.com/essays/typescript-content-mappers",
+      "published": "2026-12-20T07:48:49+00:00",
+      "summary": [
+        "Comments"
+      ],
+      "whyImportant": "反映用户需求、产品趋势或增长方向",
+      "tags": [],
+      "score": 3.5,
+      "isNativeCN": false,
+      "rank": 8
+    },
+    {
+      "id": "8585116c8d66",
+      "title": "US found forever chemicals, sewage sludge in milk, beef; downplayed risk",
+      "category": "finance",
+      "categoryLabel": "金融/市场",
+      "badge": "ANALYSIS",
+      "source": "Hacker News",
+      "sourceDomain": "apnews.com",
+      "sourceUrl": "https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388",
+      "published": "2026-12-20T10:44:11+00:00",
+      "summary": [
+        "Comments"
+      ],
+      "whyImportant": "影响风险偏好、资产定价或投资情绪",
+      "tags": [],
+      "score": 3.5,
+      "isNativeCN": false,
+      "rank": 9
     }
   ]
 }
