@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "generated": "2026-12-20T11:39:19.429265+08:00",
+  "generated": "2026-12-20T17:54:52.186200+08:00",
   "total": 6,
   "defaultDisplay": 6,
   "news": [
@@ -24,17 +24,17 @@
       "rank": 1
     },
     {
-      "id": "d833a9899808",
-      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "id": "f66a0a1a227e",
+      "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
       "category": "ai-tech",
       "categoryLabel": "AI 技术",
       "badge": "AI NEWS",
       "source": "TechCrunch",
       "sourceDomain": "techcrunch.com",
-      "sourceUrl": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
-      "published": "2026-12-19T20:43:28+00:00",
+      "sourceUrl": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+      "published": "2026-12-18T23:43:27+00:00",
       "summary": [
-        "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”"
+        "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him."
       ],
       "whyImportant": "影响 AI 应用、基础设施或行业竞争格局",
       "tags": [],
@@ -59,24 +59,24 @@
       ],
       "whyImportant": "影响 AI 应用、基础设施或行业竞争格局",
       "tags": [],
-      "score": 5,
+      "score": 4.5,
       "isNativeCN": true,
       "rank": 3
     },
     {
-      "id": "2d99f3ee4c44",
-      "title": "网易《逆水寒》手游官宣携手成家班，把伞作为武器带进游戏",
+      "id": "b97e94010c6a",
+      "title": "水月雨 PILL 2 系列耳夹式耳机发布：升级自动佩戴检测，299 元起",
       "category": "product",
       "categoryLabel": "产品",
       "badge": "PRODUCT",
       "source": "IT之家",
       "sourceDomain": "ithome.com",
-      "sourceUrl": "https://www.ithome.com/1/044/689.htm",
-      "published": "2026-12-20T03:29:21+00:00",
+      "sourceUrl": "https://www.ithome.com/1/044/784.htm",
+      "published": "2026-12-20T09:44:23+00:00",
       "summary": [
-        "IT之家 12 月 20 日消息，网易《逆水寒》手游跨年版本将于 12 月 25 日正式开启，官方日前预热，香港电影金像奖最佳动作设计得主苏杭，携传奇成家班，出任《逆水寒》年度特邀动作指导",
-        "由成龙创立的传奇成家班，曾多次斩获香港电影金像奖",
-        "第七代传人苏杭曾凭借电影《捕风追影》摘得金像奖最佳动作设计，后又亲自操刀动画电影《八仙"
+        "IT之家 12 月 20 日消息，水月雨今日发布了 PILL 2 系列耳夹式耳机，包含 PILL 2 与 PILL 2 Pro 两款产品，将于明日 10:00 上架，PILL 2 售价 299 元，PILL 2 Pro 售价 399 元",
+        "两款产品均采用偶极指向传声技术，缓解开放式耳机漏音问题；支持蓝牙 6.0、抢断式双设备连接、开盖即连、一键配对，以及 55ms 低延迟游戏模式；采用升级 C 桥佩戴设计（形状记忆钛合金弹性支撑 + 圆滑耳廓触面）、全向优化 FPC 天线、自清洁弹片结构充电触点、自动佩戴检测（摘下自动暂停）以及 IPX4 级防水防泼溅",
+        "IT之家附两款产品主要区别如下：PILL 2PILL 2 定位全新升级高音质耳夹式耳机，采用翻盖式透明外壳充电仓，单耳重 5.6g（±0.1g），搭载 13mm 大尺寸单元，采用复合碳纤维振膜与特殊悬边材料；搭载新一代 SOC 芯片，低频下潜至 50Hz（-3dB），音乐续航 10 + 20 小时，待机 96 + 192 小时"
       ],
       "whyImportant": "反映用户需求、产品趋势或增长方向",
       "tags": [],
@@ -118,7 +118,7 @@
       ],
       "whyImportant": "反映用户需求、产品趋势或增长方向",
       "tags": [],
-      "score": 4.5,
+      "score": 4,
       "isNativeCN": false,
       "rank": 6
     }
