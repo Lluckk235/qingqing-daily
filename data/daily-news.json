@@ -1,7 +1,7 @@
 {
   "date": "2026-12-20",
-  "generated": "2026-12-20T00:30:39.576224+08:00",
-  "total": 7,
+  "generated": "2026-12-20T11:39:19.429265+08:00",
+  "total": 6,
   "defaultDisplay": 6,
   "news": [
     {
@@ -19,47 +19,28 @@
       ],
       "whyImportant": "影响 AI 应用、基础设施或行业竞争格局",
       "tags": [],
-      "score": 7,
+      "score": 6,
       "isNativeCN": false,
       "rank": 1
     },
     {
-      "id": "f66a0a1a227e",
-      "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+      "id": "d833a9899808",
+      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
       "category": "ai-tech",
       "categoryLabel": "AI 技术",
       "badge": "AI NEWS",
       "source": "TechCrunch",
       "sourceDomain": "techcrunch.com",
-      "sourceUrl": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
-      "published": "2026-12-18T23:43:27+00:00",
+      "sourceUrl": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "published": "2026-12-19T20:43:28+00:00",
       "summary": [
-        "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him."
+        "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”"
       ],
       "whyImportant": "影响 AI 应用、基础设施或行业竞争格局",
       "tags": [],
-      "score": 6,
+      "score": 5.5,
       "isNativeCN": false,
       "rank": 2
-    },
-    {
-      "id": "746b6662d6b8",
-      "title": "The Download: Changing Hollywood’s longevity narrative",
-      "category": "finance",
-      "categoryLabel": "金融/市场",
-      "badge": "ANALYSIS",
-      "source": "MIT Tech Review",
-      "sourceDomain": "technologyreview.com",
-      "sourceUrl": "https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology/",
-      "published": "2026-12-18T13:10:00+00:00",
-      "summary": [
-        "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Longevity seekers are usually the bad guys. One couple wants to flip the script. Poor Demi Moore. Or, rather, her middle-aged character in The Substance, who went to desperate, gruesome lengths&#8230;"
-      ],
-      "whyImportant": "影响风险偏好、资产定价或投资情绪",
-      "tags": [],
-      "score": 4.5,
-      "isNativeCN": false,
-      "rank": 3
     },
     {
       "id": "e9664d5ebe3c",
@@ -78,7 +59,28 @@
       ],
       "whyImportant": "影响 AI 应用、基础设施或行业竞争格局",
       "tags": [],
-      "score": 5.5,
+      "score": 5,
+      "isNativeCN": true,
+      "rank": 3
+    },
+    {
+      "id": "2d99f3ee4c44",
+      "title": "网易《逆水寒》手游官宣携手成家班，把伞作为武器带进游戏",
+      "category": "product",
+      "categoryLabel": "产品",
+      "badge": "PRODUCT",
+      "source": "IT之家",
+      "sourceDomain": "ithome.com",
+      "sourceUrl": "https://www.ithome.com/1/044/689.htm",
+      "published": "2026-12-20T03:29:21+00:00",
+      "summary": [
+        "IT之家 12 月 20 日消息，网易《逆水寒》手游跨年版本将于 12 月 25 日正式开启，官方日前预热，香港电影金像奖最佳动作设计得主苏杭，携传奇成家班，出任《逆水寒》年度特邀动作指导",
+        "由成龙创立的传奇成家班，曾多次斩获香港电影金像奖",
+        "第七代传人苏杭曾凭借电影《捕风追影》摘得金像奖最佳动作设计，后又亲自操刀动画电影《八仙"
+      ],
+      "whyImportant": "反映用户需求、产品趋势或增长方向",
+      "tags": [],
+      "score": 6,
       "isNativeCN": true,
       "rank": 4
     },
@@ -97,47 +99,28 @@
       ],
       "whyImportant": "反映用户需求、产品趋势或增长方向",
       "tags": [],
-      "score": 6,
+      "score": 5.5,
       "isNativeCN": false,
       "rank": 5
     },
     {
-      "id": "32fac7c5e1f0",
-      "title": "TechCrunch’s 2027 event calendar features Austin, Miami, NYC, and more along the road to Disrupt",
+      "id": "5348290d7395",
+      "title": "The Xteink X4 Classic is a great mini-reader, but it’s not really distraction-free",
       "category": "product",
       "categoryLabel": "产品",
       "badge": "PRODUCT",
       "source": "TechCrunch",
       "sourceDomain": "techcrunch.com",
-      "sourceUrl": "https://techcrunch.com/2026/12/18/techcrunchs-2027-event-calendar-features-austin-miami-nyc-and-more-along-the-road-to-disrupt/",
-      "published": "2026-12-18T19:29:10+00:00",
+      "sourceUrl": "https://techcrunch.com/2026/12/19/the-xteink-x4-classic-is-a-great-mini-reader-but-its-not-really-distraction-free/",
+      "published": "2026-12-19T18:00:00+00:00",
       "summary": [
-        "In 2027, all roads will lead to Disrupt, as we gather founders, innovators, and investors across a wider range of cities than we have in years."
+        "For the $59 it's selling for right now, the X4 Classic packs quite the punch, but beware the allure of its app store."
       ],
       "whyImportant": "反映用户需求、产品趋势或增长方向",
       "tags": [],
-      "score": 4,
+      "score": 4.5,
       "isNativeCN": false,
       "rank": 6
-    },
-    {
-      "id": "a71ae02fc1f8",
-      "title": "New versions of CockroachDB are going to be closed source",
-      "category": "product",
-      "categoryLabel": "产品",
-      "badge": "PRODUCT",
-      "source": "Hacker News",
-      "sourceDomain": "cockroachlabs.com",
-      "sourceUrl": "https://www.cockroachlabs.com/blog/source-code-protection/",
-      "published": "2026-12-18T20:50:26+00:00",
-      "summary": [
-        "Comments"
-      ],
-      "whyImportant": "反映用户需求、产品趋势或增长方向",
-      "tags": [],
-      "score": 3,
-      "isNativeCN": false,
-      "rank": 7
     }
   ]
 }
