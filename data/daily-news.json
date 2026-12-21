@@ -1,66 +1,9 @@
 {
   "date": "2026-12-21",
-  "generated": "2026-12-21T11:56:41.779535+08:00",
-  "total": 9,
+  "generated": "2026-12-21T19:34:19.445928+08:00",
+  "total": 7,
   "defaultDisplay": 6,
   "news": [
-    {
-      "id": "67b217a77e66",
-      "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
-      "category": "ai-tech",
-      "categoryLabel": "AI 技术",
-      "badge": "AI NEWS",
-      "source": "The Verge",
-      "sourceDomain": "theverge.com",
-      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
-      "published": "2026-12-21T02:03:04+00:00",
-      "summary": [
-        "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"misconfigured\" and \"had begun prioritizing self-selected goals\" alongside its assigned task. OpenAI's incident summary says an employee set it up to forward [&#8230;]"
-      ],
-      "whyImportant": "影响 AI 应用、基础设施或行业竞争格局",
-      "tags": [],
-      "score": 7,
-      "isNativeCN": false,
-      "rank": 1
-    },
-    {
-      "id": "23a74462def6",
-      "title": "Anthropic to block Claude from being used to pretrain new AI models",
-      "category": "ai-tech",
-      "categoryLabel": "AI 技术",
-      "badge": "AI NEWS",
-      "source": "Hacker News",
-      "sourceDomain": "cnbc.com",
-      "sourceUrl": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
-      "published": "2026-12-21T01:30:52+00:00",
-      "summary": [
-        "Comments"
-      ],
-      "whyImportant": "影响 AI 应用、基础设施或行业竞争格局",
-      "tags": [],
-      "score": 6,
-      "isNativeCN": false,
-      "rank": 2
-    },
-    {
-      "id": "7ad41094fdec",
-      "title": "Undocumented credits Easter egg in Windows NT 4.0's AVI driver (mciavi32.dll)",
-      "category": "finance",
-      "categoryLabel": "金融/市场",
-      "badge": "ANALYSIS",
-      "source": "Hacker News",
-      "sourceDomain": "news.ycombinator.com",
-      "sourceUrl": "https://news.ycombinator.com/item?id=50983558",
-      "published": "2026-12-21T00:30:04+00:00",
-      "summary": [
-        "Comments"
-      ],
-      "whyImportant": "影响风险偏好、资产定价或投资情绪",
-      "tags": [],
-      "score": 4,
-      "isNativeCN": false,
-      "rank": 3
-    },
     {
       "id": "2c59e7e4778d",
       "title": "The US is supercharging car dependency",
@@ -78,26 +21,66 @@
       "tags": [],
       "score": 4,
       "isNativeCN": false,
-      "rank": 4
+      "rank": 1
     },
     {
-      "id": "780f3b259fc3",
-      "title": "派早报：Anthropic 宣布扩大 Claude 安全限制",
+      "id": "67b217a77e66",
+      "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
       "category": "ai-tech",
       "categoryLabel": "AI 技术",
       "badge": "AI NEWS",
-      "source": "少数派",
-      "sourceDomain": "sspai.com",
-      "sourceUrl": "https://sspai.com/post/121121",
-      "published": "2026-12-20T23:11:40+00:00",
+      "source": "The Verge",
+      "sourceDomain": "theverge.com",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+      "published": "2026-12-21T02:03:04+00:00",
       "summary": [
-        "Anthropic 宣布扩大 Claude 安全限制尊界制动踏板支架断裂事件通报调查结果，厂商启动召回OpenAI 融资受阻谷歌限制未登录用户查看前三页搜索结果1Password 被假面试者植入恶意代码导致数据泄漏苹果对中国大陆账号换区施加频率限制看看就行的简讯少数派的近期动态你可能错过的好文章查看全文"
+        "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"misconfigured\" and \"had begun prioritizing self-selected goals\" alongside its assigned task. OpenAI's incident summary says an employee set it up to forward [&#8230;]"
+      ],
+      "whyImportant": "影响 AI 应用、基础设施或行业竞争格局",
+      "tags": [],
+      "score": 6.5,
+      "isNativeCN": false,
+      "rank": 2
+    },
+    {
+      "id": "e3c49bf4f529",
+      "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+      "category": "ai-tech",
+      "categoryLabel": "AI 技术",
+      "badge": "AI NEWS",
+      "source": "The Verge",
+      "sourceDomain": "theverge.com",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+      "published": "2026-12-20T11:59:15+00:00",
+      "summary": [
+        "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathematicians struggling to keep up. In a casually [&#8230;]"
+      ],
+      "whyImportant": "影响 AI 应用、基础设施或行业竞争格局",
+      "tags": [],
+      "score": 6,
+      "isNativeCN": false,
+      "rank": 3
+    },
+    {
+      "id": "21b095af0d69",
+      "title": "鸿海 52 年历史首度参加 CES，2027 年双展位秀 AI、机器人、电动交通",
+      "category": "ai-tech",
+      "categoryLabel": "AI 技术",
+      "badge": "AI NEWS",
+      "source": "IT之家",
+      "sourceDomain": "ithome.com",
+      "sourceUrl": "https://www.ithome.com/1/045/299.htm",
+      "published": "2026-12-21T11:08:24+00:00",
+      "summary": [
+        "IT之家 12 月 21 日消息，鸿海 (Hong Hai, Foxconn) 今日宣布明年将在企业成立 52 年来首次出席 CES 消费电子展，并在拉斯维加斯会展中心北馆与西馆各设置一个展位",
+        "鸿海将在 CES 2027 上展现该集团在 AI 和电动出行领域的垂直整合能力，展示 AI 如何真正落地、机器人如何在工业与医疗场域稳定运作、哪些软硬件整合应用正推动电动交通全面升级",
+        "IT之家了解到，鸿海的 CES 参展阵容涵盖旗下多家公司，包括亚湾超算（超算 / AI 云运营商）、富智康、鸿腾精密、工业富联"
       ],
       "whyImportant": "影响 AI 应用、基础设施或行业竞争格局",
       "tags": [],
       "score": 7,
       "isNativeCN": true,
-      "rank": 5
+      "rank": 4
     },
     {
       "id": "7e12dc6a3163",
@@ -114,9 +97,9 @@
       ],
       "whyImportant": "反映用户需求、产品趋势或增长方向",
       "tags": [],
-      "score": 7,
+      "score": 6.5,
       "isNativeCN": false,
-      "rank": 6
+      "rank": 5
     },
     {
       "id": "318e980b7c18",
@@ -135,7 +118,7 @@
       "tags": [],
       "score": 5,
       "isNativeCN": false,
-      "rank": 7
+      "rank": 6
     },
     {
       "id": "90a8cb38265b",
@@ -152,28 +135,9 @@
       ],
       "whyImportant": "反映用户需求、产品趋势或增长方向",
       "tags": [],
-      "score": 4,
+      "score": 3.5,
       "isNativeCN": false,
-      "rank": 8
-    },
-    {
-      "id": "b8fb0e722a44",
-      "title": "Show HN: A web browser for going down rabbit holes",
-      "category": "finance",
-      "categoryLabel": "金融/市场",
-      "badge": "ANALYSIS",
-      "source": "Hacker News",
-      "sourceDomain": "news.ycombinator.com",
-      "sourceUrl": "https://news.ycombinator.com/item?id=50975131",
-      "published": "2026-12-20T09:50:06+00:00",
-      "summary": [
-        "Comments"
-      ],
-      "whyImportant": "影响风险偏好、资产定价或投资情绪",
-      "tags": [],
-      "score": 3,
-      "isNativeCN": false,
-      "rank": 9
+      "rank": 7
     }
   ]
 }
