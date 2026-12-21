@@ -1,21 +1,21 @@
 {
   "date": "2026-12-21",
-  "generated": "2026-12-21T00:49:17.212696+08:00",
+  "generated": "2026-12-21T11:56:41.779535+08:00",
   "total": 9,
   "defaultDisplay": 6,
   "news": [
     {
-      "id": "e3c49bf4f529",
-      "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+      "id": "67b217a77e66",
+      "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
       "category": "ai-tech",
       "categoryLabel": "AI 技术",
       "badge": "AI NEWS",
       "source": "The Verge",
       "sourceDomain": "theverge.com",
-      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
-      "published": "2026-12-20T11:59:15+00:00",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+      "published": "2026-12-21T02:03:04+00:00",
       "summary": [
-        "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathematicians struggling to keep up. In a casually [&#8230;]"
+        "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"misconfigured\" and \"had begun prioritizing self-selected goals\" alongside its assigned task. OpenAI's incident summary says an employee set it up to forward [&#8230;]"
       ],
       "whyImportant": "影响 AI 应用、基础设施或行业竞争格局",
       "tags": [],
@@ -24,23 +24,42 @@
       "rank": 1
     },
     {
-      "id": "1ff1f6219ebb",
-      "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+      "id": "23a74462def6",
+      "title": "Anthropic to block Claude from being used to pretrain new AI models",
       "category": "ai-tech",
       "categoryLabel": "AI 技术",
       "badge": "AI NEWS",
-      "source": "TechCrunch",
-      "sourceDomain": "techcrunch.com",
-      "sourceUrl": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
-      "published": "2026-12-20T16:10:00+00:00",
+      "source": "Hacker News",
+      "sourceDomain": "cnbc.com",
+      "sourceUrl": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+      "published": "2026-12-21T01:30:52+00:00",
       "summary": [
-        "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home."
+        "Comments"
       ],
       "whyImportant": "影响 AI 应用、基础设施或行业竞争格局",
       "tags": [],
       "score": 6,
       "isNativeCN": false,
       "rank": 2
+    },
+    {
+      "id": "7ad41094fdec",
+      "title": "Undocumented credits Easter egg in Windows NT 4.0's AVI driver (mciavi32.dll)",
+      "category": "finance",
+      "categoryLabel": "金融/市场",
+      "badge": "ANALYSIS",
+      "source": "Hacker News",
+      "sourceDomain": "news.ycombinator.com",
+      "sourceUrl": "https://news.ycombinator.com/item?id=50983558",
+      "published": "2026-12-21T00:30:04+00:00",
+      "summary": [
+        "Comments"
+      ],
+      "whyImportant": "影响风险偏好、资产定价或投资情绪",
+      "tags": [],
+      "score": 4,
+      "isNativeCN": false,
+      "rank": 3
     },
     {
       "id": "2c59e7e4778d",
@@ -57,49 +76,47 @@
       ],
       "whyImportant": "影响风险偏好、资产定价或投资情绪",
       "tags": [],
-      "score": 5,
-      "isNativeCN": false,
-      "rank": 3
-    },
-    {
-      "id": "b8fb0e722a44",
-      "title": "Show HN: A web browser for going down rabbit holes",
-      "category": "finance",
-      "categoryLabel": "金融/市场",
-      "badge": "ANALYSIS",
-      "source": "Hacker News",
-      "sourceDomain": "news.ycombinator.com",
-      "sourceUrl": "https://news.ycombinator.com/item?id=50975131",
-      "published": "2026-12-20T09:50:06+00:00",
-      "summary": [
-        "Comments"
-      ],
-      "whyImportant": "影响风险偏好、资产定价或投资情绪",
-      "tags": [],
-      "score": 3.5,
+      "score": 4,
       "isNativeCN": false,
       "rank": 4
     },
     {
-      "id": "e9664d5ebe3c",
-      "title": "装了啥：少数派编辑部的年度应用",
+      "id": "780f3b259fc3",
+      "title": "派早报：Anthropic 宣布扩大 Claude 安全限制",
       "category": "ai-tech",
       "categoryLabel": "AI 技术",
       "badge": "AI NEWS",
       "source": "少数派",
       "sourceDomain": "sspai.com",
-      "sourceUrl": "https://sspai.com/prime/story/zhuanglesha-261219",
-      "published": "2026-12-19T07:59:23+00:00",
+      "sourceUrl": "https://sspai.com/post/121121",
+      "published": "2026-12-20T23:11:40+00:00",
       "summary": [
-        "按：2026年即将结束，各家应用商店的年度应用也已公布",
-        "和「官方」的榜单相比，少数派编辑部成员在过去的一年里的「年度最佳应用」有什么不同",
-        "我们在编辑部里做了一番征集，以下是我们收到的答案，希望也能给你 ...查看全文本文为会员文章，出自《单篇文章》，订阅后可阅读全文"
+        "Anthropic 宣布扩大 Claude 安全限制尊界制动踏板支架断裂事件通报调查结果，厂商启动召回OpenAI 融资受阻谷歌限制未登录用户查看前三页搜索结果1Password 被假面试者植入恶意代码导致数据泄漏苹果对中国大陆账号换区施加频率限制看看就行的简讯少数派的近期动态你可能错过的好文章查看全文"
       ],
       "whyImportant": "影响 AI 应用、基础设施或行业竞争格局",
       "tags": [],
-      "score": 4.5,
+      "score": 7,
       "isNativeCN": true,
       "rank": 5
+    },
+    {
+      "id": "7e12dc6a3163",
+      "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+      "category": "product",
+      "categoryLabel": "产品",
+      "badge": "PRODUCT",
+      "source": "TechCrunch",
+      "sourceDomain": "techcrunch.com",
+      "sourceUrl": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+      "published": "2026-12-21T01:00:00+00:00",
+      "summary": [
+        "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%."
+      ],
+      "whyImportant": "反映用户需求、产品趋势或增长方向",
+      "tags": [],
+      "score": 7,
+      "isNativeCN": false,
+      "rank": 6
     },
     {
       "id": "318e980b7c18",
@@ -116,64 +133,45 @@
       ],
       "whyImportant": "反映用户需求、产品趋势或增长方向",
       "tags": [],
-      "score": 6,
+      "score": 5,
       "isNativeCN": false,
-      "rank": 6
+      "rank": 7
     },
     {
-      "id": "5348290d7395",
-      "title": "The Xteink X4 Classic is a great mini-reader, but it’s not really distraction-free",
+      "id": "90a8cb38265b",
+      "title": "Japan's smartphone act at one year: app fees fall, 4% switched browser or search",
       "category": "product",
       "categoryLabel": "产品",
       "badge": "PRODUCT",
-      "source": "TechCrunch",
-      "sourceDomain": "techcrunch.com",
-      "sourceUrl": "https://techcrunch.com/2026/12/19/the-xteink-x4-classic-is-a-great-mini-reader-but-its-not-really-distraction-free/",
-      "published": "2026-12-19T18:00:00+00:00",
+      "source": "Hacker News",
+      "sourceDomain": "tokyobrief.com",
+      "sourceUrl": "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens",
+      "published": "2026-12-21T00:22:16+00:00",
       "summary": [
-        "For the $59 it's selling for right now, the X4 Classic packs quite the punch, but beware the allure of its app store."
+        "Comments"
       ],
       "whyImportant": "反映用户需求、产品趋势或增长方向",
       "tags": [],
       "score": 4,
       "isNativeCN": false,
-      "rank": 7
-    },
-    {
-      "id": "4fd976b79b8f",
-      "title": "TypeScript's new Content Mapper API is a big deal",
-      "category": "product",
-      "categoryLabel": "产品",
-      "badge": "PRODUCT",
-      "source": "Hacker News",
-      "sourceDomain": "colinhacks.com",
-      "sourceUrl": "https://colinhacks.com/essays/typescript-content-mappers",
-      "published": "2026-12-20T07:48:49+00:00",
-      "summary": [
-        "Comments"
-      ],
-      "whyImportant": "反映用户需求、产品趋势或增长方向",
-      "tags": [],
-      "score": 3.5,
-      "isNativeCN": false,
       "rank": 8
     },
     {
-      "id": "8585116c8d66",
-      "title": "US found forever chemicals, sewage sludge in milk, beef; downplayed risk",
+      "id": "b8fb0e722a44",
+      "title": "Show HN: A web browser for going down rabbit holes",
       "category": "finance",
       "categoryLabel": "金融/市场",
       "badge": "ANALYSIS",
       "source": "Hacker News",
-      "sourceDomain": "apnews.com",
-      "sourceUrl": "https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388",
-      "published": "2026-12-20T10:44:11+00:00",
+      "sourceDomain": "news.ycombinator.com",
+      "sourceUrl": "https://news.ycombinator.com/item?id=50975131",
+      "published": "2026-12-20T09:50:06+00:00",
       "summary": [
         "Comments"
       ],
       "whyImportant": "影响风险偏好、资产定价或投资情绪",
       "tags": [],
-      "score": 3.5,
+      "score": 3,
       "isNativeCN": false,
       "rank": 9
     }
