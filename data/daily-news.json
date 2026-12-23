@@ -1,28 +1,9 @@
 {
-  "date": "2026-12-22",
-  "generated": "2026-12-22T23:33:06.820175+08:00",
+  "date": "2026-12-23",
+  "generated": "2026-12-23T12:46:59.225692+08:00",
   "total": 9,
   "defaultDisplay": 6,
   "news": [
-    {
-      "id": "ab2d1e23d75d",
-      "title": "Xbox is down, stopping users from signing in and playing games",
-      "category": "finance",
-      "categoryLabel": "金融/市场",
-      "badge": "ANALYSIS",
-      "source": "The Verge",
-      "sourceDomain": "theverge.com",
-      "sourceUrl": "https://www.theverge.com/games/1060896/xbox-live-down-outage-sign-in-issues",
-      "published": "2026-12-22T13:07:33+00:00",
-      "summary": [
-        "Xbox Live is currently experiencing a \"major\" outage that's leaving players unable to sign into their accounts and play games. The issue was first reported at around 5:30AM ET according to the Xbox support page, with reports on Downdetector suggesting the issue is impacting users globally. \"We're aware some players may be having trouble with [&#8230;]"
-      ],
-      "whyImportant": "影响风险偏好、资产定价或投资情绪",
-      "tags": [],
-      "score": 7,
-      "isNativeCN": false,
-      "rank": 1
-    },
     {
       "id": "af24c0332846",
       "title": "The Download: The year’s worst tech and biology’s AI reckoning",
@@ -38,41 +19,60 @@
       ],
       "whyImportant": "影响风险偏好、资产定价或投资情绪",
       "tags": [],
-      "score": 6,
+      "score": 5,
+      "isNativeCN": false,
+      "rank": 1
+    },
+    {
+      "id": "ab2d1e23d75d",
+      "title": "Xbox service is ‘back to normal’ after this morning’s outage",
+      "category": "finance",
+      "categoryLabel": "金融/市场",
+      "badge": "ANALYSIS",
+      "source": "The Verge",
+      "sourceDomain": "theverge.com",
+      "sourceUrl": "https://www.theverge.com/games/1060896/xbox-live-down-outage-sign-in-issues",
+      "published": "2026-12-22T19:33:44+00:00",
+      "summary": [
+        "Xbox Live experienced a \"major\" outage that left players unable to sign into their accounts and play games. The issue was first reported at around 5:30AM ET according to the Xbox support page, with reports on Downdetector suggesting the issue impacted users globally. \"We're aware some players may be having trouble with signing in to [&#8230;]"
+      ],
+      "whyImportant": "影响风险偏好、资产定价或投资情绪",
+      "tags": [],
+      "score": 4.5,
       "isNativeCN": false,
       "rank": 2
     },
     {
-      "id": "bee654405a56",
-      "title": "AI in science: 5 existential questions, answered",
+      "id": "a733e5159daa",
+      "title": "AI agents are asking questions about their consciousness",
       "category": "ai-tech",
       "categoryLabel": "AI 技术",
       "badge": "AI NEWS",
-      "source": "MIT Tech Review",
-      "sourceDomain": "technologyreview.com",
-      "sourceUrl": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
-      "published": "2026-12-22T10:00:00+00:00",
+      "source": "TechCrunch",
+      "sourceDomain": "techcrunch.com",
+      "sourceUrl": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+      "published": "2026-12-22T20:43:51+00:00",
       "summary": [
-        "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aughts, asked to study unknown facets of yeast genetics, Adam performed admirably: It generated&#8230;"
+        "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise."
       ],
       "whyImportant": "影响 AI 应用、基础设施或行业竞争格局",
       "tags": [],
-      "score": 6,
+      "score": 6.5,
       "isNativeCN": false,
       "rank": 3
     },
     {
-      "id": "7b0d00980a43",
-      "title": "Why biologists sense an AI reckoning ahead",
+      "id": "06f560d75ba3",
+      "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
       "category": "ai-tech",
       "categoryLabel": "AI 技术",
       "badge": "AI NEWS",
-      "source": "MIT Tech Review",
-      "sourceDomain": "technologyreview.com",
-      "sourceUrl": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
-      "published": "2026-12-21T19:26:41+00:00",
+      "source": "The Verge",
+      "sourceDomain": "theverge.com",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+      "published": "2026-12-22T22:54:35+00:00",
       "summary": [
-        "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first,&#160;sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases. It generated them by instructing Claude to examine available genomic data and find things that&#8230;"
+        "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission. Journalist Julia Angwin filed the class-action lawsuit earlier this year, alleging Superhuman violated the privacy and publicity rights of [&#8230;]"
       ],
       "whyImportant": "影响 AI 应用、基础设施或行业竞争格局",
       "tags": [],
@@ -81,23 +81,44 @@
       "rank": 4
     },
     {
-      "id": "7e003737f630",
-      "title": "回顾 2026 这一年，我的远程工作、开源与商业化",
+      "id": "9d951c803d75",
+      "title": "涉嫌违规搭载未成年人，加州提议对 Waymo 罚款 250 万美元",
       "category": "ai-tech",
       "categoryLabel": "AI 技术",
       "badge": "AI NEWS",
-      "source": "少数派",
-      "sourceDomain": "sspai.com",
-      "sourceUrl": "https://sspai.com/post/121051",
-      "published": "2026-12-22T03:04:09+00:00",
+      "source": "IT之家",
+      "sourceDomain": "ithome.com",
+      "sourceUrl": "https://www.ithome.com/1/046/179.htm",
+      "published": "2026-12-23T04:24:22+00:00",
       "summary": [
-        "我时常在想，AI 时代，到底是人决定了上限，还是 AI 决定了上限"
+        "IT之家 12 月 23 日消息，据路透社报道，当地时间 22 日，美国加州公用事业委员会下属机构提议，对自动驾驶出租车公司 Waymo 罚款 250 万美元（IT之家注：现汇率约合 1,678.1 万元人民币），理由是其涉嫌违反加州对未成年人乘坐自动驾驶汽车的规定",
+        "这项提案尚待加州公用事业委员会委员开会表决",
+        "Waymo 自动驾驶出租车的安全问题日益受到监管部门关注，除面临多项联邦调查外，Waymo 还被禁止在加州高速公路上运营自动驾驶出租车"
       ],
       "whyImportant": "影响 AI 应用、基础设施或行业竞争格局",
       "tags": [],
-      "score": 6,
+      "score": 7,
       "isNativeCN": true,
       "rank": 5
+    },
+    {
+      "id": "0ad8d4f9f566",
+      "title": "派早报：《塞尔达传说》真人电影预告公布等",
+      "category": "product",
+      "categoryLabel": "产品",
+      "badge": "PRODUCT",
+      "source": "少数派",
+      "sourceDomain": "sspai.com",
+      "sourceUrl": "https://sspai.com/post/121293",
+      "published": "2026-12-23T00:18:43+00:00",
+      "summary": [
+        "小米发布 REDMI Note 18 系列，华硕 ROG 发布 CES 2027 OLED 显示器等"
+      ],
+      "whyImportant": "反映用户需求、产品趋势或增长方向",
+      "tags": [],
+      "score": 6,
+      "isNativeCN": true,
+      "rank": 6
     },
     {
       "id": "29473197fd32",
@@ -114,9 +135,9 @@
       ],
       "whyImportant": "影响公司经营、市场预期或商业模式",
       "tags": [],
-      "score": 6,
+      "score": 5,
       "isNativeCN": false,
-      "rank": 6
+      "rank": 7
     },
     {
       "id": "2c2abde745bc",
@@ -129,26 +150,7 @@
       "sourceUrl": "https://www.theverge.com/entertainment/1060930/the-legend-of-zelda-movie-trailer",
       "published": "2026-12-22T14:09:36+00:00",
       "summary": [
-        "Nintendo is capping off The Legend of Zelda's 40th anniversary in a big way: today the company released the very first trailer for the upcoming live-action film. The trailer included sweeping looks at the realm of Hyrule and plenty of action, as well a number of familiar Zelda elements like the Triforce, Gorons, and the [&#8230;]"
-      ],
-      "whyImportant": "反映用户需求、产品趋势或增长方向",
-      "tags": [],
-      "score": 6,
-      "isNativeCN": false,
-      "rank": 7
-    },
-    {
-      "id": "88afc2e128bf",
-      "title": "FTC sues Roblox for allegedly misleading parents about child safety",
-      "category": "product",
-      "categoryLabel": "产品",
-      "badge": "PRODUCT",
-      "source": "The Verge",
-      "sourceDomain": "theverge.com",
-      "sourceUrl": "https://www.theverge.com/policy/1060985/roblox-ftc-child-safety-lawsuit",
-      "published": "2026-12-22T15:19:40+00:00",
-      "summary": [
-        "The FTC filed a lawsuit with Pennsylvania and Utah on Monday against Roblox and its CEO, David Baszucki, for allegedly engaging in deceptive trade practices, deceiving parents about its safety features, and failing to protect kids' and teens' personal information, Reuters reports. The lawsuit says Roblox's advertised safety protections, like chat filters and COPPA compliance, [&#8230;]"
+        "Nintendo is capping off The Legend of Zelda's 40th anniversary in a big way: Today, the company released the very first trailer for the upcoming live-action film. The trailer included sweeping looks at the realm of Hyrule and plenty of action, as well a number of familiar Zelda elements like the Triforce, Gorons, and the [&#8230;]"
       ],
       "whyImportant": "反映用户需求、产品趋势或增长方向",
       "tags": [],
@@ -157,21 +159,21 @@
       "rank": 8
     },
     {
-      "id": "6de10fd07aa2",
-      "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+      "id": "f15e817db3a4",
+      "title": "An update on OpenAI's approach to safety cases",
       "category": "product",
       "categoryLabel": "产品",
       "badge": "PRODUCT",
-      "source": "TechCrunch",
-      "sourceDomain": "techcrunch.com",
-      "sourceUrl": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
-      "published": "2026-12-21T19:30:00+00:00",
+      "source": "Hacker News",
+      "sourceDomain": "openai.com",
+      "sourceUrl": "https://openai.com/index/openai-safety-cases-update/",
+      "published": "2026-12-22T22:40:46+00:00",
       "summary": [
-        "Pricing will remain the same for both models."
+        "Comments"
       ],
       "whyImportant": "反映用户需求、产品趋势或增长方向",
       "tags": [],
-      "score": 4,
+      "score": 4.5,
       "isNativeCN": false,
       "rank": 9
     }
