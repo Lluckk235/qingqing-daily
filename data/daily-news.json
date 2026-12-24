@@ -1,46 +1,27 @@
 {
   "date": "2026-12-24",
-  "generated": "2026-12-24T12:52:37.172872+08:00",
-  "total": 8,
+  "generated": "2026-12-24T23:25:07.266620+08:00",
+  "total": 9,
   "defaultDisplay": 6,
   "news": [
     {
-      "id": "e50e1488e889",
-      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-      "category": "ai-tech",
-      "categoryLabel": "AI 技术",
-      "badge": "AI NEWS",
-      "source": "TechCrunch",
-      "sourceDomain": "techcrunch.com",
-      "sourceUrl": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
-      "published": "2026-12-23T18:51:10+00:00",
+      "id": "bb1445365891",
+      "title": "Here are 25 thoughtful digital gifts you can still pick up before Christmas",
+      "category": "finance",
+      "categoryLabel": "金融/市场",
+      "badge": "ANALYSIS",
+      "source": "The Verge",
+      "sourceDomain": "theverge.com",
+      "sourceUrl": "https://www.theverge.com/gadgets/1057836/best-digital-gift-ideas-online-cards-subscriptions-2026",
+      "published": "2026-12-24T13:00:00+00:00",
       "summary": [
-        "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab."
+        "The window for getting gifts delivered in time for Christmas is rapidly closing, but not every present needs to be physically placed under the tree. The internet offers plenty of ways to give something thoughtful without paying a ton for expedited shipping or braving the crowds at the mall. For instance, you could surprise someone [&#8230;]"
       ],
-      "whyImportant": "影响 AI 应用、基础设施或行业竞争格局",
-      "tags": [],
-      "score": 6.5,
-      "isNativeCN": false,
-      "rank": 1
-    },
-    {
-      "id": "1d44d2bbf8c2",
-      "title": "The Download: Science’s existential AI crisis and the right to know",
-      "category": "ai-tech",
-      "categoryLabel": "AI 技术",
-      "badge": "AI NEWS",
-      "source": "MIT Tech Review",
-      "sourceDomain": "technologyreview.com",
-      "sourceUrl": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/",
-      "published": "2026-12-23T13:10:00+00:00",
-      "summary": [
-        "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. How AI is creating an existential crisis in science AI has swept across science, logging discoveries and igniting worry among some researchers. Its progress anticipates a time when machines are so&#8230;"
-      ],
-      "whyImportant": "影响 AI 应用、基础设施或行业竞争格局",
+      "whyImportant": "影响风险偏好、资产定价或投资情绪",
       "tags": [],
       "score": 6,
       "isNativeCN": false,
-      "rank": 2
+      "rank": 1
     },
     {
       "id": "629c553256e7",
@@ -57,106 +38,144 @@
       ],
       "whyImportant": "影响风险偏好、资产定价或投资情绪",
       "tags": [],
-      "score": 4.5,
-      "isNativeCN": false,
-      "rank": 3
-    },
-    {
-      "id": "d313c2dad86c",
-      "title": "Warn HN: Vultr server down for 3 days, support unreachable",
-      "category": "finance",
-      "categoryLabel": "金融/市场",
-      "badge": "ANALYSIS",
-      "source": "Hacker News",
-      "sourceDomain": "news.ycombinator.com",
-      "sourceUrl": "https://news.ycombinator.com/item?id=51031812",
-      "published": "2026-12-24T01:38:28+00:00",
-      "summary": [
-        "Comments"
-      ],
-      "whyImportant": "影响风险偏好、资产定价或投资情绪",
-      "tags": [],
       "score": 4,
       "isNativeCN": false,
-      "rank": 4
+      "rank": 2
     },
     {
-      "id": "0a1705f5cd1d",
-      "title": "越南启用人工智能“女警”机器人，协助民众办理行政手续",
+      "id": "c8385a7f4cc1",
+      "title": "AI is giving people an extreme case of future shock",
       "category": "ai-tech",
       "categoryLabel": "AI 技术",
       "badge": "AI NEWS",
-      "source": "IT之家",
-      "sourceDomain": "ithome.com",
-      "sourceUrl": "https://www.ithome.com/1/046/795.htm",
-      "published": "2026-12-24T04:14:28+00:00",
+      "source": "MIT Tech Review",
+      "sourceDomain": "technologyreview.com",
+      "sourceUrl": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+      "published": "2026-12-24T10:00:00+00:00",
       "summary": [
-        "IT之家 12 月 24 日消息，据越南媒体报道，12 月 23 日，越南宁平省公安厅已投入使用一款人形人工智能机器人助手，协助民众办理业务",
-        "这款机器人采用类似女警的造型，胸前配有显示屏和摄像头，可协助民众查询信息、了解流程以及办理行政手续，目前已在越南宁平省公安系统投入使用",
-        "据当地公安负责人介绍，该机器人初步运行有效，尤其是在解答与公安领域相关的问题方面表现突出"
+        "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-person conference on AI and the&#8230;"
       ],
       "whyImportant": "影响 AI 应用、基础设施或行业竞争格局",
       "tags": [],
       "score": 7,
+      "isNativeCN": false,
+      "rank": 3
+    },
+    {
+      "id": "92a407871bad",
+      "title": "Popular to-do app Things now works with ChatGPT and Claude",
+      "category": "ai-tech",
+      "categoryLabel": "AI 技术",
+      "badge": "AI NEWS",
+      "source": "TechCrunch",
+      "sourceDomain": "techcrunch.com",
+      "sourceUrl": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+      "published": "2026-12-24T15:00:00+00:00",
+      "summary": [
+        "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things."
+      ],
+      "whyImportant": "影响 AI 应用、基础设施或行业竞争格局",
+      "tags": [],
+      "score": 7,
+      "isNativeCN": false,
+      "rank": 4
+    },
+    {
+      "id": "f4ac16f107c3",
+      "title": "AI4S卷起主观能动性！北大系团队推出科研Personal Agent Fili，一路从论文追踪干到实验台",
+      "category": "ai-tech",
+      "categoryLabel": "AI 技术",
+      "badge": "AI NEWS",
+      "source": "量子位",
+      "sourceDomain": "qbitai.com",
+      "sourceUrl": "https://www.qbitai.com/2026/12/519301.html",
+      "published": "2026-12-24T09:07:01+00:00",
+      "summary": [
+        "开源RSI4S-Bench，实测科研Agent递归自我改进"
+      ],
+      "whyImportant": "影响 AI 应用、基础设施或行业竞争格局",
+      "tags": [],
+      "score": 5.5,
       "isNativeCN": true,
       "rank": 5
     },
     {
-      "id": "0ad8d4f9f566",
-      "title": "派早报：《塞尔达传说》真人电影预告公布等",
+      "id": "d8a4a46a13b0",
+      "title": "Anthropic 股价持续反弹：盘中创历史新高，相比最低点价格翻倍",
+      "category": "business",
+      "categoryLabel": "商业",
+      "badge": "INSIGHT",
+      "source": "IT之家",
+      "sourceDomain": "ithome.com",
+      "sourceUrl": "https://www.ithome.com/1/047/227.htm",
+      "published": "2026-12-24T15:08:09+00:00",
+      "summary": [
+        "IT之家 12 月 24 日消息，Anthropic 股价周四延续反弹走势，盘中一度上涨 4.7%，不但收复本周早些时候的跌幅，甚至今日开盘后创下历史新高",
+        "自 2026 年 11 月上市以来，Anthropic 股价累计上涨近 90%，盘中股价最高点（160.10 美元）相比最低点（73.85 美元）上涨 116.79%，目前市值超 2 万亿美元（IT之家注：现汇率约合 13.42 万亿元人民币）",
+        "除 Anthropic 之外，纳斯达克中国金龙指数涨超 1%，亿航涨 9.13%，禾赛科技涨 7.44%，ANL 涨 6.16%，360 数科涨 4.45%，再鼎医药涨 3.96%"
+      ],
+      "whyImportant": "影响公司经营、市场预期或商业模式",
+      "tags": [],
+      "score": 7,
+      "isNativeCN": true,
+      "rank": 6
+    },
+    {
+      "id": "5534836c5cc9",
+      "title": "芯、光、屏首次同步升级！海信E8T系列发布，“十年最强影游旗舰”登场",
+      "category": "product",
+      "categoryLabel": "产品",
+      "badge": "PRODUCT",
+      "source": "量子位",
+      "sourceDomain": "qbitai.com",
+      "sourceUrl": "https://www.qbitai.com/2026/12/519330.html",
+      "published": "2026-12-24T10:35:52+00:00",
+      "summary": [
+        "12月23日，海信举办以“致敬电影&#038;游戏发烧友”为主题的2027年度新品发布会"
+      ],
+      "whyImportant": "反映用户需求、产品趋势或增长方向",
+      "tags": [],
+      "score": 6,
+      "isNativeCN": true,
+      "rank": 7
+    },
+    {
+      "id": "477d666eae0c",
+      "title": "给普通影迷的发行商入门：一部电影为什么有五个蓝光版本？",
       "category": "product",
       "categoryLabel": "产品",
       "badge": "PRODUCT",
       "source": "少数派",
       "sourceDomain": "sspai.com",
-      "sourceUrl": "https://sspai.com/post/121293",
-      "published": "2026-12-23T00:18:43+00:00",
+      "sourceUrl": "https://sspai.com/post/121329",
+      "published": "2026-12-24T07:00:00+00:00",
       "summary": [
-        "小米发布 REDMI Note 18 系列，华硕 ROG 发布 CES 2027 OLED 显示器等"
+        "如果你想收藏一部电影的蓝光碟，却纠结于买哪一个版本，这篇文章将带你了解不同厂牌的蓝光碟"
       ],
       "whyImportant": "反映用户需求、产品趋势或增长方向",
       "tags": [],
-      "score": 4.5,
+      "score": 5.5,
       "isNativeCN": true,
-      "rank": 6
-    },
-    {
-      "id": "04c7ab1a4b18",
-      "title": "What happened to SkyMall's IP addresses?",
-      "category": "product",
-      "categoryLabel": "产品",
-      "badge": "PRODUCT",
-      "source": "Hacker News",
-      "sourceDomain": "quin.fyi",
-      "sourceUrl": "https://quin.fyi/posts/skymall.html",
-      "published": "2026-12-23T17:58:39+00:00",
-      "summary": [
-        "Comments"
-      ],
-      "whyImportant": "反映用户需求、产品趋势或增长方向",
-      "tags": [],
-      "score": 3.5,
-      "isNativeCN": false,
-      "rank": 7
-    },
-    {
-      "id": "a60f2aad47d7",
-      "title": "The PalmPilot was a software wonderland–no app store required",
-      "category": "product",
-      "categoryLabel": "产品",
-      "badge": "PRODUCT",
-      "source": "Hacker News",
-      "sourceDomain": "fastcompany.com",
-      "sourceUrl": "https://www.fastcompany.com/91648185/palmpilot-apps",
-      "published": "2026-12-22T17:40:08+00:00",
-      "summary": [
-        "Comments"
-      ],
-      "whyImportant": "反映用户需求、产品趋势或增长方向",
-      "tags": [],
-      "score": 2.5,
-      "isNativeCN": false,
       "rank": 8
+    },
+    {
+      "id": "78acf8878039",
+      "title": "The night sky is not your server farm",
+      "category": "product",
+      "categoryLabel": "产品",
+      "badge": "PRODUCT",
+      "source": "The Verge",
+      "sourceDomain": "theverge.com",
+      "sourceUrl": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+      "published": "2026-12-24T12:00:00+00:00",
+      "summary": [
+        "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution? Why not just blast the data centers where no one is living? Put them in orbit. Problem solved. That's what SpaceX plans to do, having recently received [&#8230;]"
+      ],
+      "whyImportant": "反映用户需求、产品趋势或增长方向",
+      "tags": [],
+      "score": 5,
+      "isNativeCN": false,
+      "rank": 9
     }
   ]
 }
