@@ -1,46 +1,27 @@
 {
-  "date": "2026-12-23",
-  "generated": "2026-12-23T23:29:54.607597+08:00",
-  "total": 9,
+  "date": "2026-12-24",
+  "generated": "2026-12-24T12:52:37.172872+08:00",
+  "total": 8,
   "defaultDisplay": 6,
   "news": [
     {
-      "id": "d0593ec08052",
-      "title": "I tested five of the latest MacBook Neo competitors — they’re surprisingly good",
-      "category": "finance",
-      "categoryLabel": "金融/市场",
-      "badge": "ANALYSIS",
-      "source": "The Verge",
-      "sourceDomain": "theverge.com",
-      "sourceUrl": "https://www.theverge.com/tech/1061321/macbook-neo-vs-windows-laptops-acer-asus-hp-dell-lenovo-8gb-review",
-      "published": "2026-12-23T13:30:00+00:00",
+      "id": "e50e1488e889",
+      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+      "category": "ai-tech",
+      "categoryLabel": "AI 技术",
+      "badge": "AI NEWS",
+      "source": "TechCrunch",
+      "sourceDomain": "techcrunch.com",
+      "sourceUrl": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+      "published": "2026-12-23T18:51:10+00:00",
       "summary": [
-        "Windows laptop makers have had most of the year to step up to the MacBook Neo, and the competition is finally here. And most of them are actually good! When the Neo landed in March, the Windows laptops in its price range were mostly clunkers: cheap-feeling, plastic notebooks with crappy screens and cut corners everywhere. [&#8230;]"
+        "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab."
       ],
-      "whyImportant": "影响风险偏好、资产定价或投资情绪",
+      "whyImportant": "影响 AI 应用、基础设施或行业竞争格局",
       "tags": [],
-      "score": 6,
+      "score": 6.5,
       "isNativeCN": false,
       "rank": 1
-    },
-    {
-      "id": "af24c0332846",
-      "title": "The Download: The year’s worst tech and biology’s AI reckoning",
-      "category": "finance",
-      "categoryLabel": "金融/市场",
-      "badge": "ANALYSIS",
-      "source": "MIT Tech Review",
-      "sourceDomain": "technologyreview.com",
-      "sourceUrl": "https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/",
-      "published": "2026-12-22T13:10:00+00:00",
-      "summary": [
-        "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. The six worst technologies of 2026 It’s time for MIT Technology Review’s list of the top technological mistakes, menaces, and misfires of 2026.&#160; The point of our annual “worst” list is&#8230;"
-      ],
-      "whyImportant": "影响风险偏好、资产定价或投资情绪",
-      "tags": [],
-      "score": 4.5,
-      "isNativeCN": false,
-      "rank": 2
     },
     {
       "id": "1d44d2bbf8c2",
@@ -57,68 +38,68 @@
       ],
       "whyImportant": "影响 AI 应用、基础设施或行业竞争格局",
       "tags": [],
-      "score": 7,
+      "score": 6,
+      "isNativeCN": false,
+      "rank": 2
+    },
+    {
+      "id": "629c553256e7",
+      "title": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’",
+      "category": "finance",
+      "categoryLabel": "金融/市场",
+      "badge": "ANALYSIS",
+      "source": "The Verge",
+      "sourceDomain": "theverge.com",
+      "sourceUrl": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown",
+      "published": "2026-12-23T21:40:44+00:00",
+      "summary": [
+        "Without providing answers about whether it was Elon Musk, who tweeted that \"Truth is the first casualty in war,\" or Donald Trump who made the call to change how Starlink worked in Ukraine, SpaceX has provided some clarification about the October slowdown that limited connections to fast-moving devices, and how. Its post explains the commercial [&#8230;]"
+      ],
+      "whyImportant": "影响风险偏好、资产定价或投资情绪",
+      "tags": [],
+      "score": 4.5,
       "isNativeCN": false,
       "rank": 3
     },
     {
-      "id": "0934072a876a",
-      "title": "Claude is refusing to do a ton of math now",
-      "category": "ai-tech",
-      "categoryLabel": "AI 技术",
-      "badge": "AI NEWS",
-      "source": "The Verge",
-      "sourceDomain": "theverge.com",
-      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
-      "published": "2026-12-23T15:13:22+00:00",
+      "id": "d313c2dad86c",
+      "title": "Warn HN: Vultr server down for 3 days, support unreachable",
+      "category": "finance",
+      "categoryLabel": "金融/市场",
+      "badge": "ANALYSIS",
+      "source": "Hacker News",
+      "sourceDomain": "news.ycombinator.com",
+      "sourceUrl": "https://news.ycombinator.com/item?id=51031812",
+      "published": "2026-12-24T01:38:28+00:00",
       "summary": [
-        "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to throttle them. Anthropic has blocked Claude from helping pretrain new AI models and implemented what it describes as \"conservative\" safeguards [&#8230;]"
+        "Comments"
       ],
-      "whyImportant": "影响 AI 应用、基础设施或行业竞争格局",
+      "whyImportant": "影响风险偏好、资产定价或投资情绪",
       "tags": [],
-      "score": 7,
+      "score": 4,
       "isNativeCN": false,
       "rank": 4
     },
     {
-      "id": "f38fdb7ca080",
-      "title": "从习惯养成的视角，重新设计 2027 年的「年度计划」",
+      "id": "0a1705f5cd1d",
+      "title": "越南启用人工智能“女警”机器人，协助民众办理行政手续",
       "category": "ai-tech",
       "categoryLabel": "AI 技术",
       "badge": "AI NEWS",
-      "source": "少数派",
-      "sourceDomain": "sspai.com",
-      "sourceUrl": "https://sspai.com/post/120381",
-      "published": "2026-12-23T09:31:30+00:00",
+      "source": "IT之家",
+      "sourceDomain": "ithome.com",
+      "sourceUrl": "https://www.ithome.com/1/046/795.htm",
+      "published": "2026-12-24T04:14:28+00:00",
       "summary": [
-        "目标就是用来实现的。计划就是用来完成的。查看全文"
+        "IT之家 12 月 24 日消息，据越南媒体报道，12 月 23 日，越南宁平省公安厅已投入使用一款人形人工智能机器人助手，协助民众办理业务",
+        "这款机器人采用类似女警的造型，胸前配有显示屏和摄像头，可协助民众查询信息、了解流程以及办理行政手续，目前已在越南宁平省公安系统投入使用",
+        "据当地公安负责人介绍，该机器人初步运行有效，尤其是在解答与公安领域相关的问题方面表现突出"
       ],
       "whyImportant": "影响 AI 应用、基础设施或行业竞争格局",
       "tags": [],
-      "score": 5,
+      "score": 7,
       "isNativeCN": true,
       "rank": 5
-    },
-    {
-      "id": "17ac722767a6",
-      "title": "全球参赛次数最多的雪佛兰克尔维特 C5.R 赛车将拍卖，曾征战 71 场比赛",
-      "category": "product",
-      "categoryLabel": "产品",
-      "badge": "PRODUCT",
-      "source": "IT之家",
-      "sourceDomain": "ithome.com",
-      "sourceUrl": "https://www.ithome.com/1/046/597.htm",
-      "published": "2026-12-23T15:19:54+00:00",
-      "summary": [
-        "IT之家 12 月 23 日消息，根据 Mecum Auctions 官方拍卖目录，一辆拥有丰富赛事经历的 2002 款雪佛兰 Corvette C5.R GT1 赛车即将登上拍卖会",
-        "这辆赛车的底盘编号为 007，曾参加 71 场比赛",
-        "Mecum Auctions 将于 2027 年 1 月 16 日在美国佛罗里达州基西米拍卖会上对其进行拍卖，预估价格为 125 万至 150 万美元（IT之家注：现汇率约合 839 万至 1,006.9 万元人民币）"
-      ],
-      "whyImportant": "反映用户需求、产品趋势或增长方向",
-      "tags": [],
-      "score": 6,
-      "isNativeCN": true,
-      "rank": 6
     },
     {
       "id": "0ad8d4f9f566",
@@ -135,47 +116,47 @@
       ],
       "whyImportant": "反映用户需求、产品趋势或增长方向",
       "tags": [],
-      "score": 5,
-      "isNativeCN": true,
-      "rank": 7
-    },
-    {
-      "id": "29473197fd32",
-      "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
-      "category": "business",
-      "categoryLabel": "商业",
-      "badge": "INSIGHT",
-      "source": "TechCrunch",
-      "sourceDomain": "techcrunch.com",
-      "sourceUrl": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
-      "published": "2026-12-22T13:33:18+00:00",
-      "summary": [
-        "Meta’s Muse faces an antitrust challenge in India just days after its debut."
-      ],
-      "whyImportant": "影响公司经营、市场预期或商业模式",
-      "tags": [],
       "score": 4.5,
-      "isNativeCN": false,
-      "rank": 8
+      "isNativeCN": true,
+      "rank": 6
     },
     {
-      "id": "e27b5ad02846",
-      "title": "Meta is glasslighting me on smart glasses privacy",
+      "id": "04c7ab1a4b18",
+      "title": "What happened to SkyMall's IP addresses?",
       "category": "product",
       "categoryLabel": "产品",
       "badge": "PRODUCT",
-      "source": "The Verge",
-      "sourceDomain": "theverge.com",
-      "sourceUrl": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
-      "published": "2026-12-23T12:30:00+00:00",
+      "source": "Hacker News",
+      "sourceDomain": "quin.fyi",
+      "sourceUrl": "https://quin.fyi/posts/skymall.html",
+      "published": "2026-12-23T17:58:39+00:00",
       "summary": [
-        "Last month, I got a strange email from Meta. A spokesperson, Thomas Richards, reached out to tell me the company for years had included a unique privacy feature on its smart glasses - one that should've eased fears from privacy advocates and concerned consumers. He said the feature automatically hides faces and bystander audio before [&#8230;]"
+        "Comments"
       ],
       "whyImportant": "反映用户需求、产品趋势或增长方向",
       "tags": [],
-      "score": 6,
+      "score": 3.5,
       "isNativeCN": false,
-      "rank": 9
+      "rank": 7
+    },
+    {
+      "id": "a60f2aad47d7",
+      "title": "The PalmPilot was a software wonderland–no app store required",
+      "category": "product",
+      "categoryLabel": "产品",
+      "badge": "PRODUCT",
+      "source": "Hacker News",
+      "sourceDomain": "fastcompany.com",
+      "sourceUrl": "https://www.fastcompany.com/91648185/palmpilot-apps",
+      "published": "2026-12-22T17:40:08+00:00",
+      "summary": [
+        "Comments"
+      ],
+      "whyImportant": "反映用户需求、产品趋势或增长方向",
+      "tags": [],
+      "score": 2.5,
+      "isNativeCN": false,
+      "rank": 8
     }
   ]
 }
