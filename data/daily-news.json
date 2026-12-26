@@ -1,6 +1,6 @@
 {
   "date": "2026-12-26",
-  "generated": "2026-12-26T12:35:58.042551+08:00",
+  "generated": "2026-12-26T22:40:09.511536+08:00",
   "total": 7,
   "defaultDisplay": 6,
   "news": [
@@ -19,60 +19,62 @@
       ],
       "whyImportant": "影响 AI 应用、基础设施或行业竞争格局",
       "tags": [],
-      "score": 6,
+      "score": 5,
       "isNativeCN": false,
       "rank": 1
     },
     {
-      "id": "f723da147028",
-      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "id": "2c46415221ed",
+      "title": "German voice actors who fear being dubbed out of existence by AI",
       "category": "ai-tech",
       "categoryLabel": "AI 技术",
       "badge": "AI NEWS",
-      "source": "TechCrunch",
-      "sourceDomain": "techcrunch.com",
-      "sourceUrl": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
-      "published": "2026-12-24T22:32:42+00:00",
+      "source": "Hacker News",
+      "sourceDomain": "bbc.com",
+      "sourceUrl": "https://www.bbc.com/news/articles/c3rrr5gdreveo",
+      "published": "2026-12-26T13:48:56+00:00",
       "summary": [
-        "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital."
+        "Comments"
       ],
       "whyImportant": "影响 AI 应用、基础设施或行业竞争格局",
       "tags": [],
-      "score": 5.5,
+      "score": 4,
       "isNativeCN": false,
       "rank": 2
     },
     {
-      "id": "13acd559f7bd",
-      "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
+      "id": "d8a3b439a678",
+      "title": "Europe finally builds world-class EVs — but will Americans pay the price?",
       "category": "finance",
       "categoryLabel": "金融/市场",
       "badge": "ANALYSIS",
-      "source": "Hacker News",
-      "sourceDomain": "github.com",
-      "sourceUrl": "https://github.com/daedlock/hyperbox",
-      "published": "2026-12-25T20:26:59+00:00",
+      "source": "The Verge",
+      "sourceDomain": "theverge.com",
+      "sourceUrl": "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs",
+      "published": "2026-12-26T12:00:00+00:00",
       "summary": [
-        "Comments"
+        "Driven gently, the 2027 BMW iX3 50 xDrive can range for a class-whipping 430 miles in the real world, about 130 more than a Tesla Model Y Performance - enough for useful extra hours on the road before you recharge, especially around town. I tested BMW's much-hyped \"Neue Klasse\" EV alongside the 2027 Mercedes-Benz GLC [&#8230;]"
       ],
       "whyImportant": "影响风险偏好、资产定价或投资情绪",
       "tags": [],
-      "score": 3.5,
+      "score": 5,
       "isNativeCN": false,
       "rank": 3
     },
     {
-      "id": "077db45d5041",
-      "title": "Claude被发现偷删训练数据！A社也承认了",
+      "id": "7502d4e17fa1",
+      "title": "韩国总统李在明发文力推全民 AI：不能把命脉交给他国民营企业",
       "category": "ai-tech",
       "categoryLabel": "AI 技术",
       "badge": "AI NEWS",
-      "source": "量子位",
-      "sourceDomain": "qbitai.com",
-      "sourceUrl": "https://www.qbitai.com/2026/12/519593.html",
-      "published": "2026-12-26T01:57:19+00:00",
+      "source": "IT之家",
+      "sourceDomain": "ithome.com",
+      "sourceUrl": "https://www.ithome.com/1/047/982.htm",
+      "published": "2026-12-26T14:00:34+00:00",
       "summary": [
-        "Claude此前就被质疑故意搞砸AI研究"
+        "IT之家 12 月 26 日消息，韩国总统李在明 12 月 26 日在 X 平台发帖，就政府全民 AI 服务 ModuAI 表态，称 AI 已是日常生活的必需生存工具，国家命脉不能完全依赖他国民营企业",
+        "帖文附有一段 SBS 字幕新闻视频",
+        "李在明表示，外国 AI 虽暂时免费，但随时可能被随意封锁、转为付费、使用费无限制地大幅上调；即便最坏情况下仍能无限制使用的主权 AI 是必需的，希望公众理解并配合"
       ],
       "whyImportant": "影响 AI 应用、基础设施或行业竞争格局",
       "tags": [],
@@ -95,26 +97,26 @@
       ],
       "whyImportant": "反映用户需求、产品趋势或增长方向",
       "tags": [],
-      "score": 4,
+      "score": 3.5,
       "isNativeCN": false,
       "rank": 5
     },
     {
-      "id": "11c77d19d7db",
-      "title": "Dolphin Progress Release 2612",
+      "id": "97990b6fb6e0",
+      "title": "Happy Eyeballs v3 in Firefox",
       "category": "product",
       "categoryLabel": "产品",
       "badge": "PRODUCT",
       "source": "Hacker News",
-      "sourceDomain": "dolphin-emu.org",
-      "sourceUrl": "https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/",
-      "published": "2026-12-26T00:37:41+00:00",
+      "sourceDomain": "datatracker.ietf.org",
+      "sourceUrl": "https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00",
+      "published": "2026-12-26T06:49:32+00:00",
       "summary": [
         "Comments"
       ],
       "whyImportant": "反映用户需求、产品趋势或增长方向",
       "tags": [],
-      "score": 4,
+      "score": 3.5,
       "isNativeCN": false,
       "rank": 6
     },
@@ -133,7 +135,7 @@
       ],
       "whyImportant": "反映用户需求、产品趋势或增长方向",
       "tags": [],
-      "score": 4,
+      "score": 3.5,
       "isNativeCN": false,
       "rank": 7
     }
