@@ -1,47 +1,9 @@
 {
   "date": "2026-12-27",
-  "generated": "2026-12-27T12:18:36.638452+08:00",
-  "total": 7,
+  "generated": "2026-12-27T23:03:10.241569+08:00",
+  "total": 8,
   "defaultDisplay": 6,
   "news": [
-    {
-      "id": "a31adae3e0f5",
-      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
-      "category": "ai-tech",
-      "categoryLabel": "AI 技术",
-      "badge": "AI NEWS",
-      "source": "TechCrunch",
-      "sourceDomain": "techcrunch.com",
-      "sourceUrl": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
-      "published": "2026-12-26T18:25:12+00:00",
-      "summary": [
-        "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study."
-      ],
-      "whyImportant": "影响 AI 应用、基础设施或行业竞争格局",
-      "tags": [],
-      "score": 5.5,
-      "isNativeCN": false,
-      "rank": 1
-    },
-    {
-      "id": "ddbd6ee56622",
-      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
-      "category": "ai-tech",
-      "categoryLabel": "AI 技术",
-      "badge": "AI NEWS",
-      "source": "TechCrunch",
-      "sourceDomain": "techcrunch.com",
-      "sourceUrl": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
-      "published": "2026-12-26T21:30:32+00:00",
-      "summary": [
-        "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange."
-      ],
-      "whyImportant": "影响 AI 应用、基础设施或行业竞争格局",
-      "tags": [],
-      "score": 4.5,
-      "isNativeCN": false,
-      "rank": 2
-    },
     {
       "id": "707131b048db",
       "title": "It’s a tough time for influencers",
@@ -57,9 +19,9 @@
       ],
       "whyImportant": "影响风险偏好、资产定价或投资情绪",
       "tags": [],
-      "score": 4.5,
+      "score": 4,
       "isNativeCN": false,
-      "rank": 3
+      "rank": 1
     },
     {
       "id": "d8a3b439a678",
@@ -76,68 +38,125 @@
       ],
       "whyImportant": "影响风险偏好、资产定价或投资情绪",
       "tags": [],
+      "score": 3.5,
+      "isNativeCN": false,
+      "rank": 2
+    },
+    {
+      "id": "a31adae3e0f5",
+      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "category": "ai-tech",
+      "categoryLabel": "AI 技术",
+      "badge": "AI NEWS",
+      "source": "TechCrunch",
+      "sourceDomain": "techcrunch.com",
+      "sourceUrl": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+      "published": "2026-12-26T18:25:12+00:00",
+      "summary": [
+        "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study."
+      ],
+      "whyImportant": "影响 AI 应用、基础设施或行业竞争格局",
+      "tags": [],
+      "score": 5,
+      "isNativeCN": false,
+      "rank": 3
+    },
+    {
+      "id": "ddbd6ee56622",
+      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "category": "ai-tech",
+      "categoryLabel": "AI 技术",
+      "badge": "AI NEWS",
+      "source": "TechCrunch",
+      "sourceDomain": "techcrunch.com",
+      "sourceUrl": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+      "published": "2026-12-26T21:30:32+00:00",
+      "summary": [
+        "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange."
+      ],
+      "whyImportant": "影响 AI 应用、基础设施或行业竞争格局",
+      "tags": [],
       "score": 4,
       "isNativeCN": false,
       "rank": 4
     },
     {
-      "id": "d9d4d0019826",
-      "title": "优必选工业人形机器人累计下线破 5000 台：从第 1000 台到第 5000 台，恰好一年",
+      "id": "d97a907617a6",
+      "title": "都在劝你「睡大觉」等更强的 AI，年轻人真能躺平吗？",
       "category": "ai-tech",
       "categoryLabel": "AI 技术",
       "badge": "AI NEWS",
-      "source": "IT之家",
-      "sourceDomain": "ithome.com",
-      "sourceUrl": "https://www.ithome.com/1/048/097.htm",
-      "published": "2026-12-27T04:01:00+00:00",
+      "source": "少数派",
+      "sourceDomain": "sspai.com",
+      "sourceUrl": "https://sspai.com/post/121442",
+      "published": "2026-12-27T07:30:07+00:00",
       "summary": [
-        "IT之家 12 月 27 日消息，优必选工业人形机器人昨日累计下线突破 5000 台",
-        "从第 1000 台到第 5000 台，恰好一年",
-        "IT之家从优必选科技公众号获悉，2023 年 12 月 29 日，该品牌首台工业人形机器人 Walker S 亮相"
+        "AI 会变成一个越来越大的乘数；而决定这道乘法最终能把你带向何方的，终究是乘号另一边的那个你自己查看全文"
       ],
       "whyImportant": "影响 AI 应用、基础设施或行业竞争格局",
       "tags": [],
-      "score": 7,
+      "score": 6.5,
       "isNativeCN": true,
       "rank": 5
     },
     {
-      "id": "89b85f66fc9b",
-      "title": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
+      "id": "8eafcbf334ec",
+      "title": "何刚称华为手机目标重返 2 亿台发货量，历史峰值 2019 年曾超 2.4 亿台",
+      "category": "product",
+      "categoryLabel": "产品",
+      "badge": "PRODUCT",
+      "source": "IT之家",
+      "sourceDomain": "ithome.com",
+      "sourceUrl": "https://www.ithome.com/1/048/259.htm",
+      "published": "2026-12-27T14:30:56+00:00",
+      "summary": [
+        "IT之家 12 月 27 日消息，华为董事、终端 BG CEO 何刚在脱不花主持的《长谈》节目中，谈及了自己心目中华为终端的下一个里程碑",
+        "他提到，现有业务里最重要的度量的标准就是手机发货",
+        "这两年其实手机由于内存涨价，大家整个市场都在下滑"
+      ],
+      "whyImportant": "反映用户需求、产品趋势或增长方向",
+      "tags": [],
+      "score": 7,
+      "isNativeCN": true,
+      "rank": 6
+    },
+    {
+      "id": "56d1cd41d406",
+      "title": "The 38 top biotech, pharma, health, and wellness startups from Disrupt Startup Battlefield",
       "category": "product",
       "categoryLabel": "产品",
       "badge": "PRODUCT",
       "source": "TechCrunch",
       "sourceDomain": "techcrunch.com",
-      "sourceUrl": "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/",
-      "published": "2026-12-26T16:00:00+00:00",
+      "sourceUrl": "https://techcrunch.com/2026/12/27/the-38-top-biotech-pharma-health-and-wellness-startups-from-disrupt-startup-battlefield/",
+      "published": "2026-12-27T15:00:00+00:00",
       "summary": [
-        "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the auto/transportation and space Startup Battlefield 200 selectees, along with a note on what makes them special."
+        "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the biotech and wellness Startup Battlefield 200 selectees, along with a note on what makes them special."
       ],
       "whyImportant": "反映用户需求、产品趋势或增长方向",
       "tags": [],
-      "score": 4,
+      "score": 5,
       "isNativeCN": false,
-      "rank": 6
+      "rank": 7
     },
     {
-      "id": "83bb4de17c04",
-      "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
+      "id": "cba44e6a6d18",
+      "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
       "category": "product",
       "categoryLabel": "产品",
       "badge": "PRODUCT",
       "source": "Hacker News",
-      "sourceDomain": "media.mit.edu",
-      "sourceUrl": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
-      "published": "2026-12-26T20:01:22+00:00",
+      "sourceDomain": "tinyapps.org",
+      "sourceUrl": "https://tinyapps.org/",
+      "published": "2026-12-27T13:45:12+00:00",
       "summary": [
         "Comments"
       ],
       "whyImportant": "反映用户需求、产品趋势或增长方向",
       "tags": [],
-      "score": 3.5,
+      "score": 4,
       "isNativeCN": false,
-      "rank": 7
+      "rank": 8
     }
   ]
 }
