@@ -1,46 +1,65 @@
 {
-  "date": "2026-12-26",
-  "generated": "2026-12-26T22:40:09.511536+08:00",
+  "date": "2026-12-27",
+  "generated": "2026-12-27T12:18:36.638452+08:00",
   "total": 7,
   "defaultDisplay": 6,
   "news": [
     {
-      "id": "14e346f60a47",
-      "title": "2026 was the year AI pace-quitting became a thing",
+      "id": "a31adae3e0f5",
+      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
       "category": "ai-tech",
       "categoryLabel": "AI 技术",
       "badge": "AI NEWS",
       "source": "TechCrunch",
       "sourceDomain": "techcrunch.com",
-      "sourceUrl": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
-      "published": "2026-12-25T23:25:29+00:00",
+      "sourceUrl": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+      "published": "2026-12-26T18:25:12+00:00",
       "summary": [
-        "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond."
+        "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study."
       ],
       "whyImportant": "影响 AI 应用、基础设施或行业竞争格局",
       "tags": [],
-      "score": 5,
+      "score": 5.5,
       "isNativeCN": false,
       "rank": 1
     },
     {
-      "id": "2c46415221ed",
-      "title": "German voice actors who fear being dubbed out of existence by AI",
+      "id": "ddbd6ee56622",
+      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
       "category": "ai-tech",
       "categoryLabel": "AI 技术",
       "badge": "AI NEWS",
-      "source": "Hacker News",
-      "sourceDomain": "bbc.com",
-      "sourceUrl": "https://www.bbc.com/news/articles/c3rrr5gdreveo",
-      "published": "2026-12-26T13:48:56+00:00",
+      "source": "TechCrunch",
+      "sourceDomain": "techcrunch.com",
+      "sourceUrl": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+      "published": "2026-12-26T21:30:32+00:00",
       "summary": [
-        "Comments"
+        "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange."
       ],
       "whyImportant": "影响 AI 应用、基础设施或行业竞争格局",
       "tags": [],
-      "score": 4,
+      "score": 4.5,
       "isNativeCN": false,
       "rank": 2
+    },
+    {
+      "id": "707131b048db",
+      "title": "It’s a tough time for influencers",
+      "category": "finance",
+      "categoryLabel": "金融/市场",
+      "badge": "ANALYSIS",
+      "source": "TechCrunch",
+      "sourceDomain": "techcrunch.com",
+      "sourceUrl": "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/",
+      "published": "2026-12-26T20:56:38+00:00",
+      "summary": [
+        "There’s been a sharp downturn in the financial prospects for most influencers."
+      ],
+      "whyImportant": "影响风险偏好、资产定价或投资情绪",
+      "tags": [],
+      "score": 4.5,
+      "isNativeCN": false,
+      "rank": 3
     },
     {
       "id": "d8a3b439a678",
@@ -57,81 +76,62 @@
       ],
       "whyImportant": "影响风险偏好、资产定价或投资情绪",
       "tags": [],
-      "score": 5,
+      "score": 4,
       "isNativeCN": false,
-      "rank": 3
+      "rank": 4
     },
     {
-      "id": "7502d4e17fa1",
-      "title": "韩国总统李在明发文力推全民 AI：不能把命脉交给他国民营企业",
+      "id": "d9d4d0019826",
+      "title": "优必选工业人形机器人累计下线破 5000 台：从第 1000 台到第 5000 台，恰好一年",
       "category": "ai-tech",
       "categoryLabel": "AI 技术",
       "badge": "AI NEWS",
       "source": "IT之家",
       "sourceDomain": "ithome.com",
-      "sourceUrl": "https://www.ithome.com/1/047/982.htm",
-      "published": "2026-12-26T14:00:34+00:00",
+      "sourceUrl": "https://www.ithome.com/1/048/097.htm",
+      "published": "2026-12-27T04:01:00+00:00",
       "summary": [
-        "IT之家 12 月 26 日消息，韩国总统李在明 12 月 26 日在 X 平台发帖，就政府全民 AI 服务 ModuAI 表态，称 AI 已是日常生活的必需生存工具，国家命脉不能完全依赖他国民营企业",
-        "帖文附有一段 SBS 字幕新闻视频",
-        "李在明表示，外国 AI 虽暂时免费，但随时可能被随意封锁、转为付费、使用费无限制地大幅上调；即便最坏情况下仍能无限制使用的主权 AI 是必需的，希望公众理解并配合"
+        "IT之家 12 月 27 日消息，优必选工业人形机器人昨日累计下线突破 5000 台",
+        "从第 1000 台到第 5000 台，恰好一年",
+        "IT之家从优必选科技公众号获悉，2023 年 12 月 29 日，该品牌首台工业人形机器人 Walker S 亮相"
       ],
       "whyImportant": "影响 AI 应用、基础设施或行业竞争格局",
       "tags": [],
       "score": 7,
       "isNativeCN": true,
-      "rank": 4
-    },
-    {
-      "id": "e084949335b8",
-      "title": "Tiny trackers are unlocking the lives of insects",
-      "category": "product",
-      "categoryLabel": "产品",
-      "badge": "PRODUCT",
-      "source": "MIT Tech Review",
-      "sourceDomain": "technologyreview.com",
-      "sourceUrl": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
-      "published": "2026-12-25T10:00:00+00:00",
-      "summary": [
-        "In an app on his phone, Jaret Daniels could see the line of small blue dots heading north from central Florida. They started near Gainesville and popped up again near Atlanta, in eastern Tennessee, and finally in southeastern Ohio. Daniels, an entomologist at the University of Florida, was watching a single monarch butterfly migrate north,&#8230;"
-      ],
-      "whyImportant": "反映用户需求、产品趋势或增长方向",
-      "tags": [],
-      "score": 3.5,
-      "isNativeCN": false,
       "rank": 5
     },
     {
-      "id": "97990b6fb6e0",
-      "title": "Happy Eyeballs v3 in Firefox",
+      "id": "89b85f66fc9b",
+      "title": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
       "category": "product",
       "categoryLabel": "产品",
       "badge": "PRODUCT",
-      "source": "Hacker News",
-      "sourceDomain": "datatracker.ietf.org",
-      "sourceUrl": "https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00",
-      "published": "2026-12-26T06:49:32+00:00",
+      "source": "TechCrunch",
+      "sourceDomain": "techcrunch.com",
+      "sourceUrl": "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/",
+      "published": "2026-12-26T16:00:00+00:00",
       "summary": [
-        "Comments"
+        "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the auto/transportation and space Startup Battlefield 200 selectees, along with a note on what makes them special."
       ],
       "whyImportant": "反映用户需求、产品趋势或增长方向",
       "tags": [],
-      "score": 3.5,
+      "score": 4,
       "isNativeCN": false,
       "rank": 6
     },
     {
-      "id": "74b27a17c8f2",
-      "title": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
+      "id": "83bb4de17c04",
+      "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
       "category": "product",
       "categoryLabel": "产品",
       "badge": "PRODUCT",
-      "source": "The Verge",
-      "sourceDomain": "theverge.com",
-      "sourceUrl": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni",
-      "published": "2026-12-25T13:00:00+00:00",
+      "source": "Hacker News",
+      "sourceDomain": "media.mit.edu",
+      "sourceUrl": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
+      "published": "2026-12-26T20:01:22+00:00",
       "summary": [
-        "I was tapping idly through Instagram stories earlier this year when a Negroni recipe stopped me in my tracks. Adam Mosseri, Meta's head of Instagram, was the author of the post. He and his friends, it said, had been working on a \"dialed\" Negroni recipe. For the uninitiated, a Negroni is a famously simple cocktail. [&#8230;]"
+        "Comments"
       ],
       "whyImportant": "反映用户需求、产品趋势或增长方向",
       "tags": [],
