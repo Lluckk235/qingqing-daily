@@ -1,9 +1,28 @@
 {
-  "date": "2026-12-28",
-  "generated": "2026-12-28T12:46:40.263494+08:00",
+  "date": "2026-12-29",
+  "generated": "2026-12-29T02:32:08.778666+08:00",
   "total": 9,
   "defaultDisplay": 6,
   "news": [
+    {
+      "id": "053ded024760",
+      "title": "University of Arizona Systems Down After Cybersecurity Incident",
+      "category": "finance",
+      "categoryLabel": "金融/市场",
+      "badge": "ANALYSIS",
+      "source": "Hacker News",
+      "sourceDomain": "it.arizona.edu",
+      "sourceUrl": "https://it.arizona.edu/incident",
+      "published": "2026-12-28T03:45:35+00:00",
+      "summary": [
+        "Comments"
+      ],
+      "whyImportant": "影响风险偏好、资产定价或投资情绪",
+      "tags": [],
+      "score": 3,
+      "isNativeCN": false,
+      "rank": 1
+    },
     {
       "id": "8d375a48574a",
       "title": "Ansible Galaxy down over 24 hours, no ETA for recovery",
@@ -19,161 +38,140 @@
       ],
       "whyImportant": "影响风险偏好、资产定价或投资情绪",
       "tags": [],
-      "score": 4,
-      "isNativeCN": false,
-      "rank": 1
-    },
-    {
-      "id": "707131b048db",
-      "title": "It’s a tough time for influencers",
-      "category": "finance",
-      "categoryLabel": "金融/市场",
-      "badge": "ANALYSIS",
-      "source": "TechCrunch",
-      "sourceDomain": "techcrunch.com",
-      "sourceUrl": "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/",
-      "published": "2026-12-26T20:56:38+00:00",
-      "summary": [
-        "There’s been a sharp downturn in the financial prospects for most influencers."
-      ],
-      "whyImportant": "影响风险偏好、资产定价或投资情绪",
-      "tags": [],
-      "score": 3.5,
+      "score": 3,
       "isNativeCN": false,
       "rank": 2
     },
     {
-      "id": "9cf3196e7a8f",
-      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "id": "1fb4d40c18fb",
+      "title": "The year AI broke our faith in the written world",
       "category": "ai-tech",
       "categoryLabel": "AI 技术",
       "badge": "AI NEWS",
-      "source": "TechCrunch",
-      "sourceDomain": "techcrunch.com",
-      "sourceUrl": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
-      "published": "2026-12-27T19:32:22+00:00",
+      "source": "The Verge",
+      "sourceDomain": "theverge.com",
+      "sourceUrl": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+      "published": "2026-12-28T12:30:00+00:00",
       "summary": [
-        "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety."
+        "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have. Publishers are pulling books whose authors have been credibly accused of using AI; literary prizes are being awarded to stories likely generated, or perhaps assisted, by large language models. [&#8230;]"
       ],
       "whyImportant": "影响 AI 应用、基础设施或行业竞争格局",
       "tags": [],
-      "score": 5.5,
+      "score": 6.5,
       "isNativeCN": false,
       "rank": 3
     },
     {
-      "id": "f25f5346bd83",
-      "title": "Asia-Pacific ends 2026 on high cyber alert",
+      "id": "654bc4c7b6ab",
+      "title": "The AI race to where?",
       "category": "ai-tech",
       "categoryLabel": "AI 技术",
       "badge": "AI NEWS",
-      "source": "TechCrunch",
-      "sourceDomain": "techcrunch.com",
-      "sourceUrl": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
-      "published": "2026-12-27T17:00:00+00:00",
+      "source": "The Verge",
+      "sourceDomain": "theverge.com",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+      "published": "2026-12-28T12:00:00+00:00",
       "summary": [
-        "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region."
+        "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending extraordinary sums of money on compute and unleashing torrents of slop to relaxing safety standards and accelerating the development [&#8230;]"
       ],
       "whyImportant": "影响 AI 应用、基础设施或行业竞争格局",
       "tags": [],
-      "score": 4.5,
+      "score": 6.5,
       "isNativeCN": false,
       "rank": 4
     },
     {
-      "id": "04f4e9a6c779",
-      "title": "英特尔酷睿 Ultra 9 4970K BFC 处理器现身零售商，售价 558 英镑",
-      "category": "finance",
-      "categoryLabel": "金融/市场",
-      "badge": "ANALYSIS",
-      "source": "IT之家",
-      "sourceDomain": "ithome.com",
-      "sourceUrl": "https://www.ithome.com/1/048/401.htm",
-      "published": "2026-12-28T04:34:26+00:00",
-      "summary": [
-        "IT之家 12 月 28 日消息，据 X 平台消息人士 @momomo_us 今日发现，英国零售商 LambdaTek 已上架英特尔酷睿 Ultra 9 4970K BFC 和酷睿 Ultra 7 4870K BFC 两款处理器",
-        "根据该消息人士分享的截图，酷睿 Ultra 9 4970K BFC 标价 557.99 英镑（IT之家注：现汇率约合 4,769 元人民币），酷睿 Ultra 7 4870K BFC 标价 399.94 英镑（现汇率约合 3,418 元人民币）",
-        "但截至目前，该零售商已撤下两款商品的页面"
-      ],
-      "whyImportant": "影响风险偏好、资产定价或投资情绪",
-      "tags": [],
-      "score": 6,
-      "isNativeCN": true,
-      "rank": 5
-    },
-    {
-      "id": "3a20751eca02",
-      "title": "派早报：国补带动销售超 2.4 万亿，将优化实施机制",
+      "id": "d97a907617a6",
+      "title": "都在劝你「睡大觉」等更强的 AI，年轻人真能躺平吗？",
       "category": "ai-tech",
       "categoryLabel": "AI 技术",
       "badge": "AI NEWS",
       "source": "少数派",
       "sourceDomain": "sspai.com",
-      "sourceUrl": "https://sspai.com/post/121734",
-      "published": "2026-12-27T23:21:09+00:00",
+      "sourceUrl": "https://sspai.com/post/121442",
+      "published": "2026-12-27T07:30:07+00:00",
       "summary": [
-        "国补带动销售超 2.4 万亿，将优化实施机制黄仁勋称英伟达将成为前沿模型公司北京移动默认关闭境外来电与短信接收功能黑客借 AI 攻击银企直联账户，有企业被盗数百万元央行发布多用途预付卡新规，首次将虚拟卡纳入监管亚马逊因顾虑合作关系放弃刻画 Sam Altman 电影看看就行的简讯少数派的近期动态你可能错过的好文章查看全文"
+        "AI 会变成一个越来越大的乘数；而决定这道乘法最终能把你带向何方的，终究是乘号另一边的那个你自己查看全文"
       ],
       "whyImportant": "影响 AI 应用、基础设施或行业竞争格局",
       "tags": [],
-      "score": 6,
+      "score": 5.5,
       "isNativeCN": true,
+      "rank": 5
+    },
+    {
+      "id": "d4558d92839f",
+      "title": "The 20 top cybersecurity, government, legal, and regulatory startups from Disrupt Startup Battlefield",
+      "category": "business",
+      "categoryLabel": "商业",
+      "badge": "INSIGHT",
+      "source": "TechCrunch",
+      "sourceDomain": "techcrunch.com",
+      "sourceUrl": "https://techcrunch.com/2026/12/28/the-20-top-cybersecurity-government-legal-and-regulatory-startups-from-disrupt-startup-battlefield/",
+      "published": "2026-12-28T15:00:00+00:00",
+      "summary": [
+        "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the cybersecurity, legal, and regulatory Startup Battlefield 200 selectees, along with a note on what makes them special."
+      ],
+      "whyImportant": "影响公司经营、市场预期或商业模式",
+      "tags": [],
+      "score": 6,
+      "isNativeCN": false,
       "rank": 6
     },
     {
-      "id": "5e0edc91e3cc",
-      "title": "Tired of doomscrolling? Try these apps instead",
+      "id": "be80ff765691",
+      "title": "The Apple Watch Series 12 is back to its best price ahead of the new year",
       "category": "product",
       "categoryLabel": "产品",
       "badge": "PRODUCT",
-      "source": "TechCrunch",
-      "sourceDomain": "techcrunch.com",
-      "sourceUrl": "https://techcrunch.com/2026/12/27/apps-to-distract-you-from-the-endless-cycle-of-doomscrolling/",
-      "published": "2026-12-27T22:00:00+00:00",
+      "source": "The Verge",
+      "sourceDomain": "theverge.com",
+      "sourceUrl": "https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale",
+      "published": "2026-12-28T17:16:06+00:00",
       "summary": [
-        "It's hard to break the cycle of doomscrolling, but there are plenty of apps that can help you spend more time on content that’s engaging and productive."
+        "If you didn’t get the Apple Watch you were hoping for this Christmas, you can still treat yourself to one for considerably less ahead of the new year. Right now, Amazon, Best Buy, and Target are once again selling the 42mm, GPS-enabled Apple Watch Series 12 for $299 ($100 off), which is its best price [&#8230;]"
       ],
       "whyImportant": "反映用户需求、产品趋势或增长方向",
       "tags": [],
-      "score": 5.5,
+      "score": 7,
       "isNativeCN": false,
       "rank": 7
     },
     {
-      "id": "a9377c19a826",
-      "title": "The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield",
+      "id": "2a7a8e964ba4",
+      "title": "The Pixel Tag is almost the best Android tracker around",
+      "category": "product",
+      "categoryLabel": "产品",
+      "badge": "PRODUCT",
+      "source": "The Verge",
+      "sourceDomain": "theverge.com",
+      "sourceUrl": "https://www.theverge.com/tech/1059189/google-pixel-tag-review",
+      "published": "2026-12-28T12:00:00+00:00",
+      "summary": [
+        "Google has always been late to smart trackers. It didn't launch its tracking network, now called Find Hub, until April 2024 - three years after Apple released the AirTag, and over a decade after the first Tile. It took it another two and a half years to release its own hardware: the Pixel Tag. Was [&#8230;]"
+      ],
+      "whyImportant": "反映用户需求、产品趋势或增长方向",
+      "tags": [],
+      "score": 6.5,
+      "isNativeCN": false,
+      "rank": 8
+    },
+    {
+      "id": "96d9869178fb",
+      "title": "The 16 top e-commerce, retail, marketing, advertising, entertainment, and media startups from Disrupt Startup Battlefield",
       "category": "product",
       "categoryLabel": "产品",
       "badge": "PRODUCT",
       "source": "TechCrunch",
       "sourceDomain": "techcrunch.com",
-      "sourceUrl": "https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield/",
-      "published": "2026-12-27T16:00:00+00:00",
+      "sourceUrl": "https://techcrunch.com/2026/12/28/the-16-top-e-commerce-retail-marketing-advertising-entertainment-and-media-startups-from-disrupt-startup-battlefield/",
+      "published": "2026-12-28T16:00:00+00:00",
       "summary": [
-        "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the consumer, edtech, and social impact Startup Battlefield 200 selectees, along with a note on what makes them special."
+        "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the e-commerce, retail, ad, and entertainment Startup Battlefield 200 selectees, along with a note on what makes them special."
       ],
       "whyImportant": "反映用户需求、产品趋势或增长方向",
       "tags": [],
-      "score": 4,
-      "isNativeCN": false,
-      "rank": 8
-    },
-    {
-      "id": "cba44e6a6d18",
-      "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
-      "category": "product",
-      "categoryLabel": "产品",
-      "badge": "PRODUCT",
-      "source": "Hacker News",
-      "sourceDomain": "tinyapps.org",
-      "sourceUrl": "https://tinyapps.org/",
-      "published": "2026-12-27T13:45:12+00:00",
-      "summary": [
-        "Comments"
-      ],
-      "whyImportant": "反映用户需求、产品趋势或增长方向",
-      "tags": [],
-      "score": 3,
+      "score": 5,
       "isNativeCN": false,
       "rank": 9
     }
