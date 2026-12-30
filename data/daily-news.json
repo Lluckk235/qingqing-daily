@@ -1,102 +1,101 @@
 {
   "date": "2026-12-30",
-  "generated": "2026-12-30T00:12:26.410639+08:00",
+  "generated": "2026-12-30T12:55:53.315844+08:00",
   "total": 8,
   "defaultDisplay": 6,
   "news": [
     {
-      "id": "763a5727c95f",
-      "title": "AI will get cheaper to use, and pricier to build, in 2027",
-      "category": "ai-tech",
-      "categoryLabel": "AI 技术",
-      "badge": "AI NEWS",
-      "source": "TechCrunch",
-      "sourceDomain": "techcrunch.com",
-      "sourceUrl": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
-      "published": "2026-12-29T15:45:00+00:00",
+      "id": "5fc6fb6e606e",
+      "title": "Trump’s strikes on Cuba put key energy shipping routes at risk",
+      "category": "finance",
+      "categoryLabel": "金融/市场",
+      "badge": "ANALYSIS",
+      "source": "The Verge",
+      "sourceDomain": "theverge.com",
+      "sourceUrl": "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs",
+      "published": "2026-12-29T23:24:45+00:00",
       "summary": [
-        "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets."
+        "The Trump administration's attacks on Cuban military facilities this week suddenly thrust the security of major oil and gas shipping lanes into question. The US is the world's biggest exporter of liquefied natural gas (LNG) used for electricity and heating, and nearly all of it leaves from the Gulf Coast and passes near Cuba. The [&#8230;]"
       ],
-      "whyImportant": "影响 AI 应用、基础设施或行业竞争格局",
+      "whyImportant": "影响风险偏好、资产定价或投资情绪",
       "tags": [],
-      "score": 7,
+      "score": 6,
       "isNativeCN": false,
       "rank": 1
     },
     {
-      "id": "c07af37e6d26",
-      "title": "Claude’s office suite is a logical step toward workplace slopification",
-      "category": "ai-tech",
-      "categoryLabel": "AI 技术",
-      "badge": "AI NEWS",
-      "source": "The Verge",
-      "sourceDomain": "theverge.com",
-      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
-      "published": "2026-12-29T13:00:00+00:00",
-      "summary": [
-        "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But something slippery nagged at me as I tried using Claude's office suite over the [&#8230;]"
-      ],
-      "whyImportant": "影响 AI 应用、基础设施或行业竞争格局",
-      "tags": [],
-      "score": 7,
-      "isNativeCN": false,
-      "rank": 2
-    },
-    {
-      "id": "6ffc0c859437",
-      "title": "Those times the US military tried to shoot down the planet Venus",
+      "id": "d11aa7cada86",
+      "title": "Show HN: Windows 3.1 ported to WebAssembly, no emulator or VM",
       "category": "finance",
       "categoryLabel": "金融/市场",
       "badge": "ANALYSIS",
       "source": "Hacker News",
-      "sourceDomain": "news.txst.edu",
-      "sourceUrl": "https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html",
-      "published": "2026-12-29T10:54:19+00:00",
+      "sourceDomain": "john-leitch.github.io",
+      "sourceUrl": "https://john-leitch.github.io/win31.html",
+      "published": "2026-12-29T15:16:26+00:00",
       "summary": [
         "Comments"
       ],
       "whyImportant": "影响风险偏好、资产定价或投资情绪",
       "tags": [],
-      "score": 4,
+      "score": 3,
+      "isNativeCN": false,
+      "rank": 2
+    },
+    {
+      "id": "1b859f3aee46",
+      "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+      "category": "ai-tech",
+      "categoryLabel": "AI 技术",
+      "badge": "AI NEWS",
+      "source": "The Verge",
+      "sourceDomain": "theverge.com",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+      "published": "2026-12-29T22:44:41+00:00",
+      "summary": [
+        "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports The New York Times. In a recording obtained by the paper, he said, \"We're such retards. Humans are so [&#8230;]"
+      ],
+      "whyImportant": "影响 AI 应用、基础设施或行业竞争格局",
+      "tags": [],
+      "score": 6.5,
       "isNativeCN": false,
       "rank": 3
     },
     {
-      "id": "fd46c2e454c4",
-      "title": "社区速递 172｜徕卡 Q2 Monochrom、国行 Apple 智能与派友 AI 账单",
+      "id": "1113fa956d80",
+      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
       "category": "ai-tech",
       "categoryLabel": "AI 技术",
       "badge": "AI NEWS",
-      "source": "少数派",
-      "sourceDomain": "sspai.com",
-      "sourceUrl": "https://sspai.com/post/121846",
-      "published": "2026-12-29T09:03:00+00:00",
+      "source": "TechCrunch",
+      "sourceDomain": "techcrunch.com",
+      "sourceUrl": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+      "published": "2026-12-30T00:02:26+00:00",
       "summary": [
-        "除了首页时间流和侧栏的精选展位，少数派 Matrix 社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启 Matrix 周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家",
-        "上周社区速递：社区速递 171｜iPhon查看全文"
+        "If you think anything is private anymore, ask Alexandr Wang how his day is going."
       ],
       "whyImportant": "影响 AI 应用、基础设施或行业竞争格局",
       "tags": [],
-      "score": 5.5,
-      "isNativeCN": true,
+      "score": 6,
+      "isNativeCN": false,
       "rank": 4
     },
     {
-      "id": "849c089f202c",
-      "title": "没可能选骁龙：消息称小米中折叠手机属最高端系列产品，下一代继续搭载自研芯片",
-      "category": "product",
-      "categoryLabel": "产品",
-      "badge": "PRODUCT",
+      "id": "b2c16f3576b0",
+      "title": "总台发布 2026 年度国内、国际十大科技新闻：我国可回收火箭历史性突破、邓煜王虹获菲尔兹奖等入选",
+      "category": "ai-tech",
+      "categoryLabel": "AI 技术",
+      "badge": "AI NEWS",
       "source": "IT之家",
       "sourceDomain": "ithome.com",
-      "sourceUrl": "https://www.ithome.com/1/049/436.htm",
-      "published": "2026-12-29T15:43:55+00:00",
+      "sourceUrl": "https://www.ithome.com/1/049/657.htm",
+      "published": "2026-12-30T04:26:47+00:00",
       "summary": [
-        "IT之家 12 月 29 日消息，今年 9 月，在小米秋季旗舰新品发布会上，小米中折叠手机 —— Xiaomi 18 Fold 正式发布，首发自研旗舰芯玄戒 O3，定价 10999 元起（本月初，该机全版本涨价 1000 元，起售价升至 11999 元）",
-        "▲ IT之家实拍：小米 18 Fold 暖金白折叠屏手机图赏小米创办人、董事长兼 CEO 雷军在发布会现场表示，Xiaomi 18 Fold 中折叠手机在两年前立项，研发了 20 个月，是小米迄今为止最高端手机",
-        "IT之家注意到，今日有网友向博主 @数码闲聊站 询问，小米的下一代中折叠手机有没有可能采用骁龙处理器"
+        "IT之家 12 月 30 日消息，中央广播电视总台今日发布 2026 年度国内十大科技新闻、2026 年度国际十大科技新闻",
+        "IT之家汇总信息如下：2026 年度国内十大科技新闻国家科学技术奖励大会、两院院士大会、中国科协第十一次全国代表大会在京召开陈立泉院士、贲德院士获 2025 年度国家最高科学技术奖",
+        "本届国家自然科学奖评出 3 项一等奖，系 1999 年《国家科学技术奖励条例》施行以来的首次"
       ],
-      "whyImportant": "反映用户需求、产品趋势或增长方向",
+      "whyImportant": "影响 AI 应用、基础设施或行业竞争格局",
       "tags": [],
       "score": 7,
       "isNativeCN": true,
@@ -118,28 +117,9 @@
       ],
       "whyImportant": "反映用户需求、产品趋势或增长方向",
       "tags": [],
-      "score": 5,
+      "score": 4.5,
       "isNativeCN": true,
       "rank": 6
-    },
-    {
-      "id": "d4558d92839f",
-      "title": "The 20 top cybersecurity, government, legal, and regulatory startups from Disrupt Startup Battlefield",
-      "category": "business",
-      "categoryLabel": "商业",
-      "badge": "INSIGHT",
-      "source": "TechCrunch",
-      "sourceDomain": "techcrunch.com",
-      "sourceUrl": "https://techcrunch.com/2026/12/28/the-20-top-cybersecurity-government-legal-and-regulatory-startups-from-disrupt-startup-battlefield/",
-      "published": "2026-12-28T15:00:00+00:00",
-      "summary": [
-        "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the cybersecurity, legal, and regulatory Startup Battlefield 200 selectees, along with a note on what makes them special."
-      ],
-      "whyImportant": "影响公司经营、市场预期或商业模式",
-      "tags": [],
-      "score": 4.5,
-      "isNativeCN": false,
-      "rank": 7
     },
     {
       "id": "12fee871d541",
@@ -156,7 +136,26 @@
       ],
       "whyImportant": "反映用户需求、产品趋势或增长方向",
       "tags": [],
-      "score": 7,
+      "score": 6,
+      "isNativeCN": false,
+      "rank": 7
+    },
+    {
+      "id": "a7914a6ef4e9",
+      "title": "Four predictions for cybersecurity in 2027",
+      "category": "product",
+      "categoryLabel": "产品",
+      "badge": "PRODUCT",
+      "source": "MIT Tech Review",
+      "sourceDomain": "technologyreview.com",
+      "sourceUrl": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/",
+      "published": "2026-12-29T10:00:00+00:00",
+      "summary": [
+        "In the final stretch of 2026, it seemed like every day brought news of another outage, breach, vulnerability, or cyberattack. Not even the world’s biggest companies or government agencies were immune. Over a single week in November, outages related to software updates—some rushed out to fix AI-discovered flaws—hit Microsoft, Amazon Web Services, JPMorgan Chase, Apple,&#8230;"
+      ],
+      "whyImportant": "反映用户需求、产品趋势或增长方向",
+      "tags": [],
+      "score": 5,
       "isNativeCN": false,
       "rank": 8
     }
