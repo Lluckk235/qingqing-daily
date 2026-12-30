@@ -1,9 +1,47 @@
 {
   "date": "2026-12-30",
-  "generated": "2026-12-30T12:55:53.315844+08:00",
+  "generated": "2026-12-30T23:46:13.923739+08:00",
   "total": 8,
   "defaultDisplay": 6,
   "news": [
+    {
+      "id": "faf6d908292a",
+      "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+      "category": "ai-tech",
+      "categoryLabel": "AI 技术",
+      "badge": "AI NEWS",
+      "source": "The Verge",
+      "sourceDomain": "theverge.com",
+      "sourceUrl": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "published": "2026-12-30T14:28:47+00:00",
+      "summary": [
+        "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency to resolve the incident, though the extent of what was stolen from the Gemini 4 [&#8230;]"
+      ],
+      "whyImportant": "影响 AI 应用、基础设施或行业竞争格局",
+      "tags": [],
+      "score": 7,
+      "isNativeCN": false,
+      "rank": 1
+    },
+    {
+      "id": "dc6d9d015b86",
+      "title": "The year AI hacked it all",
+      "category": "ai-tech",
+      "categoryLabel": "AI 技术",
+      "badge": "AI NEWS",
+      "source": "The Verge",
+      "sourceDomain": "theverge.com",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+      "published": "2026-12-30T12:00:00+00:00",
+      "summary": [
+        "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI security disasters - and the people trying to stop them. Starting in April, AI cybersecurity hiccups came fast and furious, with a new headline or disclosure every month, if not every week [&#8230;]"
+      ],
+      "whyImportant": "影响 AI 应用、基础设施或行业竞争格局",
+      "tags": [],
+      "score": 7,
+      "isNativeCN": false,
+      "rank": 2
+    },
     {
       "id": "5fc6fb6e606e",
       "title": "Trump’s strikes on Cuba put key energy shipping routes at risk",
@@ -19,9 +57,9 @@
       ],
       "whyImportant": "影响风险偏好、资产定价或投资情绪",
       "tags": [],
-      "score": 6,
+      "score": 5,
       "isNativeCN": false,
-      "rank": 1
+      "rank": 3
     },
     {
       "id": "d11aa7cada86",
@@ -38,120 +76,83 @@
       ],
       "whyImportant": "影响风险偏好、资产定价或投资情绪",
       "tags": [],
-      "score": 3,
-      "isNativeCN": false,
-      "rank": 2
-    },
-    {
-      "id": "1b859f3aee46",
-      "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
-      "category": "ai-tech",
-      "categoryLabel": "AI 技术",
-      "badge": "AI NEWS",
-      "source": "The Verge",
-      "sourceDomain": "theverge.com",
-      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
-      "published": "2026-12-29T22:44:41+00:00",
-      "summary": [
-        "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports The New York Times. In a recording obtained by the paper, he said, \"We're such retards. Humans are so [&#8230;]"
-      ],
-      "whyImportant": "影响 AI 应用、基础设施或行业竞争格局",
-      "tags": [],
-      "score": 6.5,
-      "isNativeCN": false,
-      "rank": 3
-    },
-    {
-      "id": "1113fa956d80",
-      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
-      "category": "ai-tech",
-      "categoryLabel": "AI 技术",
-      "badge": "AI NEWS",
-      "source": "TechCrunch",
-      "sourceDomain": "techcrunch.com",
-      "sourceUrl": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
-      "published": "2026-12-30T00:02:26+00:00",
-      "summary": [
-        "If you think anything is private anymore, ask Alexandr Wang how his day is going."
-      ],
-      "whyImportant": "影响 AI 应用、基础设施或行业竞争格局",
-      "tags": [],
-      "score": 6,
+      "score": 2.5,
       "isNativeCN": false,
       "rank": 4
     },
     {
-      "id": "b2c16f3576b0",
-      "title": "总台发布 2026 年度国内、国际十大科技新闻：我国可回收火箭历史性突破、邓煜王虹获菲尔兹奖等入选",
+      "id": "2fea7c543799",
+      "title": "OpenAI 最强模型 GPT-Ada：能造芯片、重写内核，不向公众开放",
       "category": "ai-tech",
       "categoryLabel": "AI 技术",
       "badge": "AI NEWS",
-      "source": "IT之家",
-      "sourceDomain": "ithome.com",
-      "sourceUrl": "https://www.ithome.com/1/049/657.htm",
-      "published": "2026-12-30T04:26:47+00:00",
+      "source": "极客公园",
+      "sourceDomain": "geekpark.net",
+      "sourceUrl": "http://www.geekpark.net/news/376141",
+      "published": "2026-12-30T03:24:28+00:00",
       "summary": [
-        "IT之家 12 月 30 日消息，中央广播电视总台今日发布 2026 年度国内十大科技新闻、2026 年度国际十大科技新闻",
-        "IT之家汇总信息如下：2026 年度国内十大科技新闻国家科学技术奖励大会、两院院士大会、中国科协第十一次全国代表大会在京召开陈立泉院士、贲德院士获 2025 年度国家最高科学技术奖",
-        "本届国家自然科学奖评出 3 项一等奖，系 1999 年《国家科学技术奖励条例》施行以来的首次"
+        "头图来源：OpenAI 官网 在爆出实验大模型「结婚生女儿」的奇闻之后，OpenAI 顺势推出了新模型",
+        "当地时间 12 月 21 日，OpenAI 正式推出面向企业和科研机构的前沿合作计划 OpenAI Voyager，并同步发布了该计划下的首个模型&mdash;&mdash;GPT-Ada",
+        "OpenAI 推出 OpenAI Voyager，发布 GPT-Ada｜图片来源：X 这个以历史上第一位程序员 Ada Lovelace 命名的模型，定位显著高于 OpenAI 目前公开发售的最强旗舰 GPT-6.3 Astra"
       ],
       "whyImportant": "影响 AI 应用、基础设施或行业竞争格局",
       "tags": [],
-      "score": 7,
+      "score": 6,
       "isNativeCN": true,
       "rank": 5
     },
     {
-      "id": "13f9c6370ea8",
-      "title": "App+1｜LightLog：把信息和日志放进手机，给热爱胶片摄影的你",
+      "id": "f495393686d2",
+      "title": "腾讯宣布游戏《矩阵：零日危机》2027 年 3 月 2 日在中国大陆停运",
       "category": "product",
       "categoryLabel": "产品",
       "badge": "PRODUCT",
-      "source": "少数派",
-      "sourceDomain": "sspai.com",
-      "sourceUrl": "https://sspai.com/post/120982",
-      "published": "2026-12-29T02:39:23+00:00",
+      "source": "IT之家",
+      "sourceDomain": "ithome.com",
+      "sourceUrl": "https://www.ithome.com/1/050/056.htm",
+      "published": "2026-12-30T15:24:46+00:00",
       "summary": [
-        "我原本只是想重新搞清楚「摄影」到底是怎么一回事",
-        "结果折腾了一圈，居然还整了个 App"
+        "IT之家 12 月 30 日消息，《矩阵：零日危机》运营团队今日宣布，由于业务调整，腾讯将于 2027 年 3 月 2 日 11 点正式停止《矩阵：零日危机》在中国大陆地区的运营",
+        "《矩阵：零日危机》是一款融合了虚拟多元世界题材的合作射击 PVE 端游，研发方为无端科技旗下的 PewPew Games 工作室，由腾讯负责发行，于 2025 年 7 月 30 日正式上线",
+        "IT之家附停运具体事项安排如下：2026 年 12 月 30 日 11 点，停止游戏充值和新用户注册；2027 年 3 月 2 日 11 点，正式停止游戏运营，关闭游戏服务器，用户无法登陆游戏，同时关闭游戏官网；2027 年 3 月 2 日 11 点，论坛、专属客服关闭"
       ],
       "whyImportant": "反映用户需求、产品趋势或增长方向",
       "tags": [],
-      "score": 4.5,
+      "score": 7,
       "isNativeCN": true,
       "rank": 6
     },
     {
-      "id": "12fee871d541",
-      "title": "A new app tries to redefine your relationship with phone calls",
+      "id": "ea7c0c461ea1",
+      "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
       "category": "product",
       "categoryLabel": "产品",
       "badge": "PRODUCT",
       "source": "The Verge",
       "sourceDomain": "theverge.com",
-      "sourceUrl": "https://www.theverge.com/tech/1062735/catch-app-phone-calls-clicks",
-      "published": "2026-12-29T14:00:00+00:00",
+      "sourceUrl": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+      "published": "2026-12-30T11:00:48+00:00",
       "summary": [
-        "Every new app or startup says they'll improve your life in some way; Catch is the rare service that sounds like it actually might. It's a phone dialer app from one of the cofounders of Clicks, and it's designed to help you find more time for calls with the people you care about. Sounds suspiciously [&#8230;]"
+        "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be automatically removed from the Camera app on Pixel 10 and Pixel 11 devices on January 31st, [&#8230;]"
       ],
       "whyImportant": "反映用户需求、产品趋势或增长方向",
       "tags": [],
-      "score": 6,
+      "score": 7,
       "isNativeCN": false,
       "rank": 7
     },
     {
-      "id": "a7914a6ef4e9",
-      "title": "Four predictions for cybersecurity in 2027",
+      "id": "b7f212bd97d1",
+      "title": "The 21 top fintech, proptech, smart cities startups from Disrupt Startup Battlefield",
       "category": "product",
       "categoryLabel": "产品",
       "badge": "PRODUCT",
-      "source": "MIT Tech Review",
-      "sourceDomain": "technologyreview.com",
-      "sourceUrl": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/",
-      "published": "2026-12-29T10:00:00+00:00",
+      "source": "TechCrunch",
+      "sourceDomain": "techcrunch.com",
+      "sourceUrl": "https://techcrunch.com/2026/12/30/the-21-top-fintech-proptech-smart-cities-startups-from-disrupt-startup-battlefield/",
+      "published": "2026-12-30T15:00:00+00:00",
       "summary": [
-        "In the final stretch of 2026, it seemed like every day brought news of another outage, breach, vulnerability, or cyberattack. Not even the world’s biggest companies or government agencies were immune. Over a single week in November, outages related to software updates—some rushed out to fix AI-discovered flaws—hit Microsoft, Amazon Web Services, JPMorgan Chase, Apple,&#8230;"
+        "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the 21 fintech, proptech, smart cities Startup Battlefield 200 selectees, along with a note on what makes them special."
       ],
       "whyImportant": "反映用户需求、产品趋势或增长方向",
       "tags": [],
