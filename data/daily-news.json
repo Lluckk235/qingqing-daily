@@ -1,9 +1,47 @@
 {
-  "date": "2026-12-30",
-  "generated": "2026-12-30T23:46:13.923739+08:00",
-  "total": 8,
+  "date": "2026-12-31",
+  "generated": "2026-12-31T12:59:34.873204+08:00",
+  "total": 9,
   "defaultDisplay": 6,
   "news": [
+    {
+      "id": "5fc6fb6e606e",
+      "title": "Trump’s strikes on Cuba put key energy shipping routes at risk",
+      "category": "finance",
+      "categoryLabel": "金融/市场",
+      "badge": "ANALYSIS",
+      "source": "The Verge",
+      "sourceDomain": "theverge.com",
+      "sourceUrl": "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs",
+      "published": "2026-12-29T23:24:45+00:00",
+      "summary": [
+        "The Trump administration's attacks on Cuban military facilities this week suddenly thrust the security of major oil and gas shipping lanes into question. The US is the world's biggest exporter of liquefied natural gas (LNG) used for electricity and heating, and nearly all of it leaves from the Gulf Coast and passes near Cuba. The [&#8230;]"
+      ],
+      "whyImportant": "影响风险偏好、资产定价或投资情绪",
+      "tags": [],
+      "score": 4.5,
+      "isNativeCN": false,
+      "rank": 1
+    },
+    {
+      "id": "846821535b5f",
+      "title": "Down the USB-C rabbit hole",
+      "category": "finance",
+      "categoryLabel": "金融/市场",
+      "badge": "ANALYSIS",
+      "source": "Hacker News",
+      "sourceDomain": "chuck.is",
+      "sourceUrl": "https://chuck.is/usb-c/",
+      "published": "2026-12-30T17:21:28+00:00",
+      "summary": [
+        "Comments"
+      ],
+      "whyImportant": "影响风险偏好、资产定价或投资情绪",
+      "tags": [],
+      "score": 3.5,
+      "isNativeCN": false,
+      "rank": 2
+    },
     {
       "id": "faf6d908292a",
       "title": "Google’s Gemini AI code breach is being investigated by the FBI",
@@ -19,9 +57,9 @@
       ],
       "whyImportant": "影响 AI 应用、基础设施或行业竞争格局",
       "tags": [],
-      "score": 7,
+      "score": 6,
       "isNativeCN": false,
-      "rank": 1
+      "rank": 3
     },
     {
       "id": "dc6d9d015b86",
@@ -38,89 +76,72 @@
       ],
       "whyImportant": "影响 AI 应用、基础设施或行业竞争格局",
       "tags": [],
-      "score": 7,
-      "isNativeCN": false,
-      "rank": 2
-    },
-    {
-      "id": "5fc6fb6e606e",
-      "title": "Trump’s strikes on Cuba put key energy shipping routes at risk",
-      "category": "finance",
-      "categoryLabel": "金融/市场",
-      "badge": "ANALYSIS",
-      "source": "The Verge",
-      "sourceDomain": "theverge.com",
-      "sourceUrl": "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs",
-      "published": "2026-12-29T23:24:45+00:00",
-      "summary": [
-        "The Trump administration's attacks on Cuban military facilities this week suddenly thrust the security of major oil and gas shipping lanes into question. The US is the world's biggest exporter of liquefied natural gas (LNG) used for electricity and heating, and nearly all of it leaves from the Gulf Coast and passes near Cuba. The [&#8230;]"
-      ],
-      "whyImportant": "影响风险偏好、资产定价或投资情绪",
-      "tags": [],
-      "score": 5,
-      "isNativeCN": false,
-      "rank": 3
-    },
-    {
-      "id": "d11aa7cada86",
-      "title": "Show HN: Windows 3.1 ported to WebAssembly, no emulator or VM",
-      "category": "finance",
-      "categoryLabel": "金融/市场",
-      "badge": "ANALYSIS",
-      "source": "Hacker News",
-      "sourceDomain": "john-leitch.github.io",
-      "sourceUrl": "https://john-leitch.github.io/win31.html",
-      "published": "2026-12-29T15:16:26+00:00",
-      "summary": [
-        "Comments"
-      ],
-      "whyImportant": "影响风险偏好、资产定价或投资情绪",
-      "tags": [],
-      "score": 2.5,
+      "score": 6,
       "isNativeCN": false,
       "rank": 4
     },
     {
-      "id": "2fea7c543799",
-      "title": "OpenAI 最强模型 GPT-Ada：能造芯片、重写内核，不向公众开放",
+      "id": "6bf214e5a95b",
+      "title": "传 Grok「蒸馏」Claude，马斯克炮轰媒体；MiniMax 披露内部 AI 攻防实践，推网络安全解决方案；《变形金刚 8》2027 年开拍",
       "category": "ai-tech",
       "categoryLabel": "AI 技术",
       "badge": "AI NEWS",
       "source": "极客公园",
       "sourceDomain": "geekpark.net",
-      "sourceUrl": "http://www.geekpark.net/news/376141",
-      "published": "2026-12-30T03:24:28+00:00",
+      "sourceUrl": "http://www.geekpark.net/news/376183",
+      "published": "2026-12-31T00:49:46+00:00",
       "summary": [
-        "头图来源：OpenAI 官网 在爆出实验大模型「结婚生女儿」的奇闻之后，OpenAI 顺势推出了新模型",
-        "当地时间 12 月 21 日，OpenAI 正式推出面向企业和科研机构的前沿合作计划 OpenAI Voyager，并同步发布了该计划下的首个模型&mdash;&mdash;GPT-Ada",
-        "OpenAI 推出 OpenAI Voyager，发布 GPT-Ada｜图片来源：X 这个以历史上第一位程序员 Ada Lovelace 命名的模型，定位显著高于 OpenAI 目前公开发售的最强旗舰 GPT-6.3 Astra"
+        "Grok「蒸馏」Claude 引争议，马斯克炮轰《纽约时报》 12 月 31 日，《纽约时报》报道称，SpaceX 工程师曾使用 Anthropic 的模型训练 Grok",
+        "马斯克随后在 X 上抨击该报，称近期是他下令暂停 SpaceX 和特斯拉使用 Anthropic 的服务，起因是双方对经过 AI 工具处理的数据如何使用存在分歧",
+        "《纽约时报》援引知情人士称，SpaceX 团队原计划收集 100 万个由 Claude 分步骤完成编程任务的样例，用来训练 Grok 的编程模型，最终在收集约 10 万个后停止"
       ],
       "whyImportant": "影响 AI 应用、基础设施或行业竞争格局",
       "tags": [],
-      "score": 6,
+      "score": 7,
       "isNativeCN": true,
       "rank": 5
     },
     {
-      "id": "f495393686d2",
-      "title": "腾讯宣布游戏《矩阵：零日危机》2027 年 3 月 2 日在中国大陆停运",
+      "id": "818c6a950f3f",
+      "title": "iPhone 上五分钟自制 App，OpenAI 想让你告别应用商店",
+      "category": "product",
+      "categoryLabel": "产品",
+      "badge": "PRODUCT",
+      "source": "极客公园",
+      "sourceDomain": "geekpark.net",
+      "sourceUrl": "http://www.geekpark.net/news/376182",
+      "published": "2026-12-30T16:40:55+00:00",
+      "summary": [
+        "一直以来，关于 AI 手机的构想有很多，但其中有一个非常经典的，也是最古老的构想是，现有的应用商店，这套范式将不复存在，取而代之的是，AI 将根据每个人的需求，一句话帮你生成 App",
+        "这种看似乌托邦的设想，其实一直有一个假设前提，手机厂商会主动开放生态给 AI 能力供应商",
+        "现实也确实卡在了这一点，目前，手机厂商对于第三方侧载应用基本上都处于严防死守的状态，尤其是素有封闭生态花园之称的 iOS 与 App Store 生态，这一点直接决定了几乎所有 iOS 用户都不可能体验到类似安卓上那样快速构建 APP、快速迭代的体验；用手机直接编辑、生成自己独属的 APP，更是天方夜谭"
+      ],
+      "whyImportant": "反映用户需求、产品趋势或增长方向",
+      "tags": [],
+      "score": 6,
+      "isNativeCN": true,
+      "rank": 6
+    },
+    {
+      "id": "1bf44066cc31",
+      "title": "斗战者推出磁轴版 GK101 三模键盘：1kHz 回报率，499 元",
       "category": "product",
       "categoryLabel": "产品",
       "badge": "PRODUCT",
       "source": "IT之家",
       "sourceDomain": "ithome.com",
-      "sourceUrl": "https://www.ithome.com/1/050/056.htm",
-      "published": "2026-12-30T15:24:46+00:00",
+      "sourceUrl": "https://www.ithome.com/1/050/223.htm",
+      "published": "2026-12-31T04:34:25+00:00",
       "summary": [
-        "IT之家 12 月 30 日消息，《矩阵：零日危机》运营团队今日宣布，由于业务调整，腾讯将于 2027 年 3 月 2 日 11 点正式停止《矩阵：零日危机》在中国大陆地区的运营",
-        "《矩阵：零日危机》是一款融合了虚拟多元世界题材的合作射击 PVE 端游，研发方为无端科技旗下的 PewPew Games 工作室，由腾讯负责发行，于 2025 年 7 月 30 日正式上线",
-        "IT之家附停运具体事项安排如下：2026 年 12 月 30 日 11 点，停止游戏充值和新用户注册；2027 年 3 月 2 日 11 点，正式停止游戏运营，关闭游戏服务器，用户无法登陆游戏，同时关闭游戏官网；2027 年 3 月 2 日 11 点，论坛、专属客服关闭"
+        "IT之家 12 月 31 日消息，联想 (Lenovo) 来酷 (Lecoo) 斗战者 (BELLATOR) 此前推出过机械轴体版本的 GK101 三模键盘",
+        "该品牌近期又加推 GK101 磁轴变体，可选暗影紫 / 渐变紫 2 种配色，价格来到 499 元",
+        "GK101 磁轴键盘采用 1U0 的 96%（99 键）配列；支持 1kHz 回报率，全链路按下延迟 0.28ms、Rapid Trigger 抬起延迟 0.35ms；内置 8000mAh 电池，续航可达 360hr"
       ],
       "whyImportant": "反映用户需求、产品趋势或增长方向",
       "tags": [],
-      "score": 7,
+      "score": 5,
       "isNativeCN": true,
-      "rank": 6
+      "rank": 7
     },
     {
       "id": "ea7c0c461ea1",
@@ -137,28 +158,28 @@
       ],
       "whyImportant": "反映用户需求、产品趋势或增长方向",
       "tags": [],
-      "score": 7,
-      "isNativeCN": false,
-      "rank": 7
-    },
-    {
-      "id": "b7f212bd97d1",
-      "title": "The 21 top fintech, proptech, smart cities startups from Disrupt Startup Battlefield",
-      "category": "product",
-      "categoryLabel": "产品",
-      "badge": "PRODUCT",
-      "source": "TechCrunch",
-      "sourceDomain": "techcrunch.com",
-      "sourceUrl": "https://techcrunch.com/2026/12/30/the-21-top-fintech-proptech-smart-cities-startups-from-disrupt-startup-battlefield/",
-      "published": "2026-12-30T15:00:00+00:00",
-      "summary": [
-        "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the 21 fintech, proptech, smart cities Startup Battlefield 200 selectees, along with a note on what makes them special."
-      ],
-      "whyImportant": "反映用户需求、产品趋势或增长方向",
-      "tags": [],
-      "score": 5,
+      "score": 6,
       "isNativeCN": false,
       "rank": 8
+    },
+    {
+      "id": "3b092427473c",
+      "title": "Running Windows NT on a PlayStation 2",
+      "category": "finance",
+      "categoryLabel": "金融/市场",
+      "badge": "ANALYSIS",
+      "source": "Hacker News",
+      "sourceDomain": "rgsilva.com",
+      "sourceUrl": "https://rgsilva.com/blog/ps2-nt/",
+      "published": "2026-12-30T22:37:27+00:00",
+      "summary": [
+        "Comments"
+      ],
+      "whyImportant": "影响风险偏好、资产定价或投资情绪",
+      "tags": [],
+      "score": 3.5,
+      "isNativeCN": false,
+      "rank": 9
     }
   ]
 }
