@@ -1,7 +1,7 @@
 {
-  "date": "2027-01-01",
-  "generated": "2027-01-01T13:21:26.738270+08:00",
-  "total": 5,
+  "date": "2027-01-02",
+  "generated": "2027-01-02T00:21:10.470668+08:00",
+  "total": 8,
   "defaultDisplay": 6,
   "news": [
     {
@@ -19,9 +19,47 @@
       ],
       "whyImportant": "影响风险偏好、资产定价或投资情绪",
       "tags": [],
-      "score": 5,
+      "score": 4.5,
       "isNativeCN": false,
       "rank": 1
+    },
+    {
+      "id": "8146ca9907da",
+      "title": "Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
+      "category": "finance",
+      "categoryLabel": "金融/市场",
+      "badge": "ANALYSIS",
+      "source": "Hacker News",
+      "sourceDomain": "floodlightnews.org",
+      "sourceUrl": "https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/",
+      "published": "2027-01-01T05:54:22+00:00",
+      "summary": [
+        "Comments"
+      ],
+      "whyImportant": "影响风险偏好、资产定价或投资情绪",
+      "tags": [],
+      "score": 4.5,
+      "isNativeCN": false,
+      "rank": 2
+    },
+    {
+      "id": "1cdd0296826d",
+      "title": "Meet the new tech laws of 2027",
+      "category": "ai-tech",
+      "categoryLabel": "AI 技术",
+      "badge": "AI NEWS",
+      "source": "The Verge",
+      "sourceDomain": "theverge.com",
+      "sourceUrl": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+      "published": "2027-01-01T13:00:00+00:00",
+      "summary": [
+        "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include bans on algorithmic social media feeds for kids, demands for transparency for frontier AI model companies, and restrictions on how AI [&#8230;]"
+      ],
+      "whyImportant": "影响 AI 应用、基础设施或行业竞争格局",
+      "tags": [],
+      "score": 7,
+      "isNativeCN": false,
+      "rank": 3
     },
     {
       "id": "cc29d2aa4a16",
@@ -38,68 +76,89 @@
       ],
       "whyImportant": "影响 AI 应用、基础设施或行业竞争格局",
       "tags": [],
-      "score": 6.5,
+      "score": 6,
       "isNativeCN": false,
-      "rank": 2
+      "rank": 4
     },
     {
-      "id": "6399d2c29093",
-      "title": "AI is coming up with math that even experts find strange",
-      "category": "ai-tech",
-      "categoryLabel": "AI 技术",
-      "badge": "AI NEWS",
-      "source": "TechCrunch",
-      "sourceDomain": "techcrunch.com",
-      "sourceUrl": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
-      "published": "2026-12-31T19:27:58+00:00",
-      "summary": [
-        "AI may be coming up with ideas of its own now, including a strange new kind of math."
-      ],
-      "whyImportant": "影响 AI 应用、基础设施或行业竞争格局",
-      "tags": [],
-      "score": 5.5,
-      "isNativeCN": false,
-      "rank": 3
-    },
-    {
-      "id": "6385479d2b87",
-      "title": "两年半才发现：Anthropic 承认长期错误向合作方共享聊天标题、位置等用户信息",
+      "id": "9078d6d669a3",
+      "title": "DDR5 太贵：AMD 宣布让 AM4 再战一年，2027 继续支持并扩充入门级 CPU 产品线",
       "category": "ai-tech",
       "categoryLabel": "AI 技术",
       "badge": "AI NEWS",
       "source": "IT之家",
       "sourceDomain": "ithome.com",
-      "sourceUrl": "https://www.ithome.com/1/050/742.htm",
-      "published": "2027-01-01T05:17:07+00:00",
+      "sourceUrl": "https://www.ithome.com/1/050/845.htm",
+      "published": "2027-01-01T15:44:37+00:00",
       "summary": [
-        "IT之家 1 月 1 日消息，Anthropic 今日表示，该企业近期发现错误地向欺诈防控服务提供商 Sift 共享了一系列本无必要提供的用户信息，包括聊天标题、网页地址、位置",
-        "此类错误行为最早可追溯到 2024 年 6 月，距今约两年半",
-        "Anthropic 表示其正为所有用户修复这一问题"
+        "IT之家 1 月 1 日消息，据日本媒体 AKIBA PC Hotline! 今日报道，AMD 高管确认 2027 年将继续延长 AM4 平台支持，并扩大入门级处理器产品阵容，同时继续布局游戏、创作和 AI 等市场",
+        "AMD 日本公司组件渠道（APJ）售前负责人佐藤美明在采访中表示，AMD 将继续提供适合游戏、创作和 AI 等不同需求的产品，并通过延长 AM4 插槽支持、扩充低端产品阵容，让用户继续升级和完善 PC",
+        "在处理器方面，他还特别推荐了面向 AM4 平台的 R5 5500F，以及面向 AM5 平台的 R5 7500F"
       ],
       "whyImportant": "影响 AI 应用、基础设施或行业竞争格局",
       "tags": [],
       "score": 7,
       "isNativeCN": true,
-      "rank": 4
+      "rank": 5
     },
     {
-      "id": "078cfe70aaf2",
-      "title": "Mercedes-AMG GT 55 sounds like a V8, shifts like a supercar, and burns zero gas",
+      "id": "d769d419226c",
+      "title": "SpaceX 推出 Grok 5，媲美友商旗舰模型；腾讯发全员信：所有业务站上 AI 前线，重启创业；全球 3.5 亿部 iPhone 面临安全威胁",
       "category": "product",
       "categoryLabel": "产品",
       "badge": "PRODUCT",
-      "source": "The Verge",
-      "sourceDomain": "theverge.com",
-      "sourceUrl": "https://www.theverge.com/transportation/1062000/mercedes-amg-gt-55-sounds-like-a-v8-shifts-like-a-supercar-and-burns-zero-gas",
-      "published": "2026-12-31T12:00:00+00:00",
+      "source": "极客公园",
+      "sourceDomain": "geekpark.net",
+      "sourceUrl": "http://www.geekpark.net/news/376244",
+      "published": "2027-01-01T00:44:12+00:00",
       "summary": [
-        "At Formula 1's Circuit of the Americas track in Austin, Texas, the 2027 Mercedes-AMG GT 55 4-Door Coupe throbs with the unmistakable menace of AMG's famous 4.0-liter V8. Dialed into its rear-wheel-drive Drift Mode, the Mercedes launches from a start line, laying down stripes of spent rubber like it's auditioning for a role in Grand [&#8230;]"
+        "SpaceX 推出 Grok 5 测试版 Grok Bot，首次回复速度提升约六成 SpaceX 已向 Ultra 订阅用户和受邀测试者开放 Grok 5 测试版",
+        "该公司称，这款新 AI 模型在 Grok Bot 中生成首次回复的速度提高约 60%",
+        "已订阅 Ultra 的用户可直接使用"
+      ],
+      "whyImportant": "反映用户需求、产品趋势或增长方向",
+      "tags": [],
+      "score": 6,
+      "isNativeCN": true,
+      "rank": 6
+    },
+    {
+      "id": "571099ea02ba",
+      "title": "How not to release historic source code (2024)",
+      "category": "product",
+      "categoryLabel": "产品",
+      "badge": "PRODUCT",
+      "source": "Hacker News",
+      "sourceDomain": "os2museum.com",
+      "sourceUrl": "https://www.os2museum.com/wp/how-not-to-release-historic-source-code/",
+      "published": "2027-01-01T12:23:28+00:00",
+      "summary": [
+        "Comments"
       ],
       "whyImportant": "反映用户需求、产品趋势或增长方向",
       "tags": [],
       "score": 4,
       "isNativeCN": false,
-      "rank": 5
+      "rank": 7
+    },
+    {
+      "id": "fcb4bd4d30ac",
+      "title": "Functor, Applicative, Monad",
+      "category": "product",
+      "categoryLabel": "产品",
+      "badge": "PRODUCT",
+      "source": "Hacker News",
+      "sourceDomain": "vitez.me",
+      "sourceUrl": "https://vitez.me/functor-applicative-monad",
+      "published": "2027-01-01T16:00:09+00:00",
+      "summary": [
+        "Comments"
+      ],
+      "whyImportant": "反映用户需求、产品趋势或增长方向",
+      "tags": [],
+      "score": 4,
+      "isNativeCN": false,
+      "rank": 8
     }
   ]
 }
