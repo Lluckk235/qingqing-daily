@@ -1,47 +1,9 @@
 {
-  "date": "2026-12-31",
-  "generated": "2026-12-31T23:58:32.791509+08:00",
-  "total": 8,
+  "date": "2027-01-01",
+  "generated": "2027-01-01T13:21:26.738270+08:00",
+  "total": 5,
   "defaultDisplay": 6,
   "news": [
-    {
-      "id": "faf6d908292a",
-      "title": "Google’s Gemini AI code breach is being investigated by the FBI",
-      "category": "ai-tech",
-      "categoryLabel": "AI 技术",
-      "badge": "AI NEWS",
-      "source": "The Verge",
-      "sourceDomain": "theverge.com",
-      "sourceUrl": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
-      "published": "2026-12-30T14:28:47+00:00",
-      "summary": [
-        "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency to resolve the incident, though the extent of what was stolen from the Gemini 4 [&#8230;]"
-      ],
-      "whyImportant": "影响 AI 应用、基础设施或行业竞争格局",
-      "tags": [],
-      "score": 5.5,
-      "isNativeCN": false,
-      "rank": 1
-    },
-    {
-      "id": "dc6d9d015b86",
-      "title": "The year AI hacked it all",
-      "category": "ai-tech",
-      "categoryLabel": "AI 技术",
-      "badge": "AI NEWS",
-      "source": "The Verge",
-      "sourceDomain": "theverge.com",
-      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
-      "published": "2026-12-30T12:00:00+00:00",
-      "summary": [
-        "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI security disasters - and the people trying to stop them. Starting in April, AI cybersecurity hiccups came fast and furious, with a new headline or disclosure every month, if not every week [&#8230;]"
-      ],
-      "whyImportant": "影响 AI 应用、基础设施或行业竞争格局",
-      "tags": [],
-      "score": 5.5,
-      "isNativeCN": false,
-      "rank": 2
-    },
     {
       "id": "729edae9598b",
       "title": "How Copenhagen charts a path forward for clean shipping",
@@ -57,70 +19,68 @@
       ],
       "whyImportant": "影响风险偏好、资产定价或投资情绪",
       "tags": [],
-      "score": 6,
+      "score": 5,
+      "isNativeCN": false,
+      "rank": 1
+    },
+    {
+      "id": "cc29d2aa4a16",
+      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "category": "ai-tech",
+      "categoryLabel": "AI 技术",
+      "badge": "AI NEWS",
+      "source": "TechCrunch",
+      "sourceDomain": "techcrunch.com",
+      "sourceUrl": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+      "published": "2026-12-31T18:30:00+00:00",
+      "summary": [
+        "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations."
+      ],
+      "whyImportant": "影响 AI 应用、基础设施或行业竞争格局",
+      "tags": [],
+      "score": 6.5,
+      "isNativeCN": false,
+      "rank": 2
+    },
+    {
+      "id": "6399d2c29093",
+      "title": "AI is coming up with math that even experts find strange",
+      "category": "ai-tech",
+      "categoryLabel": "AI 技术",
+      "badge": "AI NEWS",
+      "source": "TechCrunch",
+      "sourceDomain": "techcrunch.com",
+      "sourceUrl": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "published": "2026-12-31T19:27:58+00:00",
+      "summary": [
+        "AI may be coming up with ideas of its own now, including a strange new kind of math."
+      ],
+      "whyImportant": "影响 AI 应用、基础设施或行业竞争格局",
+      "tags": [],
+      "score": 5.5,
       "isNativeCN": false,
       "rank": 3
     },
     {
-      "id": "846821535b5f",
-      "title": "Down the USB-C rabbit hole",
-      "category": "finance",
-      "categoryLabel": "金融/市场",
-      "badge": "ANALYSIS",
-      "source": "Hacker News",
-      "sourceDomain": "chuck.is",
-      "sourceUrl": "https://chuck.is/usb-c/",
-      "published": "2026-12-30T17:21:28+00:00",
-      "summary": [
-        "Comments"
-      ],
-      "whyImportant": "影响风险偏好、资产定价或投资情绪",
-      "tags": [],
-      "score": 3,
-      "isNativeCN": false,
-      "rank": 4
-    },
-    {
-      "id": "6bf214e5a95b",
-      "title": "传 Grok「蒸馏」Claude，马斯克炮轰媒体；MiniMax 披露内部 AI 攻防实践，推网络安全解决方案；《变形金刚 8》2027 年开拍",
+      "id": "6385479d2b87",
+      "title": "两年半才发现：Anthropic 承认长期错误向合作方共享聊天标题、位置等用户信息",
       "category": "ai-tech",
       "categoryLabel": "AI 技术",
       "badge": "AI NEWS",
-      "source": "极客公园",
-      "sourceDomain": "geekpark.net",
-      "sourceUrl": "http://www.geekpark.net/news/376183",
-      "published": "2026-12-31T00:49:46+00:00",
+      "source": "IT之家",
+      "sourceDomain": "ithome.com",
+      "sourceUrl": "https://www.ithome.com/1/050/742.htm",
+      "published": "2027-01-01T05:17:07+00:00",
       "summary": [
-        "Grok「蒸馏」Claude 引争议，马斯克炮轰《纽约时报》 12 月 31 日，《纽约时报》报道称，SpaceX 工程师曾使用 Anthropic 的模型训练 Grok",
-        "马斯克随后在 X 上抨击该报，称近期是他下令暂停 SpaceX 和特斯拉使用 Anthropic 的服务，起因是双方对经过 AI 工具处理的数据如何使用存在分歧",
-        "《纽约时报》援引知情人士称，SpaceX 团队原计划收集 100 万个由 Claude 分步骤完成编程任务的样例，用来训练 Grok 的编程模型，最终在收集约 10 万个后停止"
+        "IT之家 1 月 1 日消息，Anthropic 今日表示，该企业近期发现错误地向欺诈防控服务提供商 Sift 共享了一系列本无必要提供的用户信息，包括聊天标题、网页地址、位置",
+        "此类错误行为最早可追溯到 2024 年 6 月，距今约两年半",
+        "Anthropic 表示其正为所有用户修复这一问题"
       ],
       "whyImportant": "影响 AI 应用、基础设施或行业竞争格局",
       "tags": [],
-      "score": 6,
+      "score": 7,
       "isNativeCN": true,
-      "rank": 5
-    },
-    {
-      "id": "818c6a950f3f",
-      "title": "iPhone 上五分钟自制 App，OpenAI 想让你告别应用商店",
-      "category": "product",
-      "categoryLabel": "产品",
-      "badge": "PRODUCT",
-      "source": "极客公园",
-      "sourceDomain": "geekpark.net",
-      "sourceUrl": "http://www.geekpark.net/news/376182",
-      "published": "2026-12-30T16:40:55+00:00",
-      "summary": [
-        "一直以来，关于 AI 手机的构想有很多，但其中有一个非常经典的，也是最古老的构想是，现有的应用商店，这套范式将不复存在，取而代之的是，AI 将根据每个人的需求，一句话帮你生成 App",
-        "这种看似乌托邦的设想，其实一直有一个假设前提，手机厂商会主动开放生态给 AI 能力供应商",
-        "现实也确实卡在了这一点，目前，手机厂商对于第三方侧载应用基本上都处于严防死守的状态，尤其是素有封闭生态花园之称的 iOS 与 App Store 生态，这一点直接决定了几乎所有 iOS 用户都不可能体验到类似安卓上那样快速构建 APP、快速迭代的体验；用手机直接编辑、生成自己独属的 APP，更是天方夜谭"
-      ],
-      "whyImportant": "反映用户需求、产品趋势或增长方向",
-      "tags": [],
-      "score": 6,
-      "isNativeCN": true,
-      "rank": 6
+      "rank": 4
     },
     {
       "id": "078cfe70aaf2",
@@ -137,28 +97,9 @@
       ],
       "whyImportant": "反映用户需求、产品趋势或增长方向",
       "tags": [],
-      "score": 5,
-      "isNativeCN": false,
-      "rank": 7
-    },
-    {
-      "id": "f675f11b55f9",
-      "title": "Niri 26.12 Released",
-      "category": "product",
-      "categoryLabel": "产品",
-      "badge": "PRODUCT",
-      "source": "Hacker News",
-      "sourceDomain": "lwn.net",
-      "sourceUrl": "https://lwn.net/Articles/1117144/",
-      "published": "2026-12-31T14:58:42+00:00",
-      "summary": [
-        "Comments"
-      ],
-      "whyImportant": "反映用户需求、产品趋势或增长方向",
-      "tags": [],
       "score": 4,
       "isNativeCN": false,
-      "rank": 8
+      "rank": 5
     }
   ]
 }
