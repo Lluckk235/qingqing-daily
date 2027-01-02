@@ -1,46 +1,27 @@
 {
   "date": "2027-01-02",
-  "generated": "2027-01-02T00:21:10.470668+08:00",
-  "total": 8,
+  "generated": "2027-01-02T12:50:45.627095+08:00",
+  "total": 6,
   "defaultDisplay": 6,
   "news": [
     {
-      "id": "729edae9598b",
-      "title": "How Copenhagen charts a path forward for clean shipping",
-      "category": "finance",
-      "categoryLabel": "金融/市场",
-      "badge": "ANALYSIS",
-      "source": "MIT Tech Review",
-      "sourceDomain": "technologyreview.com",
-      "sourceUrl": "https://www.technologyreview.com/2026/12/31/1151823/dispatch-copenhagen-charts-path-clean-shipping/",
-      "published": "2026-12-31T10:00:00+00:00",
-      "summary": [
-        "Denmark ranks among the top five countries in the Climate Change Performance Index, which tracks nations’ efforts to mitigate warming. But international transport—including shipping—is one of the Scandinavian nation’s largest industries, and it’s a notoriously dirty sector, accounting for 57% of the country’s emissions.&#160; Waves spray up the sides of the banana-yellow electric ferry as&#8230;"
-      ],
-      "whyImportant": "影响风险偏好、资产定价或投资情绪",
-      "tags": [],
-      "score": 4.5,
-      "isNativeCN": false,
-      "rank": 1
-    },
-    {
-      "id": "8146ca9907da",
-      "title": "Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
+      "id": "3d08cc4c581f",
+      "title": "Tell HN: Travis CI shutting down by July 2027",
       "category": "finance",
       "categoryLabel": "金融/市场",
       "badge": "ANALYSIS",
       "source": "Hacker News",
-      "sourceDomain": "floodlightnews.org",
-      "sourceUrl": "https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/",
-      "published": "2027-01-01T05:54:22+00:00",
+      "sourceDomain": "news.ycombinator.com",
+      "sourceUrl": "https://news.ycombinator.com/item?id=51150413",
+      "published": "2027-01-01T18:48:35+00:00",
       "summary": [
         "Comments"
       ],
       "whyImportant": "影响风险偏好、资产定价或投资情绪",
       "tags": [],
-      "score": 4.5,
+      "score": 3.5,
       "isNativeCN": false,
-      "rank": 2
+      "rank": 1
     },
     {
       "id": "1cdd0296826d",
@@ -57,9 +38,9 @@
       ],
       "whyImportant": "影响 AI 应用、基础设施或行业竞争格局",
       "tags": [],
-      "score": 7,
+      "score": 6,
       "isNativeCN": false,
-      "rank": 3
+      "rank": 2
     },
     {
       "id": "cc29d2aa4a16",
@@ -76,30 +57,30 @@
       ],
       "whyImportant": "影响 AI 应用、基础设施或行业竞争格局",
       "tags": [],
-      "score": 6,
+      "score": 5.5,
       "isNativeCN": false,
-      "rank": 4
+      "rank": 3
     },
     {
-      "id": "9078d6d669a3",
-      "title": "DDR5 太贵：AMD 宣布让 AM4 再战一年，2027 继续支持并扩充入门级 CPU 产品线",
+      "id": "41e28ecffffd",
+      "title": "苹果 iPhone 18 标准版曝光；华强北二手 DDR4 内存价格跳水；马斯克称 Grok 5 正在高速进化｜极客早知道",
       "category": "ai-tech",
       "categoryLabel": "AI 技术",
       "badge": "AI NEWS",
-      "source": "IT之家",
-      "sourceDomain": "ithome.com",
-      "sourceUrl": "https://www.ithome.com/1/050/845.htm",
-      "published": "2027-01-01T15:44:37+00:00",
+      "source": "极客公园",
+      "sourceDomain": "geekpark.net",
+      "sourceUrl": "http://www.geekpark.net/news/376246",
+      "published": "2027-01-02T00:15:10+00:00",
       "summary": [
-        "IT之家 1 月 1 日消息，据日本媒体 AKIBA PC Hotline! 今日报道，AMD 高管确认 2027 年将继续延长 AM4 平台支持，并扩大入门级处理器产品阵容，同时继续布局游戏、创作和 AI 等市场",
-        "AMD 日本公司组件渠道（APJ）售前负责人佐藤美明在采访中表示，AMD 将继续提供适合游戏、创作和 AI 等不同需求的产品，并通过延长 AM4 插槽支持、扩充低端产品阵容，让用户继续升级和完善 PC",
-        "在处理器方面，他还特别推荐了面向 AM4 平台的 R5 5500F，以及面向 AM5 平台的 R5 7500F"
+        "马斯克开年放话：Grok 5 几乎每天都在进化，通往全球第一 AI 的路已清晰 1 月 1 日，伊隆 &middot; 马斯克（Elon Musk）在 X 平台发布推文，Grok 5 模型开发已进入高速路，几乎每天都在快速改进，并称目前已拥有一条「通往第一的清晰路径」",
+        "昨日，SpaceXSI 今天发布 Grok 5 测试版，定位为面向编程、工程和知识工作的新一代前沿模型，目前已经向部分企业团队开放 API 调用",
+        "SpaceXSI 称，在针对 SpaceX 和特斯拉真实工程任务设计的基准测试中，Grok 5 的表现超过所有公开发布的前沿模型，让 SpaceX 跻身全球超级智能公司前三强"
       ],
       "whyImportant": "影响 AI 应用、基础设施或行业竞争格局",
       "tags": [],
       "score": 7,
       "isNativeCN": true,
-      "rank": 5
+      "rank": 4
     },
     {
       "id": "d769d419226c",
@@ -118,47 +99,28 @@
       ],
       "whyImportant": "反映用户需求、产品趋势或增长方向",
       "tags": [],
-      "score": 6,
+      "score": 5.5,
       "isNativeCN": true,
+      "rank": 5
+    },
+    {
+      "id": "5923c8d1a3b4",
+      "title": "SPACs are back, and robot makers are lining up to use them",
+      "category": "business",
+      "categoryLabel": "商业",
+      "badge": "INSIGHT",
+      "source": "TechCrunch",
+      "sourceDomain": "techcrunch.com",
+      "sourceUrl": "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/",
+      "published": "2027-01-01T17:00:00+00:00",
+      "summary": [
+        "Mergers with special purpose acquisition companies were a favored route to the public markets in 2026."
+      ],
+      "whyImportant": "影响公司经营、市场预期或商业模式",
+      "tags": [],
+      "score": 5.5,
+      "isNativeCN": false,
       "rank": 6
-    },
-    {
-      "id": "571099ea02ba",
-      "title": "How not to release historic source code (2024)",
-      "category": "product",
-      "categoryLabel": "产品",
-      "badge": "PRODUCT",
-      "source": "Hacker News",
-      "sourceDomain": "os2museum.com",
-      "sourceUrl": "https://www.os2museum.com/wp/how-not-to-release-historic-source-code/",
-      "published": "2027-01-01T12:23:28+00:00",
-      "summary": [
-        "Comments"
-      ],
-      "whyImportant": "反映用户需求、产品趋势或增长方向",
-      "tags": [],
-      "score": 4,
-      "isNativeCN": false,
-      "rank": 7
-    },
-    {
-      "id": "fcb4bd4d30ac",
-      "title": "Functor, Applicative, Monad",
-      "category": "product",
-      "categoryLabel": "产品",
-      "badge": "PRODUCT",
-      "source": "Hacker News",
-      "sourceDomain": "vitez.me",
-      "sourceUrl": "https://vitez.me/functor-applicative-monad",
-      "published": "2027-01-01T16:00:09+00:00",
-      "summary": [
-        "Comments"
-      ],
-      "whyImportant": "反映用户需求、产品趋势或增长方向",
-      "tags": [],
-      "score": 4,
-      "isNativeCN": false,
-      "rank": 8
     }
   ]
 }
