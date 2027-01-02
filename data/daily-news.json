@@ -1,28 +1,9 @@
 {
   "date": "2027-01-02",
-  "generated": "2027-01-02T12:50:45.627095+08:00",
+  "generated": "2027-01-02T23:04:27.036961+08:00",
   "total": 6,
   "defaultDisplay": 6,
   "news": [
-    {
-      "id": "3d08cc4c581f",
-      "title": "Tell HN: Travis CI shutting down by July 2027",
-      "category": "finance",
-      "categoryLabel": "金融/市场",
-      "badge": "ANALYSIS",
-      "source": "Hacker News",
-      "sourceDomain": "news.ycombinator.com",
-      "sourceUrl": "https://news.ycombinator.com/item?id=51150413",
-      "published": "2027-01-01T18:48:35+00:00",
-      "summary": [
-        "Comments"
-      ],
-      "whyImportant": "影响风险偏好、资产定价或投资情绪",
-      "tags": [],
-      "score": 3.5,
-      "isNativeCN": false,
-      "rank": 1
-    },
     {
       "id": "1cdd0296826d",
       "title": "Meet the new tech laws of 2027",
@@ -38,28 +19,28 @@
       ],
       "whyImportant": "影响 AI 应用、基础设施或行业竞争格局",
       "tags": [],
-      "score": 6,
+      "score": 5.5,
       "isNativeCN": false,
-      "rank": 2
+      "rank": 1
     },
     {
-      "id": "cc29d2aa4a16",
-      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "id": "2d96de29792e",
+      "title": "Plaud says a hacker may have accessed your private recordings and conversations",
       "category": "ai-tech",
       "categoryLabel": "AI 技术",
       "badge": "AI NEWS",
-      "source": "TechCrunch",
-      "sourceDomain": "techcrunch.com",
-      "sourceUrl": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
-      "published": "2026-12-31T18:30:00+00:00",
+      "source": "The Verge",
+      "sourceDomain": "theverge.com",
+      "sourceUrl": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+      "published": "2027-01-01T21:08:31+00:00",
       "summary": [
-        "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations."
+        "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually accessed the data. Plaud is one of the most popular brands of standalone [&#8230;]"
       ],
       "whyImportant": "影响 AI 应用、基础设施或行业竞争格局",
       "tags": [],
-      "score": 5.5,
+      "score": 5,
       "isNativeCN": false,
-      "rank": 3
+      "rank": 2
     },
     {
       "id": "41e28ecffffd",
@@ -78,30 +59,30 @@
       ],
       "whyImportant": "影响 AI 应用、基础设施或行业竞争格局",
       "tags": [],
-      "score": 7,
+      "score": 6,
       "isNativeCN": true,
-      "rank": 4
+      "rank": 3
     },
     {
-      "id": "d769d419226c",
-      "title": "SpaceX 推出 Grok 5，媲美友商旗舰模型；腾讯发全员信：所有业务站上 AI 前线，重启创业；全球 3.5 亿部 iPhone 面临安全威胁",
-      "category": "product",
-      "categoryLabel": "产品",
-      "badge": "PRODUCT",
-      "source": "极客公园",
-      "sourceDomain": "geekpark.net",
-      "sourceUrl": "http://www.geekpark.net/news/376244",
-      "published": "2027-01-01T00:44:12+00:00",
+      "id": "d74ae4cc8bc2",
+      "title": "2027 款郑州日产锋坦 Frontier Pro 皮卡上市：插混 / 柴油 / 汽油可选，17.49 万元起",
+      "category": "business",
+      "categoryLabel": "商业",
+      "badge": "INSIGHT",
+      "source": "IT之家",
+      "sourceDomain": "ithome.com",
+      "sourceUrl": "https://www.ithome.com/1/051/003.htm",
+      "published": "2027-01-02T14:39:21+00:00",
       "summary": [
-        "SpaceX 推出 Grok 5 测试版 Grok Bot，首次回复速度提升约六成 SpaceX 已向 Ultra 订阅用户和受邀测试者开放 Grok 5 测试版",
-        "该公司称，这款新 AI 模型在 Grok Bot 中生成首次回复的速度提高约 60%",
-        "已订阅 Ultra 的用户可直接使用"
+        "IT之家 1 月 2 日消息，1 月 1 日，郑州日产在内蒙古呼伦贝尔冰雪英雄会现场宣布 2027 款锋坦 Frontier Pro 上市",
+        "据官方公布信息，2027 款锋坦 Frontier Pro 同步提供插混、柴油、汽油三种动力，共 8 款四驱车型，指导价区间 17.49 万～26.99 万元",
+        "其中，PHEV 版本指导价 21.49 万元起，燃油版 17.49 万元起"
       ],
-      "whyImportant": "反映用户需求、产品趋势或增长方向",
+      "whyImportant": "影响公司经营、市场预期或商业模式",
       "tags": [],
-      "score": 5.5,
+      "score": 6,
       "isNativeCN": true,
-      "rank": 5
+      "rank": 4
     },
     {
       "id": "5923c8d1a3b4",
@@ -118,7 +99,26 @@
       ],
       "whyImportant": "影响公司经营、市场预期或商业模式",
       "tags": [],
-      "score": 5.5,
+      "score": 5,
+      "isNativeCN": false,
+      "rank": 5
+    },
+    {
+      "id": "b91844f92991",
+      "title": "CoMaps release 2026.12.27 – Indoor maps",
+      "category": "product",
+      "categoryLabel": "产品",
+      "badge": "PRODUCT",
+      "source": "Hacker News",
+      "sourceDomain": "comaps.app",
+      "sourceUrl": "https://www.comaps.app/news/2026-12-27/Release-2026.12.27-release-notes/",
+      "published": "2027-01-02T13:29:44+00:00",
+      "summary": [
+        "Comments"
+      ],
+      "whyImportant": "反映用户需求、产品趋势或增长方向",
+      "tags": [],
+      "score": 4,
       "isNativeCN": false,
       "rank": 6
     }
